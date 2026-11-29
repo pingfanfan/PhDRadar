@@ -5,6 +5,7 @@
     python scripts/enrich_postings.py bundle --dir /tmp/enrich --size 15   # 规则没取全的岗位分批写成子代理输入
     python scripts/enrich_postings.py apply --dir /tmp/enrich              # 校验子代理输出（out-*.yml）并写回
     python scripts/enrich_postings.py stats                                # 覆盖率与各字段命中率
+    python scripts/enrich_postings.py miss-sample --dir D / miss-score --dir D   # 每周漏抽率抽检（research/enrich-miss-prompt.md）
 
 子代理（model: sonnet）按 research/enrich-prompt.md 从正文抽取。写入前程序校验：
 - 原句（quote）必须一字不差地出现在该岗位的页面正文里（只统一空白、引号、连字符和大小写）；
@@ -623,6 +624,72 @@ def cmd_stats(args) -> int:
     return 0
 
 
+# ───────── 漏抽率抽检（路线图第 1 项“做完的标准”：公告里写了的学位/语言/材料都抽到，每周抽 20 个，漏抽率 < 10%） ─────────
+MISS_REPORT = ROOT / "reports" / "enrich-miss.md"
+
+
+def miss_sample(today: str, n: int, seed: str) -> list[dict]:
+    """按周固定种子抽 n 个已抽过、有正文的在招岗位；不给审核员看已抽结果，免得被带偏。"""
+    import random
+    data = load_yaml(OUT, {})
+    pool = sorted(p["id"] for p in live_postings(today)
+                  if (data.get(p["id"]) or {}).get("llm") and cache_path(p["id"]).exists())
+    return random.Random(seed).sample(pool, min(n, len(pool)))
+
+
+def cmd_miss_sample(args) -> int:
+    today = args.today or date.today().isoformat()
+    y, w, _ = date.fromisoformat(today).isocalendar()
+    seed = args.seed or f"{y}-W{w:02d}"
+    by = {p["id"]: p for p in load_yaml(POSTINGS, [])}
+    d = Path(args.dir)
+    d.mkdir(parents=True, exist_ok=True)
+    rows = [{"id": i, "title": by[i]["title"], "text": cache_path(i).read_text(encoding="utf-8")[:MAX_TEXT]}
+            for i in miss_sample(today, args.n, seed)]
+    (d / "sample.yml").write_text(yaml.safe_dump(rows, allow_unicode=True, width=10**6, sort_keys=False), encoding="utf-8")
+    print(f"抽样 {len(rows)} 个（种子 {seed}）→ {d}/sample.yml；审核员按 research/enrich-miss-prompt.md 写 {d}/verdict.yml")
+    return 0
+
+
+def miss_score(rows: list, data: dict, bodies: dict[str, str]) -> dict:
+    """审核员说公告写了（quote 逐字在正文里才算）而字段里没有 → 漏抽。"""
+    s = {"stated": 0, "missed": 0, "bad_quote": 0, "misses": []}
+    for r in rows:
+        if not isinstance(r, dict) or r.get("field") not in KEY3 or r.get("id") not in bodies:
+            continue
+        if str(r.get("stated", "")).lower() not in ("yes", "true"):
+            continue
+        q = norm(str(r.get("quote") or ""))
+        if not q or q not in bodies[r["id"]]:
+            s["bad_quote"] += 1
+            continue
+        s["stated"] += 1
+        if r["field"] not in (data.get(r["id"]) or {}):
+            s["missed"] += 1
+            s["misses"].append((r["id"], r["field"], str(r.get("quote"))[:120]))
+    return s
+
+
+def cmd_miss_score(args) -> int:
+    today = args.today or date.today().isoformat()
+    d = Path(args.dir)
+    sample = load_yaml(d / "sample.yml", [])
+    bodies = {r["id"]: norm(r["text"]) for r in sample}
+    s = miss_score(parse_out(d / "verdict.yml"), load_yaml(OUT, {}), bodies)
+    rate = s["missed"] / max(s["stated"], 1)
+    line = (f"- {today}：抽 {len(sample)} 个岗位，公告写了的学位/语言/材料 {s['stated']} 项，漏抽 {s['missed']} 项"
+            f" = {rate:.0%}（{'达标' if rate < 0.10 else '未达标'}，标准 < 10%）；原句对不上正文、不计 {s['bad_quote']} 项")
+    print(line)
+    for m in s["misses"]:
+        print(f"  漏：{m[0]} {m[1]} ← {m[2]}")
+    if not args.dry_run:
+        old = MISS_REPORT.read_text(encoding="utf-8") if MISS_REPORT.exists() else (
+            "# 申请须知漏抽率抽检\n\n每周随机抽 20 个已抽取的在招岗位，独立审核员只看正文，标出公告写了的学位要求、语言要求、材料清单；"
+            "原句逐字在正文里才计入，字段里没有即为漏抽。`python scripts/enrich_postings.py miss-sample / miss-score` 生成。\n\n")
+        MISS_REPORT.write_text(old + line + "\n" + "".join(f"  - 漏：`{m[0]}` {m[1]}\n" for m in s["misses"]), encoding="utf-8")
+    return 0
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--today")
@@ -647,9 +714,16 @@ def main() -> int:
     sub.add_parser("stats")
     a = sub.add_parser("import-texts")
     a.add_argument("--dir", required=True, help="collect_postings.py --save-texts 存下的正文目录（如 Actions 附件解压处）")
+    a = sub.add_parser("miss-sample")
+    a.add_argument("--dir", required=True)
+    a.add_argument("--n", type=int, default=20)
+    a.add_argument("--seed", help="默认按 ISO 周，如 2026-W48")
+    a = sub.add_parser("miss-score")
+    a.add_argument("--dir", required=True)
+    a.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
     return {"fetch": cmd_fetch, "bundle": cmd_bundle, "apply": cmd_apply, "rules": cmd_rules, "recheck": cmd_recheck, "stats": cmd_stats,
-            "import-texts": cmd_import_texts}[args.cmd](args)
+            "import-texts": cmd_import_texts, "miss-sample": cmd_miss_sample, "miss-score": cmd_miss_score}[args.cmd](args)
 
 
 if __name__ == "__main__":

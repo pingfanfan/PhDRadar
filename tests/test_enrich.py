@@ -202,3 +202,32 @@ def test_transient_errors_retry_next_day():
     assert ep.retry_due({"checked": "2026-10-22", "error": "读取失败 JSONDecodeError"}, "2026-10-23")  # Workday 维护页
     assert not ep.retry_due({"checked": "2026-10-22", "error": "robots.txt 不允许"}, "2026-10-28")
     assert ep.retry_due({"checked": "2026-10-16", "error": "正文太短"}, "2026-10-23")
+
+
+def test_miss_score_counts_only_verbatim_stated_items():
+    bodies = {"a": ep.norm("Applicants must hold a Master's degree. Send your CV and cover letter."),
+              "b": ep.norm("Fluent English is required.")}
+    data = {"a": {"degree": {"value": "硕士", "quote": "Applicants must hold a Master's degree."}}, "b": {}}
+    rows = [
+        {"id": "a", "field": "degree", "stated": "yes", "quote": "Applicants must hold a Master's degree."},
+        {"id": "a", "field": "documents", "stated": "yes", "quote": "Send your CV and cover letter."},  # 漏抽
+        {"id": "a", "field": "language", "stated": "no", "quote": ""},
+        {"id": "b", "field": "language", "stated": True, "quote": "Excellent English skills."},  # 原句对不上正文：不计
+        {"id": "b", "field": "start", "stated": "yes", "quote": "Fluent English is required."},  # 不在三项内
+        {"id": "x", "field": "degree", "stated": "yes", "quote": "whatever"},  # 不在样本里
+    ]
+    s = ep.miss_score(rows, data, bodies)
+    assert (s["stated"], s["missed"], s["bad_quote"]) == (2, 1, 1)
+    assert s["misses"][0][:2] == ("a", "documents")
+
+
+def test_miss_sample_is_stable_per_seed(monkeypatch, tmp_path):
+    monkeypatch.setattr(ep, "CACHE", tmp_path)
+    live = [{"id": f"p{i}", "deadline": "rolling", "via": "x"} for i in range(30)]
+    for p in live:
+        ep.cache_path(p["id"]).write_text("t", encoding="utf-8")
+    monkeypatch.setattr(ep, "live_postings", lambda today: live)
+    monkeypatch.setattr(ep, "load_yaml", lambda p, d: {f"p{i}": {"llm": "2026-11-01"} for i in range(0, 30, 2)})
+    a = ep.miss_sample("2026-11-29", 5, "2026-W48")
+    assert a == ep.miss_sample("2026-11-29", 5, "2026-W48") and len(set(a)) == 5
+    assert all(int(i[1:]) % 2 == 0 for i in a)  # 只抽模型抽过的
