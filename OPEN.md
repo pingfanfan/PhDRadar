@@ -1,10 +1,10 @@
 # 现在可以申请的带奖博士 / 博后
 
-> 生成日期：2026-11-29。共 **215** 条，每一条都由核实员打开官网正文、确认“今天仍可申请”（或即将开放），并摘录了官网原句作证据。截止日已过的会自动移出；滚动招生条目每 14 天复核一次。
+> 生成日期：2026-11-30。共 **214** 条，每一条都由核实员打开官网正文、确认“今天仍可申请”（或即将开放），并摘录了官网原句作证据。截止日已过的会自动移出；滚动招生条目每 14 天复核一次。
 > 截止时间以官网为准（注意时区），投递前请再打开官网确认。“中国学生”一列只反映官网是否写明国际生可申请。
 
 - [30 天内截止](#30-天内截止)（133）
-- [之后截止](#之后截止)（82）
+- [之后截止](#之后截止)（81）
 - [滚动招生 / 招满为止](#滚动招生--招满为止)（0）
 - [即将开放](#即将开放)（0）
 
@@ -12,7 +12,6 @@
 
 | 截止 | 机会 | 地区 | 层次 | 资助 | 中国学生 | 说明 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2026-11-29 | [巴斯大学面向中国新博士生的资助汇总](https://bath.ac.uk/campaigns/funding-opportunities-for-new-doctoral-students-from-china) | 英国 | 博士 | 全奖（学费＋生活费） | ✅ 可申 | 2027/28 学年入学的申请窗口为 2026-10-12 至 2026-11-29，需在申请中选择 CSC 与巴斯大学联合奖学金。<br>官网原句：“Applications for entry in the 2027/28 academic year will open on 12 October 2026 until 29 November 2026” |
 | 2026-11-30 | [奥胡斯大学经济系 ACE 岗位页](https://econ.au.dk/ace/vacancies) | 丹麦 | 博士、博后 | 带薪岗位 | ❔ 官网未写明 | 博后岗位 Econometrics 目标截止 2026-11-30，开始时间为 2027 夏季或秋季；页面未列博士岗位。<br>官网原句：“Target deadline: 30 November 2026.” |
 | 2026-11-30 | [奥胡斯大学 计算质谱成像与空间代谢组学博士 · 招生](https://phd.tech.au.dk/for-applicants/apply-here/saeropslag/phd-position-in-computational-mass-spectrometry-imaging-and-spatial-metabolomics) | 丹麦 | 博士 | 带薪岗位 | ❔ 官网未写明 | 页面写截止 2026-11-30 23:59 CET，计划 2027-02-01 入学；需相关专业硕士学位。<br>官网原句：“Application deadline is 30 November 2026 at 23:59 CET.” |
 | 2026-11-30 | [布里斯托大学 CSC 联合博士奖学金申请指南](https://www.bristol.ac.uk/students/support/finances/scholarships/china-scholarship-council/application-guidance) | 英国、中国内地 | 博士 | 全奖（学费＋生活费） | ✅ 可申 | 校内 CSC-UoB 联合博士奖学金申请截止 2026-11-30 12:00（英国时间）；获录取后约 2027 年 3–4 月再向 CSC 申请。<br>官网原句：“by 12 noon (UK time) on Monday 30 November 2026.” |
@@ -145,12 +144,12 @@
 | 2026-12-16 | [犹他大学研究生研究奖学金](https://gradschool.utah.edu/funding/fellowships-scholarships-awards/grad-school-administered/graduate-research-fellowship.php) | 美国 | 博士 | 全奖（学费＋生活费） | ✅ 可申 | 申请截止 2026-12-16，页面注明院系可能更早截止；每院系最多 2 份提案，需院系主席背书；页面更新于 10/13/26。<br>官网原句：“APPLICATION DEADLINE: December 16, 2026” |
 | 2026-12-18 | [悉尼大学国际生研究奖学金](https://sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html) | 澳大利亚 | 博士 | 全奖（学费＋生活费） | ✅ 可申 | RTP 奖学金 2027 年 Research Period 3 和 4 的提交截止为 2026-12-18；2027 年 Period 1 和 2 的截止 2026-09-11 已过。<br>官网原句：“18 December 2026” |
 | 2026-12-20 | [TSE-IAST 政治经济学博士后（2027 年 1 月入职）](https://www.tse-fr.eu/sites/default/files/TSE/documents/doc/document/2027_TSE-IAST_Political_Economy.pdf) | 法国 | 博后 | 带薪岗位 | ❔ 官网未写明 | 正文写明申请截止 2026-12-20，入职 2027-01-01（最晚 2027-09-01），为期两年；申请材料以英文发送至指定邮箱。<br>官网原句：“Application deadline: December 20th, 2026.” |
+| 2026-12-30 | [越南科学技术大学（USTH）2026 联合培养博士（co-tutelle）岗位](https://usth.edu.vn/en/call-for-co-tutelle-partners-and-phd-subjects-2026-11462/) | VN | 博士 | 半奖 / 部分资助 | ❔ 官网未写明 | 页面写明 2026 年 12 月 30 日前滚动接受申请，名额招满即关闭；需找到法国或其他欧洲合作方导师。<br>官网原句：“Applications are accepted on a rolling basis until December 30, 2026 and will close once all positions are filled.” |
 
 ## 之后截止
 
 | 截止 | 机会 | 地区 | 层次 | 资助 | 中国学生 | 说明 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-30 | [越南科学技术大学（USTH）2026 联合培养博士（co-tutelle）岗位](https://usth.edu.vn/en/call-for-co-tutelle-partners-and-phd-subjects-2026-11462/) | VN | 博士 | 半奖 / 部分资助 | ❔ 官网未写明 | 页面写明 2026 年 12 月 30 日前滚动接受申请，名额招满即关闭；需找到法国或其他欧洲合作方导师。<br>官网原句：“Applications are accepted on a rolling basis until December 30, 2026 and will close once all positions are filled.” |
 | 2026-12-31 | [中央研究院资讯科学研究所 Research Fellow 招聘](https://web.iis.sinica.edu.tw/en/page/Recruitment/ResearchFellows.html) | 中国台湾 | 博后 | 带薪岗位 | ❔ 官网未写明 | 页面写明招聘窗口 2026-01-01 至 2026-12-31；国籍与陆生资格未确认，需向所里询问。<br>官网原句：“2026-01-01 ~ 2026-12-31” |
 | 2026-12-31 | [NTU 总统博士后研究员（PPF）](https://www.ntu.edu.sg/research/research-careers/presidential-postdoctoral-fellowship-(ppf)) | 新加坡 | 博后 | 带薪岗位 | ✅ 可申 | Wallenberg-NTU 总统博士后 2027 轮申请截止 2026-12-31 23:59（新加坡时间）；推荐人报告 2027-01-07 前提交。<br>官网原句：“(Application closes on 31 December 2026, Singapore Time UTC/GMT+8.” |
 | 2026-12-31 | [南安普顿大学 CSC 合作博士奖学金](https://www.southampton.ac.uk/study/fees-funding/scholarships/partnerships-china-scholarship-council) | 英国 | 博士 | 全奖（学费＋生活费） | ✅ 可申 | CSC 合作奖学金，学校承担学费、CSC 承担生活费；需获 Southampton 博士录取并经学院推荐，截止英国时间 2026-12-31 16:00。<br>官网原句：“31 December 2026, 4pm UK time” |
