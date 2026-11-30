@@ -361,17 +361,29 @@ def wd_api(url: str) -> str:
     return f"{m.group(1)}/wday/cxs/{m.group(2)}/{m.group(3)}{m.group(4)}" if m else url
 
 
+WD_MAX_429 = 3
+
+
 def wd_urls(f: Fetcher, max_pages: int) -> list[tuple[str, str]]:
     out: dict[str, str] = {}
+    blocked: set[str] = set()  # 收到 429 的 Workday 节点（wd1 / wd3 / wd105 …）
     for school, sitemap, country in WORKDAY:
+        node = re.search(r"\b(wd\d+)\.myworkday", sitemap)
+        node = node.group(1) if node else "wd"
+        if node in blocked:  # 同一节点刚给过 429：不再请求它上面的学校
+            continue
         try:
             xml = htmllib.unescape(f.get(sitemap).text)
         except Exception as e:  # noqa: BLE001 某校被拦或下线：跳过该校
             print(f"[workday] {school} 站点地图失败：{type(e).__name__}")
-            # 429（请求太多）：Workday 各校共用一套服务，再试别的学校也一样，今天到此为止，不硬闯
+            # 429 是按 Workday 节点给的：11-30 核对 wd3 上的 Aalto、UQ、Macquarie、RMIT 都 429，同时 wd1 / wd105 等正常。
+            # 所以跳过这个节点上的学校、其他节点照常；WD_MAX_429 个节点都 429 才当作整体限流，今天到此为止，不硬闯
             if getattr(getattr(e, "response", None), "status_code", None) == 429:
-                print("[workday] 收到 429，今天停止采集 Workday（已收录的岗位保留）")
-                break
+                blocked.add(node)
+                print(f"[workday] {node} 节点收到 429，今天跳过该节点上的学校")
+                if len(blocked) >= WD_MAX_429:
+                    print(f"[workday] {len(blocked)} 个节点收到 429，今天停止采集 Workday（已收录的岗位保留）")
+                    break
             continue
         tenant = re.search(r"//(?:([\w-]+)\.wd\d+\.myworkdayjobs\.com|wd\d+\.myworkdaysite\.com/recruiting/([\w-]+))", sitemap)
         tenant = (tenant.group(1) or tenant.group(2)) if tenant else "wd"

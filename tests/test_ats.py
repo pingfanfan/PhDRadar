@@ -331,7 +331,7 @@ def test_cardiff_eploy_sitemap():
     assert row["title"] == "Research Associate in Computational Catalysis"
 
 
-def test_workday_stops_on_429():
+def test_workday_stops_after_consecutive_429():
     import requests
 
     class F429:
@@ -343,4 +343,31 @@ def test_workday_stops_on_429():
             resp.status_code = 429
             raise requests.HTTPError("429 Client Error: Too Many Requests", response=resp)
 
-    assert ats.wd_urls(F429(), 1) == [] and F429.calls == 1
+    nodes = len({__import__('re').search(r'(wd\d+)\.myworkday', u).group(1) for _, u, _ in ats.WORKDAY})
+    assert ats.wd_urls(F429(), 1) == [] and F429.calls == min(ats.WD_MAX_429, nodes)
+
+
+def test_workday_skips_single_blocked_school():
+    # 11-30：只有 Aalto 一所 429（Cloudflare），其余学校正常——不能因为一所被拦就整天采 0 条
+    import requests
+    first = ats.WORKDAY[0][1]  # Aalto，wd3
+    same = ats.WORKDAY[1][1]  # NTU，也在 wd3：跳过，不再请求
+    other = ats.WORKDAY[2][1]  # NUS，wd1
+    loc = other.rsplit("/", 1)[0] + "/job/Singapore/Research-Fellow_R0001"
+
+    asked = []
+
+    class F:
+        def get(self, url):
+            asked.append(url)
+            if url == first:
+                resp = requests.Response()
+                resp.status_code = 429
+                raise requests.HTTPError("429", response=resp)
+
+            class R:
+                text = f"<url><loc>{loc}</loc></url>" if url == other else "<urlset></urlset>"
+            return R()
+
+    got = ats.wd_urls(F(), 1)
+    assert [j for j, _ in got] == ["nus-R0001"] and same not in asked
