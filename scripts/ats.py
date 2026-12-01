@@ -362,6 +362,7 @@ def wd_api(url: str) -> str:
 
 
 WD_MAX_429 = 3
+WD_DELAY = 3.0
 
 
 def wd_urls(f: Fetcher, max_pages: int) -> list[tuple[str, str]]:
@@ -372,6 +373,9 @@ def wd_urls(f: Fetcher, max_pages: int) -> list[tuple[str, str]]:
         node = node.group(1) if node else "wd"
         if node in blocked:  # 同一节点刚给过 429：不再请求它上面的学校
             continue
+        host = re.match(r"https://([^/]+)", sitemap).group(1)
+        if hasattr(f, "host_delay"):  # 12-01：wd1 / wd3 / wd5 连日 429，放慢到每 WD_DELAY 秒一次（站点地图与岗位接口同一主机）
+            f.host_delay[host] = max(f.host_delay.get(host, 0), WD_DELAY)
         try:
             xml = htmllib.unescape(f.get(sitemap).text)
         except Exception as e:  # noqa: BLE001 某校被拦或下线：跳过该校

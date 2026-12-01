@@ -371,3 +371,18 @@ def test_workday_skips_single_blocked_school():
 
     got = ats.wd_urls(F(), 1)
     assert [j for j, _ in got] == ["nus-R0001"] and same not in asked
+
+
+def test_workday_slows_down_per_host():
+    class F:
+        host_delay = {}
+
+        def get(self, url):
+            class R:
+                text = "<urlset></urlset>"
+            return R()
+
+    f = F()
+    ats.wd_urls(f, 1)
+    host = ats.WORKDAY[0][1].split("/")[2]
+    assert f.host_delay[host] == ats.WD_DELAY
