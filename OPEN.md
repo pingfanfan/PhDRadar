@@ -1,10 +1,10 @@
 # 现在可以申请的带奖博士 / 博后
 
-> 生成日期：2026-11-30。共 **214** 条，每一条都由核实员打开官网正文、确认“今天仍可申请”（或即将开放），并摘录了官网原句作证据。截止日已过的会自动移出；滚动招生条目每 14 天复核一次。
+> 生成日期：2026-12-01。共 **196** 条，每一条都由核实员打开官网正文、确认“今天仍可申请”（或即将开放），并摘录了官网原句作证据。截止日已过的会自动移出；滚动招生条目每 14 天复核一次。
 > 截止时间以官网为准（注意时区），投递前请再打开官网确认。“中国学生”一列只反映官网是否写明国际生可申请。
 
-- [30 天内截止](#30-天内截止)（133）
-- [之后截止](#之后截止)（81）
+- [30 天内截止](#30-天内截止)（119）
+- [之后截止](#之后截止)（77）
 - [滚动招生 / 招满为止](#滚动招生--招满为止)（0）
 - [即将开放](#即将开放)（0）
 
@@ -12,24 +12,6 @@
 
 | 截止 | 机会 | 地区 | 层次 | 资助 | 中国学生 | 说明 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2026-11-30 | [奥胡斯大学经济系 ACE 岗位页](https://econ.au.dk/ace/vacancies) | 丹麦 | 博士、博后 | 带薪岗位 | ❔ 官网未写明 | 博后岗位 Econometrics 目标截止 2026-11-30，开始时间为 2027 夏季或秋季；页面未列博士岗位。<br>官网原句：“Target deadline: 30 November 2026.” |
-| 2026-11-30 | [奥胡斯大学 计算质谱成像与空间代谢组学博士 · 招生](https://phd.tech.au.dk/for-applicants/apply-here/saeropslag/phd-position-in-computational-mass-spectrometry-imaging-and-spatial-metabolomics) | 丹麦 | 博士 | 带薪岗位 | ❔ 官网未写明 | 页面写截止 2026-11-30 23:59 CET，计划 2027-02-01 入学；需相关专业硕士学位。<br>官网原句：“Application deadline is 30 November 2026 at 23:59 CET.” |
-| 2026-11-30 | [布里斯托大学 CSC 联合博士奖学金申请指南](https://www.bristol.ac.uk/students/support/finances/scholarships/china-scholarship-council/application-guidance) | 英国、中国内地 | 博士 | 全奖（学费＋生活费） | ✅ 可申 | 校内 CSC-UoB 联合博士奖学金申请截止 2026-11-30 12:00（英国时间）；获录取后约 2027 年 3–4 月再向 CSC 申请。<br>官网原句：“by 12 noon (UK time) on Monday 30 November 2026.” |
-| 2026-11-30 | [布里斯托大学 CSC 博士奖学金](https://www.bristol.ac.uk/students/support/finances/scholarships/china-scholarship-council/) | 英国 | 博士 | 全奖（学费＋生活费） | ✅ 可申 | 2027 入学的大学 PhD 申请截止 2026 年 11 月 30 日中午（英国时间）；CSC 申请约在 2027 年 3–4 月，仅限中国大陆永久居民。<br>官网原句：“by 12 noon (UK time) on Monday 30 November 2026” |
-| 2026-11-30 | [瑞士政府卓越奖学金（ETH 页面）](https://ethz.ch/en/studies/non-degree-courses/sges.html) | 瑞士 | 博士 | 仅生活费 | ❔ 官网未写明 | 申请期为 2026 年 8 月 20 日至 11 月 30 日；需先获 ETH 教授同意并出具邀请函，之后经 Go-ESKAS.ch 提交；页面称博后奖学金已不接受申请。<br>官网原句：“(from 20 August to 30 November, 2026)” |
-| 2026-11-30 | [ETH 可持续供应链管理博士岗位](https://jobs.ethz.ch/job/view/JOPG_ethz_QTalV0i5PTKnk4q8kN) | 瑞士 | 博士 | 带薪岗位 | ❔ 官网未写明 | 供应链管理组博士岗位，正文写截止 2026 年 11 月 30 日，滚动评审，需通过 ETH 在线门户提交。<br>官网原句：“The application deadline is November 30, 2026.” |
-| 2026-11-30 | [IMPRS-CPQM 量子材料化学与物理国际博士学院（MPI 固体化学物理所 / TU Dresden / St Andrews）](https://imprs-cpqm.mpg.de/apply-now) | 德国 | 博士 | 官网未写明 | ❔ 官网未写明 | 页面称当前招生窗口请于 2026 年 11 月 30 日前提交，之后全年接收并逐份处理；2027 年入学者最晚 2027 年 9 月开始项目。<br>官网原句：“We currently have an open call for applications.” |
-| 2026-11-30 | [亚琛工大 Käte Hamburger Kolleg「Cultures of Research」](https://khk.rwth-aachen.de/?p=16676) | 德国 | 博后 | 全奖（学费＋生活费） | ✅ 可申 | 2027/28 轮，驻地研究 6–12 个月，2027 年 10 月起，页面称提供全额资助，申请截止 2026-11-30。<br>官网原句：“The deadline for applications is November 30, 2026.” |
-| 2026-11-30 | [斯坦福 KIPAC 博士后奖学金（Kavli / Porat / Bunyan 等）](https://kipac.stanford.edu/opportunities) | 美国 | 博后 | 带薪岗位 | ❔ 官网未写明 | 2027 轮 Panofsky Fellowship（SLAC 五年期博后）申请截止为 2026-11-30 太平洋时间 20:59；其他博后奖项每年 11 月截止。<br>官网原句：“Applications due November 30, 2026, 8:59 pm PT.” |
-| 2026-11-30 | [曼彻斯特大学–北京大学双学位博士（Dual-award）](https://www.se.manchester.ac.uk/study/postgraduate-research/degrees-and-projects/dual-and-joint-awards/peking/) | 英国、中国内地 | 博士 | 全奖（学费＋生活费） | 🟡 部分可申 | 正文称 2026 年 10 月 12 日所在周起对已批准项目开放申请，2026-11-30 截止；中国大陆籍申请者须通过北京大学申请。<br>官网原句：“and will close on 30 November 2026” |
-| 2026-11-30 | [麦克马斯特大学研究生奖学金速览](https://gs.mcmaster.ca/fast-facts-about-graduate-scholarships/) | 加拿大 | 博士 | 视项目而定 | 🟡 部分可申 | 页面列出 2026–27 学年校内奖学金（scholarships）申请窗口为 2026 年 9 月 25 日至 11 月 30 日，国际生仅限择优类奖项。<br>官网原句：“November 30, 2026” |
-| 2026-11-30 | [PSL / Institut Curie 免疫学博士后岗位（2026）](https://recrutement.psl.eu/en/node/9995) | 法国 | 博后 | 带薪岗位 | ❔ 官网未写明 | 正文写明截止 2026-11-30，计划 2026-12-01 入职；页面要求博士学位与英语能力。<br>官网原句：“Deadline for application: November 30th 2026” |
-| 2026-11-30 | [京都大学数理解析研究所（RIMS）Project Fellow](https://www.kurims.kyoto-u.ac.jp/kyoten/en/kobo/2027pE/guidelines2027p_fellow.pdf) | 日本 | 博后 | 带薪岗位 | ❔ 官网未写明 | 京都大学 RIMS Project Fellow 推荐截止 2026-11-30（2027 学年），需由所内研究项目负责人推荐，博士学位须已获得或入职前可获得。<br>官网原句：“November 30, 2026 for the academic year 2027” |
-| 2026-11-30 | [斯坦福 Doerr 可持续发展学院 Dean's 博士后奖](https://earth.stanford.edu/about-school/dei/postdoctoral-resources/postdoctoral-fellowship-program) | 美国 | 博后 | 带薪岗位 | ✅ 可申 | Dean's 博后年薪 $85,000（最长两年），另加 $10,000/年经费；须通过官网门户申请，页面称斯坦福教师提名信不予考虑。<br>官网原句：“Monday, November 30, 2026” |
-| 2026-11-30 | [瑞典战略研究基金会（SSF）研究所博士生招募 2026](https://strategiska.se/en/press-release/apply-for-ssf-research-institute-phd-student-2026/) | 瑞典 | 博士 | 带薪岗位 | ❔ 官网未写明 | 正文写明申请截止 2026 年 11 月 30 日 14:00（瑞典时间），项目开始时间在 2027 年 8 月 1 日至 12 月 31 日之间；需大学与研究所各一名导师。<br>官网原句：“November 30, 2026, at 2:00 p.m” |
-| 2026-11-30 | [卢森堡大学 YADIAS 高等研究院博士研究员（2026 征集）](https://yadias.uni.lu/?p=457) | 卢森堡 | 博士 | 带薪岗位 | ✅ 可申 | 页面：2026-09-01 开放申请，2026-11-30 14:00（CET）截止；需先确定两名导师，并提供可入读卢森堡博士的硕士学位证明。<br>官网原句：“Proposal submission deadline: 30 November 2026 @ 2pm CET.” |
-| 2026-11-30 | [La Rochelle Université · 博士合同 Allocation doctorale 2027 征集](https://www.univ-larochelle.fr/wp-content/uploads/AAP_AllocDoc_2027.pdf) | 法国 | 博士 | 带薪岗位 | ❔ 官网未写明 | 拉罗谢尔大学 2027 批次博士合同征集，截止 2026-11-30；由课题负责人经实验室提交，学生需先与导师确定课题，国际生资格正文未写。<br>官网原句：“Date de clôture : 30 novembre 2026” |
-| 2026-11-30 | [卢森堡大学 YADIAS 博士研究员岗位（2026 轮）](https://yadias.uni.lu/call-information/) | 卢森堡 | 博士 | 带薪岗位 | ✅ 可申 | 2026 轮提案截止 2026 年 11 月 30 日 14:00（CET）；须持认可硕士学位且尚未取得博士学位，任何国籍均可申请。<br>官网原句：“Proposal submission deadline: 30 November 2026 @ 2pm CET.” |
 | 2026-12-01 | [曼彻斯特 Alliance 商学院 PhD（2027 入学）](https://www.manchester.ac.uk/study/postgraduate-research/programmes/list/19379/phd-business-and-management/) | 英国 | 博士 | 全奖（学费＋生活费） | ✅ 可申 | 大学内部竞争（含 AMBS 奖学金）截止 2026-12-01；自筹或已有外部资助者的 2027 年 9 月入学申请截止 2027-06-30；需英国一等或 2:1 或同等学历。<br>官网原句：“1 December 2026.” |
 | 2026-12-01 | [哈佛肯尼迪学院 Belfer 中心 国际安全项目（ISP）研究员](https://www.belfercenter.org/fellowship/international-security-program-fellowship) | 美国 | 博士、博后 | 半奖 / 部分资助 | ❔ 官网未写明 | 2027–28 学年申请已于 2026 年 10 月 1 日开放，12 月 1 日截止；页面未写明国际申请人资格。<br>官网原句：“The fellowship application period for the 2027–2028 academic year will open Thursday, October 1, 2026 and close Tuesday, December 1, 2026.” |
 | 2026-12-01 | [UC Berkeley 能源与资源集团（ERG）博士招生](https://erg.berkeley.edu/graduate-programs/graduate-admissions) | 美国 | 博士 | 官网未写明 | ❔ 官网未写明 | 页面称 2027 年秋季入学的 ERG 申请门户已开放，截止后不接受申请（除非导师证明特殊情况）；资助方案可能与录取通知分开提供。<br>官网原句：“for fall 2027 admissions is open now, and will close on December 1, 2026.” |
@@ -145,15 +127,15 @@
 | 2026-12-18 | [悉尼大学国际生研究奖学金](https://sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html) | 澳大利亚 | 博士 | 全奖（学费＋生活费） | ✅ 可申 | RTP 奖学金 2027 年 Research Period 3 和 4 的提交截止为 2026-12-18；2027 年 Period 1 和 2 的截止 2026-09-11 已过。<br>官网原句：“18 December 2026” |
 | 2026-12-20 | [TSE-IAST 政治经济学博士后（2027 年 1 月入职）](https://www.tse-fr.eu/sites/default/files/TSE/documents/doc/document/2027_TSE-IAST_Political_Economy.pdf) | 法国 | 博后 | 带薪岗位 | ❔ 官网未写明 | 正文写明申请截止 2026-12-20，入职 2027-01-01（最晚 2027-09-01），为期两年；申请材料以英文发送至指定邮箱。<br>官网原句：“Application deadline: December 20th, 2026.” |
 | 2026-12-30 | [越南科学技术大学（USTH）2026 联合培养博士（co-tutelle）岗位](https://usth.edu.vn/en/call-for-co-tutelle-partners-and-phd-subjects-2026-11462/) | VN | 博士 | 半奖 / 部分资助 | ❔ 官网未写明 | 页面写明 2026 年 12 月 30 日前滚动接受申请，名额招满即关闭；需找到法国或其他欧洲合作方导师。<br>官网原句：“Applications are accepted on a rolling basis until December 30, 2026 and will close once all positions are filled.” |
+| 2026-12-31 | [中央研究院资讯科学研究所 Research Fellow 招聘](https://web.iis.sinica.edu.tw/en/page/Recruitment/ResearchFellows.html) | 中国台湾 | 博后 | 带薪岗位 | ❔ 官网未写明 | 页面写明招聘窗口 2026-01-01 至 2026-12-31；国籍与陆生资格未确认，需向所里询问。<br>官网原句：“2026-01-01 ~ 2026-12-31” |
+| 2026-12-31 | [NTU 总统博士后研究员（PPF）](https://www.ntu.edu.sg/research/research-careers/presidential-postdoctoral-fellowship-(ppf)) | 新加坡 | 博后 | 带薪岗位 | ✅ 可申 | Wallenberg-NTU 总统博士后 2027 轮申请截止 2026-12-31 23:59（新加坡时间）；推荐人报告 2027-01-07 前提交。<br>官网原句：“(Application closes on 31 December 2026, Singapore Time UTC/GMT+8.” |
+| 2026-12-31 | [南安普顿大学 CSC 合作博士奖学金](https://www.southampton.ac.uk/study/fees-funding/scholarships/partnerships-china-scholarship-council) | 英国 | 博士 | 全奖（学费＋生活费） | ✅ 可申 | CSC 合作奖学金，学校承担学费、CSC 承担生活费；需获 Southampton 博士录取并经学院推荐，截止英国时间 2026-12-31 16:00。<br>官网原句：“31 December 2026, 4pm UK time” |
+| 2026-12-31 | [Unoesc 2026 年外国学生硕博连续流征集（巴西私立大学）](https://www.unoesc.edu.br/wp-content/uploads/2026/03/1.-EDITAL-N.-15-Stricto-Estrangeiros-Fluxo-Continuo-para-2026.pdf) | 巴西 | 博士 | 仅免学费 | 🟡 部分可申 | edital 称名额满即止，最晚 2026-12-31；面向外国学生的硕博连续流，每个项目 1 个博士奖学金名额，目标为 2026 年内入学。<br>官网原句：“disponíveis até o preenchimento das vagas, conforme item 2.1” |
 
 ## 之后截止
 
 | 截止 | 机会 | 地区 | 层次 | 资助 | 中国学生 | 说明 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-31 | [中央研究院资讯科学研究所 Research Fellow 招聘](https://web.iis.sinica.edu.tw/en/page/Recruitment/ResearchFellows.html) | 中国台湾 | 博后 | 带薪岗位 | ❔ 官网未写明 | 页面写明招聘窗口 2026-01-01 至 2026-12-31；国籍与陆生资格未确认，需向所里询问。<br>官网原句：“2026-01-01 ~ 2026-12-31” |
-| 2026-12-31 | [NTU 总统博士后研究员（PPF）](https://www.ntu.edu.sg/research/research-careers/presidential-postdoctoral-fellowship-(ppf)) | 新加坡 | 博后 | 带薪岗位 | ✅ 可申 | Wallenberg-NTU 总统博士后 2027 轮申请截止 2026-12-31 23:59（新加坡时间）；推荐人报告 2027-01-07 前提交。<br>官网原句：“(Application closes on 31 December 2026, Singapore Time UTC/GMT+8.” |
-| 2026-12-31 | [南安普顿大学 CSC 合作博士奖学金](https://www.southampton.ac.uk/study/fees-funding/scholarships/partnerships-china-scholarship-council) | 英国 | 博士 | 全奖（学费＋生活费） | ✅ 可申 | CSC 合作奖学金，学校承担学费、CSC 承担生活费；需获 Southampton 博士录取并经学院推荐，截止英国时间 2026-12-31 16:00。<br>官网原句：“31 December 2026, 4pm UK time” |
-| 2026-12-31 | [Unoesc 2026 年外国学生硕博连续流征集（巴西私立大学）](https://www.unoesc.edu.br/wp-content/uploads/2026/03/1.-EDITAL-N.-15-Stricto-Estrangeiros-Fluxo-Continuo-para-2026.pdf) | 巴西 | 博士 | 仅免学费 | 🟡 部分可申 | edital 称名额满即止，最晚 2026-12-31；面向外国学生的硕博连续流，每个项目 1 个博士奖学金名额，目标为 2026 年内入学。<br>官网原句：“disponíveis até o preenchimento das vagas, conforme item 2.1” |
 | 2027-01-01 | [耶鲁大学东亚研究理事会（CEAS）博士后 Associates 项目](https://macmillan.yale.edu/eastasia/postdoctoral-program) | 美国 | 博后 | 官网未写明 | ❔ 官网未写明 | 页面写明在线申请截止为 2027 年 1 月 1 日 11:59 PM EST，并称申请于 2026 年 10 月开放。<br>官网原句：“11:59 PM EST, Friday, January 1st, 2027” |
 | 2027-01-04 | [拉夫堡大学–CSC 全额学费博士奖学金](https://lboro.ac.uk/study/postgraduate/fees-funding/research-degree-funding/china-scholarship-council/) | 英国 | 博士 | 全奖（学费＋生活费） | ✅ 可申 | 2027 年 10 月入学；大学 PhD 申请截止 2027 年 1 月 4 日；需同时在 CSC 网申，CSC 截止以其公告为准。<br>官网原句：“4 January 2027” |
 | 2027-01-06 | [CENTA（中英格兰 NERC 培训联盟）博士奖学金](https://centa.ac.uk/apply/) | 英国 | 博士 | 半奖 / 部分资助 | 🟡 部分可申 | 2027 年秋季入学；国际生可申但至多占 30% 名额，CENTA 只付本土学费，学费差额需自行解决。课题多于名额，择优录取。<br>官网原句：“The deadline for submission of applications for our project-based studentships is 23:59 GMT on Wednesday 6th January 2027.” |
