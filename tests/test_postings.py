@@ -601,3 +601,30 @@ def test_jac_sitemap_and_2026_layout():
     # 没写津贴、正文也没说有资助：不收
     bare = JAC_2026.replace("£21,805", "Not specified").replace("fully funded ", "")
     assert cp.jac_detail("X", "u", bare, "2026-11-27")[1] == "未写资助"
+
+
+def test_jac_sitemap_index_2026_12():
+    # 12-01 起：robots.txt 写 sitemapindex.xml → sitemap0.xml，链接不带协议；旧 sitemap.xml 404
+    import requests
+
+    class F:
+        asked = []
+
+        def get(self, url):
+            F.asked.append(url)
+            if url.endswith("/sitemap.xml"):
+                resp = requests.Response()
+                resp.status_code = 404
+                raise requests.HTTPError("404", response=resp)
+
+            class R:
+                text = ("<sitemapindex><sitemap><loc>https://www.jobs.ac.uk/sitemap0.xml</loc></sitemap></sitemapindex>"
+                        if url.endswith("sitemapindex.xml") else
+                        "<urlset><url><loc>www.jobs.ac.uk/search</loc></url>"
+                        "<url><loc>www.jobs.ac.uk/job/DSV245/phd-studentship-robust-bayesian</loc></url>"
+                        "<url><loc>www.jobs.ac.uk/job/DQH655/faculty-position-in-economics</loc></url></urlset>")
+            return R()
+
+    got = cp.jac_urls(F(), 1)
+    assert got == [("DSV245", "https://www.jobs.ac.uk/job/DSV245/phd-studentship-robust-bayesian")]
+    assert not any(u.endswith("/sitemap.xml") for u in F.asked)

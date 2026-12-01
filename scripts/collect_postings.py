@@ -176,17 +176,32 @@ JAC = "https://www.jobs.ac.uk"
 # 11-27 起 jobs.ac.uk 改版：搜索页的筛选参数失效（返回全部职位、翻页改为 ?page=N），
 # 改读站点地图（robots.txt “Allow: /”，并写明 Sitemap）：sitemap.xml 列出全部在招职位，
 # 链接里的英文短名能看出博士 / 博后，只抓这些岗位的详情页
-JAC_SITEMAP = JAC + "/sitemap.xml"
-JAC_LOC = re.compile(r"<loc>https://www\.jobs\.ac\.uk(/job/([A-Z0-9]+)/[^<]+)</loc>")
+# 12-01 起站点地图改到 robots.txt 写明的 sitemapindex.xml → sitemap0.xml，链接不带 https://：先读索引，索引失败再试旧的 sitemap.xml
+JAC_SITEMAPS = [JAC + "/sitemapindex.xml", JAC + "/sitemap.xml"]
+JAC_LOC = re.compile(r"<loc>(?:https?://)?www\.jobs\.ac\.uk(/job/([A-Z0-9]+)/[^<]+)</loc>")
+JAC_INDEX = re.compile(r"<sitemap>\s*<loc>\s*((?:https?://)?www\.jobs\.ac\.uk/[^<\s]+\.xml)\s*</loc>")
 JAC_FUNDED = re.compile(r"fully[\s-]funded|stipend|tax[\s-]free|maintenance (?:grant|allowance)|studentship (?:covers|includes|provides)", re.I)
 JAC_SLUG = re.compile(r"ph-?d|doctoral|doctorate|studentship|post-?doc|postdoctoral|research-(?:fellow|associate)", re.I)
 
 
 def jac_urls(f: Fetcher, max_pages: int) -> list[tuple[str, str]]:
     seen: dict[str, str] = {}
-    for path, jid in JAC_LOC.findall(f.get(JAC_SITEMAP).text):
-        if JAC_SLUG.search(path):
-            seen.setdefault(jid, JAC + path)
+    err: Exception | None = None
+    for top in JAC_SITEMAPS:
+        try:
+            xml = f.get(top).text
+        except Exception as e:  # noqa: BLE001
+            err = e
+            continue
+        children = [u if u.startswith("http") else "https://" + u for u in JAC_INDEX.findall(xml)]
+        for x in [f.get(u).text for u in children] if children else [xml]:
+            for path, jid in JAC_LOC.findall(x):
+                if JAC_SLUG.search(path):
+                    seen.setdefault(jid, JAC + path)
+        if seen:
+            return list(seen.items())
+    if err:
+        raise err
     return list(seen.items())
 
 
