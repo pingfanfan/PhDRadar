@@ -628,3 +628,13 @@ def test_jac_sitemap_index_2026_12():
     got = cp.jac_urls(F(), 1)
     assert got == [("DSV245", "https://www.jobs.ac.uk/job/DSV245/phd-studentship-robust-bayesian")]
     assert not any(u.endswith("/sitemap.xml") for u in F.asked)
+
+
+def test_linguistlist_country_from_website():
+    import platforms_boards as b2
+    assert b2.ll_country("linguistics.ku.edu") == "US"
+    assert b2.ll_country("www.tcd.ie") == "IE"
+    assert b2.ll_country("www.unige.ch") == "CH"
+    assert b2.ll_country("www.manchester.ac.uk") == "UK"
+    assert b2.ll_country("www.hpsl-linguistics.org") == ""  # 通用域名：不猜
+    assert b2.ll_country("lab.ai") == "" and b2.ll_country("") == ""

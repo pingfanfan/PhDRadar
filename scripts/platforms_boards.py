@@ -226,6 +226,20 @@ def ll_urls(f: Fetcher, max_pages: int) -> list[tuple[str, str]]:
     return list(out.items())
 
 
+# 页面没有地点栏：只按机构官网（Web Address）的国家代码顶级域名判断国家，.edu 是美国高校专用；
+# .org / .com / .eu 等通用域名，以及常被当通用域名用的 .io / .ai / .co / .me / .tv 留空，不猜
+LL_GENERIC_TLD = {"io", "ai", "co", "me", "tv", "cc", "ly", "fm", "app", "eu"}
+
+
+def ll_country(host: str) -> str:
+    tld = host.lower().rsplit(".", 1)[-1] if "." in host else ""
+    if tld == "edu":
+        return "US"
+    if len(tld) != 2 or tld in LL_GENERIC_TLD:
+        return ""
+    return {"gb": "UK"}.get(tld, tld.upper())
+
+
 def ll_detail(jid: str, url: str, raw: str, today: str) -> tuple[dict | None, str]:
     text = page_text(raw)
     subj = re.search(r"Subject:\s*(.{5,250}?)\s+E-mail this message", text)
@@ -244,11 +258,13 @@ def ll_detail(jid: str, url: str, raw: str, today: str) -> tuple[dict | None, st
             not (_any(_FUNDED, body) or re.search(r"stipends|funding|[$€£]\s?\d", body, re.I)):
         return None, "未写资助或自费"
     org = re.search(r"Institution/Organization:\s*(.{2,150}?)\s+(?:Department|Web Address|Level|Duties):", text)
+    web = re.search(r"Web Address:\s*https?://([^/\s]+)", text)
     cur = r"(?:[$€£]|USD|EUR|GBP|CHF|CAD|AUD)"
     pay = re.search(rf"(?:salary|stipends?)[^.]{{0,80}}?{cur}\s?[\d,.]+[^.]{{0,40}}|{cur}\s?[\d,]{{5,}}[^.]{{0,40}}", body, re.I)
     return {
         "id": f"linguistlist:{jid}", "title": title[:200], "url": url, "org": (org.group(1) if org else "")[:120],
-        "country": "", "place": "", "level": level, "deadline": deadline, "quote": m.group(0), "funding_for": "",
+        "country": ll_country(web.group(1) if web else ""), "place": "", "level": level, "deadline": deadline,
+        "quote": m.group(0), "funding_for": "",
         "amount": (pay.group(0).strip() if pay else "")[:200], "cn": cp.cn_of(body),
         "flags": cp.flags_of(body), "via": "LINGUIST List",
     }, "收录"
