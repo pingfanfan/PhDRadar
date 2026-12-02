@@ -1,0 +1,10 @@
+body{margin:0;font:16px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans SC","PingFang SC",sans-serif;
+color:#1a1a1f;background:#fafafa}main{max-width:760px;margin:0 auto;padding:24px 16px 48px}a{color:#1d4ed8}
+h1{font-size:1.45rem;line-height:1.35;margin:.4em 0}h2{font-size:1.1rem;margin:1.6em 0 .4em}nav{font-size:.9rem;color:#555}
+.k{display:inline-block;margin:0 .4em .3em 0;padding:.05em .55em;border-radius:6px;background:#eef;font-size:.85rem}
+dl{display:grid;grid-template-columns:7em 1fr;gap:.35em 1em;margin:1em 0}dt{color:#555}dd{margin:0}
+blockquote{margin:.4em 0;padding:.2em .9em;border-left:3px solid #ccd;color:#444;font-size:.92rem}
+.go{display:inline-block;margin:1.2em 0;padding:.55em 1.2em;border-radius:8px;background:#16161a;color:#fff;text-decoration:none}
+ul.l{padding-left:1.1em}ul.l li{margin:.35em 0}small,.m{color:#666;font-size:.85rem}
+@media (prefers-color-scheme:dark){body{background:#121214;color:#e6e6ea}a{color:#8ab4ff}.k{background:#24243a}
+blockquote{border-color:#446;color:#bbb}.go{background:#e6e6ea;color:#121214}dt,nav,small,.m{color:#aaa}}

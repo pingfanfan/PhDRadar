@@ -40,6 +40,7 @@
 - 首页是 `web/` 里的 React 应用（Vite + shadcn/ui Nova、Lucide、Motion、react-resizable-panels、dnd-kit、Zustand；说明见 `web/README.md`）。能用这些已有依赖表达的，不要自己写组件和行为，也不要引入功能重复的库。
 - 改了 `web/` 就运行 `cd web && npm run build`，提交生成的根目录 `index.html` 与 `app/`。日常数据更新不需要重新构建：数据由 `scripts/build_site.py` 写到 `assets/`，前端运行时读取。
 - 旧版单页 `classic.html`（模板 `scripts/site_template.html`）保留作备用。
+- 搜索引擎收录：首页是前端渲染的，搜索引擎看不到内容；`scripts/build_static.py`（build_site.py 调用）把每个现在可申请的机会写成静态页 `p/<编号>.html`、按国家分组页与 `sitemap.xml`。这些文件私有库忽略、只在公开仓库提交（`.gitignore` 里 `# >>> 仅私有库` 一段，make_public.py 同步时去掉）。根目录 `<32 位十六进制>.txt` 是 IndexNow 密钥文件（公开的，不是机密）。
 
 ## 常用命令
 
@@ -72,7 +73,7 @@ python scripts/probe_sources.py          # 真实核查信源 + 试跑抓取器�
 - **每日岗位更新**（北京时间）：09:23 公开仓库 PhDRadar 的 `postings` 工作流用 `-s actions` 采集只对 GitHub Actions 开放的平台（`collect_postings.ACTIONS`，目前是 FindAPhD）；11:17 本地任务依次运行
   `collect_postings.py`（本地默认清单；新平台的适配器写在 `scripts/platforms_*.py`，自动注册；大学自己的招聘系统 Workday / SuccessFactors / Oracle / PageUp / ReachMee 的通用适配器与学校清单在 `scripts/ats.py`，加学校只改清单）→ `import_postings.py`（一次并回 `ACTIONS` 里的全部平台）→ `discover.py`（在招导师线索）→ 为新岗位写简介（`research/intro-prompt.md` + `apply_intros.py`）→
   新岗位的申请须知字段（`enrich_postings.py fetch` → `bundle --dir D` → 每批派一个 Sonnet 子代理按 `research/enrich-prompt.md` 写 `D/out-*.yml` → `apply --dir D`，结果在 `_data/posting_fields.yml`）→
-  `access_report.py`（平台接入状态与核对过信源能否打开，写 `docs/access.md`）→ `build_site.py` → 提交 → `make_public.py` 同步公开站。
+  `access_report.py`（平台接入状态与核对过信源能否打开，写 `docs/access.md`）→ `build_site.py` → 提交 → `make_public.py` 同步公开站 → 公开站推送、Pages 部署完后 `python scripts/indexnow.py /home/user/phdradar --since <推送前的提交>` 通知搜索引擎。
 - `/review-discoveries`：人工/Claude 审核自动发现的在招导师与候选信源。
 - 所有自动任务都直接推送到 `main`，推送前务必 `git pull --rebase`。
 

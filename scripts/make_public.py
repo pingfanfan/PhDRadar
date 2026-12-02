@@ -10,6 +10,7 @@
 """
 from __future__ import annotations
 
+import re
 import shutil
 import subprocess
 import sys
@@ -86,6 +87,9 @@ def main() -> int:
             shutil.copy2(src, out)
             continue
         out.write_text(text.replace("PhDRadar", PUBLIC_NAME), encoding="utf-8")
+    gi = dest / ".gitignore"  # 私有库忽略、公开仓库要提交的生成文件（静态页、sitemap）：去掉带标记的行
+    if gi.exists():
+        gi.write_text(re.sub(r"# >>> 仅私有库.*?# <<< 仅私有库\n?", "", gi.read_text(encoding="utf-8"), flags=re.S), encoding="utf-8")
     for f, data in owned.items():
         (dest / f).parent.mkdir(parents=True, exist_ok=True)
         (dest / f).write_bytes(data)

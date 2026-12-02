@@ -183,6 +183,8 @@ def main() -> int:
     n_feeds = write_feeds(rows, ROOT)
     from build_api import write_api
     write_api(rows, ROOT)
+    from build_static import write_static  # 给搜索引擎的静态页面 p/ 与 sitemap.xml
+    n_static = write_static(rows, LABELS, ROOT, datetime.now(timezone.utc).date().isoformat())
     from rank_rules import rules as rank_rules
     (ROOT / "assets" / "rank-rules.json").write_text(json.dumps(rank_rules(DISC_WORDS), ensure_ascii=False, separators=(",", ":")),
                                                      encoding="utf-8")
@@ -199,7 +201,7 @@ def main() -> int:
     }.items():
         page = page.replace(key, val)
     (ROOT / "classic.html").write_text(page, encoding="utf-8")
-    print(f"首页：现在可申请 {sum(1 for r in rows if r.get('o'))} · 已核对 {len(verified)} / 全部 {len(rows)} 条 → classic.html, assets/catalog.json；订阅源 {n_feeds} 个 → feeds/")
+    print(f"首页：现在可申请 {sum(1 for r in rows if r.get('o'))} · 已核对 {len(verified)} / 全部 {len(rows)} 条 → classic.html, assets/catalog.json；订阅源 {n_feeds} 个 → feeds/；静态页 {n_static} 个 → p/、sitemap.xml")
     return 0
 
 
