@@ -90,7 +90,7 @@ def opportunity(r: dict, labels: dict, today: str) -> tuple[str, str]:
     if r.get("rq"):
         body.append(f"<h2>要求</h2><p>{esc(r['rq'])}</p>")
     body.append(f'<a class="go" href="{esc(r["u"])}" rel="nofollow noopener">去官网申请</a>')
-    body.append(f'<p class="m">信息以官网为准，截止后本页自动下架。<a href="../#/p/{esc(r["id"])}">在 PhDRadar 里查看与筛选更多机会</a> · 页面生成于 {today}</p>')
+    body.append(f'<p class="m">信息以官网为准，截止后本页自动下架。<a href="../#/p/{esc(r["id"])}">在 PhDRadar 里查看与筛选更多机会</a></p>')
     return title + "｜PhDRadar", page(title + "｜PhDRadar", desc, f"p/{slug(r['id'])}.html", "".join(body))
 
 
