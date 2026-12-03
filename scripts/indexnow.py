@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """把公开站新增 / 改动的页面通知搜索引擎（IndexNow：Bing、Yandex、Naver、Seznam 等共用；Google 不用这个，靠 sitemap）。
 
-    python scripts/indexnow.py /home/user/phdradar --since HEAD~1   # 公开仓库这次提交里新增或改动的页面
+    python scripts/indexnow.py /home/user/phdradar --since HEAD~1   # 公开仓库这次提交里新增的页面（加 --modified 连改动的也报）
     python scripts/indexnow.py /home/user/phdradar --all            # sitemap.xml 里的全部页面（首次）
     python scripts/indexnow.py /home/user/phdradar --since HEAD~1 --dry-run
 
@@ -47,13 +47,14 @@ def main() -> int:
     g = ap.add_mutually_exclusive_group(required=True)
     g.add_argument("--since", help="公开仓库的 git 提交（如 HEAD~1）：只报此后新增或改动的页面")
     g.add_argument("--all", action="store_true")
+    ap.add_argument("--modified", action="store_true", help="连改动的页面也报（默认只报新增页面：每页的“最近核对”日期天天变，全报会被当成滥用）")
     ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args()
     root = Path(a.root)
     if a.all:
         urls = re.findall(r"<loc>([^<]+)</loc>", (root / "sitemap.xml").read_text(encoding="utf-8"))
     else:
-        diff = subprocess.run(["git", "diff", "--name-only", "--diff-filter=AM", a.since, "HEAD"], cwd=root,
+        diff = subprocess.run(["git", "diff", "--name-only", "--diff-filter=" + ("AM" if a.modified else "A"), a.since, "HEAD"], cwd=root,
                               capture_output=True, text=True, check=True).stdout.split()
         urls = changed_urls(diff)
     urls = urls[:10000]
