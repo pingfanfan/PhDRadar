@@ -131,6 +131,8 @@ PLATFORMS = [
      "列表页 + 岗位页", "FENS Job Market", ""),
     ("Universität Innsbruck 招聘门户", "https://lfuonline.uibk.ac.at/public/karriereportal.home?rubrik_in=PSP",
      "https://lfuonline.uibk.ac.at/public/karriereportal.details?asg_id_in=1", "列表页 + 岗位页", "Universität Innsbruck", ""),
+    ("KU Leuven 招聘站（比利时）", "https://www.kuleuven.be/personeel/jobsite/jobs/phd",
+     "https://www.kuleuven.be/personeel/jobsite/jobs/1?lang=en", "学校搜索组件的公开列表 + 岗位页", "KU Leuven Jobsite", ""),
     ("ADUM（法国博士论文岗位）", "https://adum.fr/", "https://adum.fr/as/ed/proposition.pl", "", "",
      "robots.txt 对所有程序 Disallow: /"),
     ("JREC-IN Portal（日本）", "https://jrecin.jst.go.jp/", "https://jrecin.jst.go.jp/seek/SeekJorSearch", "", "",

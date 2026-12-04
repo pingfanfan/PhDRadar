@@ -84,6 +84,13 @@ class Fetcher:
         return rp is None or rp.can_fetch(USER_AGENT, url)
 
     def get(self, url: str, **kwargs) -> requests.Response:
+        return self._send("GET", url, **kwargs)
+
+    def post(self, url: str, **kwargs) -> requests.Response:
+        """只用于网站自己的前端读取公开列表的查询接口（如 KU Leuven 招聘站的搜索组件）；同样检查 robots.txt、限速、重试。"""
+        return self._send("POST", url, **kwargs)
+
+    def _send(self, method: str, url: str, **kwargs) -> requests.Response:
         if not self.allowed(url):
             raise Disallowed(url)
         parts = urlparse(url)
@@ -96,7 +103,7 @@ class Fetcher:
         for attempt in range(3):
             self._last_hit[host] = time.monotonic()
             try:
-                r = self.session.get(url, **{"timeout": self.timeout, **kwargs})
+                r = (self.session.post if method == "POST" else self.session.get)(url, **{"timeout": self.timeout, **kwargs})
             except requests.ConnectionError:  # 对方断开连接：稍等后重试
                 if attempt == 2:
                     raise

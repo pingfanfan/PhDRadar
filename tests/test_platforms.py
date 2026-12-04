@@ -569,3 +569,63 @@ def test_cranfield_urls_and_detail():
     assert uk.cran_detail("x", "u", cran_page(due="Ongoing"), "2026-11-20") == (None, "页面无截止日期")
     assert uk.cran_detail("x", "u", cran_page(), "2027-04-29") == (None, "已截止")
     assert uk.cran_detail("x", "u", cran_page(funding="Fees are covered."), "2026-11-20") == (None, "未写资助")
+
+
+def kul_page(title="PhD Position in Operations Management", offer="We offer a full-time contract initially for 1 year.",
+             desc="You will work within the Department of Mechanical Engineering. We seek a PhD candidate.",
+             due="December 24, 2026", loc="Leuven"):
+    return (f'<div class="card-body"><h2 class="jobsite">{title}</h2></div><div id="description">{desc}</div>'
+            f'<h5 class="ng-binding m-t-1">\n Profile\n </h5><div><pre><ul><li><span>Master\'s degree.</span></li></ul></div>'
+            f'<h5 class="ng-binding m-t-1">\n Offer\n </h5><div>{offer}</div>'
+            f'<h5 class="ng-binding m-t-1">\n Interested?\n </h5><div>Contact us.</div>'
+            f'<div class="m-t-1">You can apply for this job no later than {due} via the <a href="x">online application tool</a></div>'
+            f'<p>KU Leuven strives for an inclusive environment.</p>'
+            f'<p><span>location_city</span> Location: {loc}\n</p>')
+
+
+def test_kuleuven_detail():
+    import platforms_be as be
+    row, why = be.kul_detail("60769567", "u", kul_page(), "2026-12-04")
+    assert why == "收录" and row["id"] == "kuleuven:60769567" and row["level"] == "phd"
+    assert row["deadline"] == "2026-12-24" and row["quote"] == "apply for this job no later than December 24, 2026"
+    assert row["amount"] == "We offer a full-time contract initially for 1 year."
+    assert row["org"] == "KU Leuven – Department of Mechanical Engineering" and row["place"] == "Leuven" and row["cn"] == "check"
+    eu = kul_page(offer="We can fund the first year. Candidates need a Master Degree from a European university.")
+    assert be.kul_detail("1", "u", eu, "2026-12-04")[0]["cn"] == "no"
+    pd = kul_page(title="Algorithms for eigenvalue problems", offer="We offer a fully funded postdoc position for one year.",
+                  desc="A PhD in mathematics is required. We offer a postdoc position.")
+    assert be.kul_detail("2", "u", pd, "2026-12-04")[0]["level"] == "postdoc"
+    assert be.kul_detail("3", "u", kul_page(title="Postdoc position in geometry"), "2026-12-04")[0]["level"] == "postdoc"
+    assert be.kul_detail("4", "u", kul_page(title="Professor position in cancer biology"), "2026-12-04") == (None, "非博士/博后岗位")
+    assert be.kul_detail("5", "u", kul_page(title="Data steward", desc="Support research data."), "2026-12-04") == (None, "非博士/博后岗位")
+    assert be.kul_detail("6", "u", kul_page(offer="Supervision and bench fees."), "2026-12-04") == (None, "未写资助或自费")
+    assert be.kul_detail("7", "u", kul_page(), "2027-01-01") == (None, "已截止")
+    assert be.kul_detail("8", "u", kul_page(due="as soon as possible"), "2026-12-04") == (None, "页面无截止日期")
+
+
+def test_kuleuven_urls_pages_both_projects():
+    import platforms_be as be
+
+    class R:
+        def __init__(self, d):
+            self.d = d
+
+        def json(self):
+            return self.d
+
+    calls = []
+
+    class F:
+        def post(self, url, json):
+            calls.append(url)
+            assert json["environment"] == "production"
+            if "Jobsite_phd" in url:
+                return R({"hits": [{"_source": {"id": "11"}}, {"_source": {"id": "12"}}], "total_nb_hits": 2})
+            page = int(url.rsplit("=", 1)[1])
+            hits = [{"_source": {"id": "12"}}, {"_source": {"id": "13"}}] if page == 0 else [{"_source": {"id": "14"}}]
+            return R({"hits": hits, "total_nb_hits": 3})
+
+    urls = be.kul_urls(F(), 5)
+    assert [i for i, _ in urls] == ["11", "12", "13", "14"]
+    assert urls[0][1] == "https://www.kuleuven.be/personeel/jobsite/jobs/11?lang=en"
+    assert len(calls) == 3 and calls[0].endswith("Jobsite_phd/search?page=0")
