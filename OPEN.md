@@ -1,9 +1,9 @@
 # 现在可以申请的带奖博士 / 博后
 
-> 生成日期：2026-12-03。共 **127** 条，每一条都由核实员打开官网正文、确认“今天仍可申请”（或即将开放），并摘录了官网原句作证据。截止日已过的会自动移出；滚动招生条目每 14 天复核一次。
+> 生成日期：2026-12-04。共 **124** 条，每一条都由核实员打开官网正文、确认“今天仍可申请”（或即将开放），并摘录了官网原句作证据。截止日已过的会自动移出；滚动招生条目每 14 天复核一次。
 > 截止时间以官网为准（注意时区），投递前请再打开官网确认。“中国学生”一列只反映官网是否写明国际生可申请。
 
-- [30 天内截止](#30-天内截止)（51）
+- [30 天内截止](#30-天内截止)（48）
 - [之后截止](#之后截止)（76）
 - [滚动招生 / 招满为止](#滚动招生--招满为止)（0）
 - [即将开放](#即将开放)（0）
@@ -12,9 +12,6 @@
 
 | 截止 | 机会 | 地区 | 层次 | 资助 | 中国学生 | 说明 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-03 | [捷克理工大学 PICTUS MSCA COFUND 博士项目](https://international.cvut.cz/jobs-at-ctu/pictus-phd-fellowship-programme/) | 捷克 | 博士 | 带薪岗位 | ❔ 官网未写明 | 第二轮征集，截止 2026-12-03，计划招 8 名学生，签 48 个月全职合同；需在截止前取得硕士学位，截止前三年内在捷克居住或工作超过 12 个月者不符合。<br>官网原句：“deadline: December 3, 2026” |
-| 2026-12-03 | [LSE 性别研究系博士](https://www.lse.ac.uk/gender/study/phd) | 英国 | 博士 | 视项目而定 | 🟡 部分可申 | 页面写明 2027/2028 入学的 PhD 最终申请截止为 2026-12-03（含全部材料），申请现已开放；资助由申请者自动考虑，无需单独申请。<br>官网原句：“Applications are now open.” |
-| 2026-12-03 | [Simons 植物生物学博士后奖学金](https://www.simonsfoundation.org/grant/simons-postdoctoral-fellowships-in-plant-biology/) | 美国 | 博后 | 仅生活费 | ✅ 可申 | 2027 轮植物生物学博士后标注 Open，截止 2026 年 12 月 3 日；2026 轮已标注 Closed。<br>官网原句：“Apply by December 3, 2026” |
 | 2026-12-04 | [普林斯顿 Andlinger 能源与环境中心杰出博士后研究员](https://acee.princeton.edu/distinguished-postdoctoral-fellows-call-for-applications/) | 美国 | 博后 | 带薪岗位 | ❔ 官网未写明 | 2027 轮杰出博士后，需与普林斯顿两位以上教授合作，截止 2026 年 12 月 4 日 23:59（美东），经 Interfolio 提交。<br>官网原句：“December 4, 2026 at 11:59 p.m. ET” |
 | 2026-12-04 | [奥本大学化学工程博士（助研/助教资助）](https://eng.auburn.edu/chen/academics/graduate/graduate-faq) | 美国 | 博士 | 全奖（学费＋生活费） | ✅ 可申 | 页面称 2026-12-04 前提交为优先考虑日期，正文未说明之后是否关闭；Fall 2027 周期不减免申请费；博士生至少 32,500 美元/年加学费，国际生首学期通常任助教并需 TSE 或抵校口试。<br>官网原句：“For primary consideration, submit your application material before December 4, 2026.” |
 | 2026-12-04 | [HKUST(GZ) 博士申请时间表（2026-27 春季、2027-28 秋季）](https://fytgs.hkust-gz.edu.cn/admissions/before-submitting-an-application/admission-timeline) | 中国内地 | 博士 | 官网未写明 | ✅ 可申 | 2026-27 春季博士国际生申请截止 2026 年 12 月 4 日（23:59，GMT+8），中国内地申请者截止 12 月 25 日。<br>官网原句：“21 July 2026 to 4 December 2026 (23:59, GMT+8) for international applicants” |
