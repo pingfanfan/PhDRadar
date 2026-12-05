@@ -771,7 +771,7 @@ def all_deadlines(text: str) -> list[tuple[str, str]]:
 
 
 INSTITUTES = {  # 适配器名: (列表页, 岗位链接正则（相对或绝对）, 链接前缀, 平台名, 机构, 国家)
-    "ethz": (["https://jobs.ethz.ch/"], r'href="(/job/view/(\d+))"', "https://jobs.ethz.ch", "ETH Zurich Jobs", "ETH Zurich", "CH"),
+    "ethz": (["https://jobs.ethz.ch/"], r'href="(/job/view/(\d+|JOPG_ethz_[A-Za-z0-9]+))"', "https://jobs.ethz.ch", "ETH Zurich Jobs", "ETH Zurich", "CH"),
     "inria": (["https://jobs.inria.fr/public/classic/en/offres"], r'href="(/public/classic/en/offres/(\d{4}-\d{5}))"',
               "https://jobs.inria.fr", "Inria Jobs", "Inria", "FR"),
     "mpg": (["https://www.mpg.de/feeds/stellenangebote.rss"], r"<link>(https://www\.mpg\.de/job-([0-9a-f]{32}))</link>", "",

@@ -629,3 +629,19 @@ def test_kuleuven_urls_pages_both_projects():
     assert [i for i, _ in urls] == ["11", "12", "13", "14"]
     assert urls[0][1] == "https://www.kuleuven.be/personeel/jobsite/jobs/11?lang=en"
     assert len(calls) == 3 and calls[0].endswith("Jobsite_phd/search?page=0")
+
+
+def test_ethz_links_new_and_old_ids():
+    # 2026-12 起 jobs.ethz.ch 的岗位编号改成 JOPG_ethz_…（旧的纯数字编号仍有少量）
+    urls, _ = cp.ADAPTERS["ethz"]
+
+    class F:
+        def get(self, url):
+            class R:
+                text = ('<a href="/job/view/12279">a</a><a href="/job/view/JOPG_ethz_1RQKq1dzfZNS9kPv0E">b</a>'
+                        '<a href="/job/view/JOPG_ethz_1RQKq1dzfZNS9kPv0E">dup</a>')
+            return R()
+
+    got = urls(F(), 1)
+    assert got == [("12279", "https://jobs.ethz.ch/job/view/12279"),
+                   ("JOPG_ethz_1RQKq1dzfZNS9kPv0E", "https://jobs.ethz.ch/job/view/JOPG_ethz_1RQKq1dzfZNS9kPv0E")]
