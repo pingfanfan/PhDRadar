@@ -774,7 +774,10 @@ INSTITUTES = {  # 适配器名: (列表页, 岗位链接正则（相对或绝对
     "ethz": (["https://jobs.ethz.ch/"], r'href="(/job/view/(\d+|JOPG_ethz_[A-Za-z0-9]+))"', "https://jobs.ethz.ch", "ETH Zurich Jobs", "ETH Zurich", "CH"),
     "inria": (["https://jobs.inria.fr/public/classic/en/offres"], r'href="(/public/classic/en/offres/(\d{4}-\d{5}))"',
               "https://jobs.inria.fr", "Inria Jobs", "Inria", "FR"),
-    "mpg": (["https://www.mpg.de/feeds/stellenangebote.rss"], r"<link>(https://www\.mpg\.de/job-([0-9a-f]{32}))</link>", "",
+    # 用英文订阅源 jobs.rss（最新 30 条，含 PhD / Postdoc）；德文源 stellenangebote.rss 是同一批岗位的德文版，
+    # 链接不同，两个都读会重复。岗位链接有两种：/job-<32 位十六进制>（外部招聘系统）和 /<编号>/<标题>（官网正文页）
+    "mpg": (["https://www.mpg.de/feeds/jobs.rss"],
+            r"<link>(https://www\.mpg\.de/(?:job-)?([0-9a-f]{32}|\d{7,9})(?:/[\w-]+)?)</link>", "",
             "Max-Planck-Gesellschaft", "Max-Planck-Gesellschaft", "DE"),
     # 以下三个：robots.txt 不限制岗位页；截止日期取正文 “Closing Date …” / “Deadline for receipt of applications … is …” 原文
     "psi": (["https://www.psi.ch/en/hr/job-opportunities"], r'href="(/en/hr/job-opportunities/(\d+)-[a-z0-9-]+)"', "https://www.psi.ch",

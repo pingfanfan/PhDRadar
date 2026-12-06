@@ -645,3 +645,29 @@ def test_ethz_links_new_and_old_ids():
     got = urls(F(), 1)
     assert got == [("12279", "https://jobs.ethz.ch/job/view/12279"),
                    ("JOPG_ethz_1RQKq1dzfZNS9kPv0E", "https://jobs.ethz.ch/job/view/JOPG_ethz_1RQKq1dzfZNS9kPv0E")]
+
+
+def test_mpg_reads_english_feed_both_link_forms():
+    # 2026-12：德文订阅源几乎只有行政岗，改读英文 jobs.rss；链接有 /job-<hex> 和 /<编号>/<标题> 两种
+    urls, detail = cp.ADAPTERS["mpg"]
+    seen = []
+
+    class F:
+        def get(self, url):
+            seen.append(url)
+
+            class R:
+                text = ("<link>https://www.mpg.de/feeds/jobs.rss</link>"
+                        "<link>https://www.mpg.de/27120555/postdoctoral-researcher-sex-determination</link>"
+                        "<link>https://www.mpg.de/job-f049cc74aa168451887428d762969662</link>")
+            return R()
+
+    got = urls(F(), 1)
+    assert seen == ["https://www.mpg.de/feeds/jobs.rss"]
+    assert got == [("27120555", "https://www.mpg.de/27120555/postdoctoral-researcher-sex-determination"),
+                   ("f049cc74aa168451887428d762969662", "https://www.mpg.de/job-f049cc74aa168451887428d762969662")]
+    raw = ("<h1>Postdoctoral Researcher (m/f/d) | Molecular mechanisms of sex determination in insects</h1>"
+           "<p>Applicants should hold a PhD.</p><p>Application deadline: 31 December 2026</p>")
+    p, why = detail("27120555", got[0][1], raw, "2026-12-06")
+    assert why == "收录" and p["level"] == "postdoc" and p["deadline"] == "2026-12-31"
+    assert p["quote"] == "Application deadline: 31 December 2026"
