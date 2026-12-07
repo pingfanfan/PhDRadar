@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T04:42:09+00:00",
+ "generated_at": "2026-12-07T13:58:02+00:00",
  "links": {
   "euraxess": [
    "ok",
@@ -138,8 +138,8 @@
    "HTTP 200"
   ],
   "daad-china": [
-   "warn",
-   "HTTP 500 → https://www.daad.org.cn/zh/"
+   "ok",
+   "HTTP 200 → https://www.daad.org.cn/zh/"
   ],
   "swiss-excellence": [
    "ok",
@@ -159,7 +159,7 @@
   ],
   "gks": [
    "ok",
-   "HTTP 200 → https://www.studyinkorea.go.kr/ko/main.do;jsessionid=ZnCFZpcWRCDQ9VuTGQiQPFrpum32CI9dkkpWO161.studyinkorea20"
+   "HTTP 200 → https://www.studyinkorea.go.kr/ko/main.do;jsessionid=abuXuP7bIiVCHPvpt-ZRG_PVQx-p9AeGv70YMcDA.studyinkorea20"
   ],
   "hkpfs": [
    "ok",
@@ -554,8 +554,8 @@
    "HTTP 200"
   ],
   "champalimaud-indp": [
-   "ok",
-   "HTTP 200 → https://fchampalimaud.org/education-art-science/research"
+   "warn",
+   "HTTP 500"
   ],
   "tartu-phd": [
    "ok",
@@ -850,12 +850,12 @@
    "HTTP 200"
   ],
   "scripps-doctoral-cost-funding": [
-   "warn",
-   "ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开）"
+   "ok",
+   "HTTP 200"
   ],
   "scripps-postdocs-employment": [
-   "warn",
-   "ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开）"
+   "ok",
+   "HTTP 200"
   ],
   "coral-list-archive": [
    "ok",
@@ -931,7 +931,7 @@
   ],
   "chem-weizmann-graduate": [
    "ok",
-   "HTTP 200"
+   "HTTP 200 → https://www.weizmann.ac.il/pages/science/academics/weizmann-school-of-science"
   ],
   "chem-oxford-xuphos": [
    "ok",
@@ -994,8 +994,8 @@
    "HTTP 200 → https://www.neurosciences.asso.fr/en/appel-d-offres/contrats-doctoraux-pour-etudiants-internationaux/"
   ],
   "pasteur-doctoral-programs": [
-   "warn",
-   "ReadTimeout（超时）"
+   "ok",
+   "HTTP 200 → https://www.pasteur.fr/en/about-us/our-missions/education/training-programs/doctoral-programs"
   ],
   "simons-fellows-to-faculty": [
    "ok",
@@ -1682,12 +1682,12 @@
    "HTTP 200 → https://www.ie.edu/business-school/programs/doctorates/phd-in-management/admissions-fees/"
   ],
   "amu-ed372-financing": [
-   "warn",
-   "ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开）"
+   "ok",
+   "HTTP 200"
   ],
   "amu-ed659-funding": [
-   "warn",
-   "ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开）"
+   "ok",
+   "HTTP 200"
   ],
   "caltech-exp-prize-postdoc": [
    "ok",
@@ -1979,7 +1979,7 @@
   ],
   "imprs-genome-science-goettingen": [
    "ok",
-   "HTTP 200"
+   "HTTP 200 → https://uni-goettingen.info"
   ],
   "gsn-lmu-munich": [
    "ok",
@@ -2598,8 +2598,8 @@
    "HTTP 200"
   ],
   "polyu-yiyuan-zhang-phd": [
-   "warn",
-   "ReadTimeout（超时）"
+   "ok",
+   "HTTP 200"
   ],
   "jst-spring-tokyo-science-2026": [
    "ok",
@@ -2730,8 +2730,8 @@
    "HTTP 200"
   ],
   "polyu-rcgm-join-us": [
-   "warn",
-   "ReadTimeout（超时）"
+   "ok",
+   "HTTP 200"
   ],
   "nus-deep-learning-lab-openings": [
    "ok",
@@ -2866,8 +2866,8 @@
    "HTTP 200"
   ],
   "ag-jobregister-astronomy": [
-   "warn",
-   "HTTP 502"
+   "ok",
+   "HTTP 200"
   ],
   "flatiron-research-fellow-cca": [
    "ok",
@@ -2886,8 +2886,8 @@
    "HTTP 200"
   ],
   "fraunhofer-iee-jobs-theses-phd": [
-   "ok",
-   "HTTP 200 → https://www.iee.fraunhofer.de/en/career.html"
+   "warn",
+   "ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开）"
   ],
   "aip-students-careers": [
    "ok",
@@ -2918,8 +2918,8 @@
    "HTTP 200 → https://www.usn.no/english/research/our-research-centres-and-groups/technology/norwegian-industrial-systems-engineering-research-group/research/industrial-ph-d-in-systems-engineering"
   ],
   "nagoya-industry-phd": [
-   "warn",
-   "ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开）"
+   "ok",
+   "HTTP 200"
   ],
   "ktp-innovate-uk-2026-27": [
    "ok",
@@ -3554,8 +3554,8 @@
    "HTTP 200 → https://business.unl.edu/graduate-programs/phd-programs/phd-economics/"
   ],
   "drexel-lebow-phd-funding": [
-   "warn",
-   "ReadTimeout（超时）"
+   "ok",
+   "HTTP 200 → https://www.lebow.drexel.edu/admissions/doctorate/phd-admissions/assistantships-and-financial-aid"
   ],
   "fiu-graduate-assistantships": [
    "ok",
@@ -3594,8 +3594,8 @@
    "HTTP 200"
   ],
   "fr-grenoble-idex-ri-postdoc": [
-   "warn",
-   "ReadTimeout（超时）"
+   "ok",
+   "HTTP 200"
   ],
   "nsf-msprf-postdoc": [
    "ok",
@@ -4030,8 +4030,8 @@
    "HTTP 200"
   ],
   "amu-ed67-contrat-doc-2026-2029": [
-   "warn",
-   "ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开）"
+   "ok",
+   "HTTP 200"
   ],
   "unilim-m2-contrats-doctoraux": [
    "ok",
@@ -4062,8 +4062,8 @@
    "HTTP 200"
   ],
   "amu-inter-ed-doctoral-contracts": [
-   "warn",
-   "ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开）"
+   "ok",
+   "HTTP 200"
   ],
   "upec-ed-cs-cd-procedure-2026": [
    "ok",
@@ -4251,7 +4251,7 @@
   ],
   "weizmann-merbl-lab-recruiting": [
    "ok",
-   "HTTP 200"
+   "HTTP 200 → https://www.weizmann.ac.il/immunology/merbl/join-us"
   ],
   "sciences-po-doctoral-contracts-2026": [
    "ok",
@@ -4279,7 +4279,7 @@
   ],
   "goettingen-public-international-law-doctoral": [
    "ok",
-   "HTTP 200"
+   "HTTP 200 → https://uni-goettingen.info"
   ],
   "bologna-public-gomap-2026-27": [
    "ok",
@@ -4778,8 +4778,8 @@
    "HTTP 200 → https://www.ip-paris.fr/en/education/useful-information/scholarships"
   ],
   "uga-emploi-phd": [
-   "warn",
-   "ReadTimeout（超时）"
+   "ok",
+   "HTTP 200"
   ],
   "lyon-canbios-funding": [
    "ok",
@@ -4942,8 +4942,8 @@
    "HTTP 200"
   ],
   "polyu-hti-rpg-programme": [
-   "warn",
-   "ReadTimeout（超时）"
+   "ok",
+   "HTTP 200"
   ],
   "hkust-bme-phd-admission-requirements": [
    "ok",
@@ -4970,8 +4970,8 @@
    "HTTP 200"
   ],
   "unibo-industrial-chemistry-2026-27": [
-   "warn",
-   "ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开）"
+   "ok",
+   "HTTP 200"
   ],
   "iic-cas-careers": [
    "ok",
@@ -5062,8 +5062,8 @@
    "HTTP 200"
   ],
   "laval-norlab-prospective-students": [
-   "warn",
-   "SSLError（境外服务器访问受限或证书问题，浏览器中通常可打开）"
+   "ok",
+   "HTTP 200"
   ],
   "ijs-cobotat-funded-phd": [
    "ok",
@@ -5138,8 +5138,8 @@
    "HTTP 200"
   ],
   "polyu-xu-shengduo-phd-studentship": [
-   "warn",
-   "ReadTimeout（超时）"
+   "ok",
+   "HTTP 200 → https://www.polyu.edu.hk/me/people/academic-teaching-staff/xu-shengduo-prof/-/media/3e74d0a55b494249b4ba46b79bff914a.ashx"
   ],
   "ada-postdoctoral-fellowship": [
    "ok",
@@ -5210,8 +5210,8 @@
    "HTTP 200"
   ],
   "kth-how-to-apply-phd": [
-   "ok",
-   "HTTP 200 → https://www.kth.se/en/studies/phd/how-to-apply-1.520089"
+   "warn",
+   "ConnectionError（连接失败，可能限制境外访问）"
   ],
   "chalmers-doctoral-studies-employment": [
    "ok",
@@ -5746,8 +5746,8 @@
    "HTTP 200 → https://www.kth.se/en/sci/forskning/forskarutbildning/forskaramnet-farkostteknik-1.1304809"
   ],
   "technion-aerospace-phd-studies": [
-   "warn",
-   "HTTP 500"
+   "ok",
+   "HTTP 200"
   ],
   "pitt-civil-transport-gra": [
    "ok",
@@ -5762,8 +5762,8 @@
    "HTTP 200"
   ],
   "kaist-coe-phd-stipend": [
-   "warn",
-   "ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开）"
+   "ok",
+   "HTTP 200"
   ],
   "uts-research-degree-closing-dates": [
    "ok",
@@ -5827,7 +5827,7 @@
   ],
   "ggnb-goettingen-phd": [
    "ok",
-   "HTTP 200"
+   "HTTP 200 → https://uni-goettingen.info"
   ],
   "leipzig-gsgas-daad": [
    "dead",
@@ -5946,8 +5946,8 @@
    "HTTP 200"
   ],
   "utokyo-mext-general-guideline-oct2027": [
-   "warn",
-   "ReadTimeout（超时）"
+   "dead",
+   "HTTP 404"
   ],
   "tohoku-insc-scholarships": [
    "ok",
@@ -6106,8 +6106,8 @@
    "HTTP 200"
   ],
   "tml-tuebingen-jobs": [
-   "warn",
-   "ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开）"
+   "dead",
+   "DNS 解析失败"
   ],
   "simons-institute-research-fellowships": [
    "ok",
@@ -6271,7 +6271,7 @@
   ],
   "mcgill-csc-joint": [
    "ok",
-   "HTTP 200 → https://mcgill.ca/gps/funding/international/csc-chinese-students"
+   "HTTP 200 → https://www.mcgill.ca/gps/funding/intl/international/csc-chinese-students"
   ],
   "utoronto-csc-joint": [
    "ok",
@@ -6295,7 +6295,7 @@
   ],
   "goettingen-ugoe-csc-phd": [
    "ok",
-   "HTTP 200 → https://uni-goettingen.de/en/308975.html"
+   "HTTP 200 → https://uni-goettingen.info"
   ],
   "polito-csc-call": [
    "ok",
@@ -6418,8 +6418,8 @@
    "HTTP 200"
   ],
   "cnic-predoctoral-program": [
-   "warn",
-   "HTTP 504 → https://www.cnic.es/es/node/191"
+   "ok",
+   "HTTP 200 → https://www.cnic.es/es/node/191"
   ],
   "inphinit-la-caixa-incoming": [
    "ok",
@@ -6454,8 +6454,8 @@
    "HTTP 200"
   ],
   "unibo-42-ciclo-programmes": [
-   "warn",
-   "ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开）"
+   "ok",
+   "HTTP 200"
   ],
   "unitn-international-studies-phd": [
    "ok",
@@ -6674,8 +6674,8 @@
    "HTTP 200 → https://www.snf.ch/en/kHunysxdKHpyUL8s/news/salary-increase-for-doctoral-students"
   ],
   "pasteur-paris-university-phd": [
-   "warn",
-   "ReadTimeout（超时）"
+   "ok",
+   "HTTP 200 → https://www.pasteur.fr/en/about-us/our-missions/education/training-programs/doctoral-programs/ppu"
   ],
   "ki-available-doctoral-positions": [
    "ok",
@@ -6810,12 +6810,12 @@
    "HTTP 200"
   ],
   "huji-doctoral-research": [
-   "ok",
-   "HTTP 200"
-  ],
-  "huji-funding-opportunities": [
    "warn",
    "ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开）"
+  ],
+  "huji-funding-opportunities": [
+   "ok",
+   "HTTP 200"
   ],
   "tau-international-postdoc-scholarships": [
    "ok",
@@ -6879,7 +6879,7 @@
   ],
   "cam-esrc-dtp-studentship": [
    "warn",
-   "ConnectionError（连接失败，可能限制境外访问）"
+   "HTTP 403 → https://www.cam-dtp.ac.uk/programme/the-studentship/"
   ],
   "cardiffmet-research-degree-scholarships": [
    "ok",
@@ -6935,7 +6935,7 @@
   ],
   "imprs-gs-goettingen": [
    "ok",
-   "HTTP 200"
+   "HTTP 200 → https://uni-goettingen.info"
   ],
   "imprs-neuro-goettingen": [
    "warn",
@@ -6958,8 +6958,8 @@
    "HTTP 200"
   ],
   "daad-kc-wong-postdoc": [
-   "warn",
-   "HTTP 500"
+   "ok",
+   "HTTP 200"
   ],
   "fu-berlin-csc-programme": [
    "ok",
@@ -7262,8 +7262,8 @@
    "HTTP 200"
   ],
   "quantalps-automn-2026": [
-   "warn",
-   "ReadTimeout（超时）"
+   "ok",
+   "HTTP 200"
   ],
   "flicq-future-leaders-scholarship": [
    "ok",
@@ -7666,8 +7666,8 @@
    "HTTP 200"
   ],
   "jena-completion-grants-international": [
-   "ok",
-   "HTTP 200"
+   "warn",
+   "ConnectionError（连接失败，可能限制境外访问）"
   ],
   "potsdam-job-advertisements": [
    "ok",
@@ -7718,8 +7718,8 @@
    "HTTP 200"
   ],
   "ist-ra-utokyo-2027": [
-   "warn",
-   "ReadTimeout（超时）"
+   "ok",
+   "HTTP 200"
   ],
   "science-tokyo-igp-b-riken": [
    "ok",
@@ -7979,7 +7979,7 @@
   ],
   "ssf-research-institute-doctoral-fid26": [
    "ok",
-   "HTTP 200"
+   "HTTP 200 → https://strategiska.se/wp-content/uploads/sites/2/fid26_en.pdf"
   ],
   "msca-jobs-portal": [
    "ok",
@@ -8011,7 +8011,7 @@
   ],
   "goettingen-china-office-csc": [
    "ok",
-   "HTTP 200"
+   "HTTP 200 → https://uni-goettingen.info"
   ],
   "qmul-csc-projects": [
    "ok",
@@ -8198,8 +8198,8 @@
    "HTTP 200"
   ],
   "unipd-mlg-phd-scholarships": [
-   "warn",
-   "SSLError（境外服务器访问受限或证书问题，浏览器中通常可打开）"
+   "ok",
+   "HTTP 200 → https://mlg.math.unipd.it/open-positions/"
   ],
   "mcgill-cim-arbel-positions": [
    "ok",
@@ -8338,8 +8338,8 @@
    "HTTP 200 → https://www.quantuminformatics-cdt.ac.uk/faqs/"
   ],
   "dfe-qub-phd-funding": [
-   "ok",
-   "HTTP 200"
+   "dead",
+   "HTTP 404"
   ],
   "imprs-qdc-dresden": [
    "warn",
@@ -8355,7 +8355,7 @@
   ],
   "gauss-goettingen-phd-admission": [
    "ok",
-   "HTTP 200"
+   "HTTP 200 → https://uni-goettingen.info"
   ],
   "ictp-postdoc-positions": [
    "ok",
@@ -8394,8 +8394,8 @@
    "HTTP 200"
   ],
   "jena-research-school-aps": [
-   "ok",
-   "HTTP 200"
+   "warn",
+   "ConnectionError（连接失败，可能限制境外访问）"
   ],
   "oead-shanghai-office": [
    "ok",
@@ -8634,8 +8634,8 @@
    "HTTP 200"
   ],
   "grenoble-soft-nano-phd-offers": [
-   "warn",
-   "ReadTimeout（超时）"
+   "ok",
+   "HTTP 200"
   ],
   "dalhousie-resl-sodium-ion-phd": [
    "ok",
@@ -8823,7 +8823,7 @@
   ],
   "mcgill-pharma-stipend": [
    "ok",
-   "HTTP 200"
+   "HTTP 200 → https://www.mcgill.ca/pharma/students/graduate/financial-aid-and-funding/stipends-and-tuition-assistance"
   ],
   "uvic-fgs-funding": [
    "ok",
@@ -8990,8 +8990,8 @@
    "HTTP 200"
   ],
   "mat-ed-imep2-doctoral-contracts": [
-   "warn",
-   "ReadTimeout（超时）"
+   "ok",
+   "HTTP 200"
   ],
   "mat-paris-saclay-chemistry-graduate-school": [
    "ok",
@@ -9187,7 +9187,7 @@
   ],
   "mcgill-csc-joint-doctoral": [
    "ok",
-   "HTTP 200"
+   "HTTP 200 → https://www.mcgill.ca/gps/funding/intl/international/csc-chinese-students"
   ],
   "wur-coastal-peat-flooding-phd": [
    "dead",
@@ -9346,8 +9346,8 @@
    "HTTP 200"
   ],
   "imtlucca-phd-programmes-admissions": [
-   "warn",
-   "HTTP 403"
+   "ok",
+   "HTTP 200"
   ],
   "immunosensation2-bonn-phd-program": [
    "ok",
@@ -9446,8 +9446,8 @@
    "HTTP 200 → https://www.qimrb.edu.au/people-and-careers"
   ],
   "scripps-phd-faq": [
-   "warn",
-   "ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开）"
+   "ok",
+   "HTTP 200"
   ],
   "max-planck-school-cognition-application": [
    "ok",
@@ -9550,8 +9550,8 @@
    "HTTP 200 → https://nercdtp.esc.cam.ac.uk/nerc-creates-dla"
   ],
   "imprs-gbc-biogeochem": [
-   "ok",
-   "HTTP 200"
+   "warn",
+   "ConnectionError（连接失败，可能限制境外访问）"
   ],
   "cpaess-cgc-postdoc": [
    "ok",
@@ -9666,12 +9666,12 @@
    "HTTP 200"
   ],
   "cuhk-sph-research-postgrad": [
-   "ok",
-   "HTTP 200 → https://sphpc.cuhk.edu.hk/rpg-programme/"
+   "warn",
+   "ReadTimeout（超时）"
   ],
   "cuhk-phd-public-health-hkpfs": [
-   "ok",
-   "HTTP 200 → https://sphpc.cuhk.edu.hk/phd-in-public-health-2025-26-hong-kong-phd-fellowship-scheme-hkpfs-open-for-application-2/?lang=zh"
+   "warn",
+   "ReadTimeout（超时）"
   ],
   "edinburgh-global-health-phd": [
    "ok",
@@ -10354,8 +10354,8 @@
    "HTTP 200 → https://egbsl.univ-lille.fr/en/apply-for-a-phd/selection-for-institutional-fundings"
   ],
   "amu-doctoral-contracts": [
-   "warn",
-   "ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开）"
+   "ok",
+   "HTTP 200"
   ],
   "paris-cite-ed562-contrat-2026": [
    "ok",
@@ -10366,12 +10366,12 @@
    "HTTP 200"
   ],
   "uga-cbh-graduate-offers": [
-   "warn",
-   "ReadTimeout（超时）"
+   "ok",
+   "HTTP 200"
   ],
   "uga-ed-phys-contracts": [
-   "warn",
-   "ReadTimeout（超时）"
+   "ok",
+   "HTTP 200"
   ],
   "best-toulouse-cofund": [
    "ok",
@@ -10490,8 +10490,8 @@
    "HTTP 200"
   ],
   "erc-avcr-selection-procedures": [
-   "ok",
-   "HTTP 200 → https://www.avcr.cz/en/about-us/career/selection-procedures"
+   "warn",
+   "ReadTimeout（超时）"
   ],
   "erc-research-in-germany-stg": [
    "warn",
@@ -10638,8 +10638,8 @@
    "HTTP 202"
   ],
   "champalimaud-offers": [
-   "ok",
-   "HTTP 200"
+   "warn",
+   "HTTP 500"
   ],
   "max-perutz-phd-fellowships": [
    "ok",
@@ -10650,8 +10650,8 @@
    "HTTP 200 → https://www.neurocure.de/career/educational-programs/einstein-center-for-neurosciences-berlin.html"
   ],
   "in-alicante-job-offers": [
-   "warn",
-   "ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开）"
+   "ok",
+   "HTTP 200"
   ],
   "janelia-jhu-joint-phd": [
    "ok",
@@ -11094,8 +11094,8 @@
    "HTTP 200"
   ],
   "edstep-phd-financing": [
-   "warn",
-   "ReadTimeout（超时）"
+   "dead",
+   "HTTP 404"
   ],
   "bekker-nawa-programme": [
    "ok",
@@ -11458,8 +11458,8 @@
    "HTTP 200"
   ],
   "daad-china-foerderprogramme-deutschland": [
-   "warn",
-   "HTTP 500 → https://www.daad.org.cn/de/foerderung-finden/foerderprogramme-in-deutschland/"
+   "ok",
+   "HTTP 200 → https://www.daad.org.cn/de/foerderung-finden/foerderprogramme-in-deutschland/"
   ],
   "stockholm-misu-work-with-us": [
    "ok",
@@ -11547,7 +11547,7 @@
   ],
   "cam-med-funding-opportunities": [
    "ok",
-   "HTTP 200"
+   "HTTP 200 → https://www.medschl.cam.ac.uk/institutions/medicine/join/work-with-us"
   ],
   "imperial-gida-studentships": [
    "ok",
@@ -11919,7 +11919,7 @@
   ],
   "bar-ilan-postdoc-fellowship": [
    "ok",
-   "HTTP 200 → https://validate.perfdrive.com/?ssa=9069983e-90d6-4317-8fe2-c1719d961cc7&ssb=54239293189&ssc=https%3A%2F%2Facad-sec.biu.ac.il%2FPostDrE&ssi=1708ed2f-dzai-4e14-a19f-4f8292ba1c7e&ssk=botmanager_support@radware.com&ssm=71291534770093888103175994901659&ssn=d22be6a8b46b11ed89b67684eae35e75ad4ec5c77546-a845-4409-928564&sso=139eb0b3-72c1b0c307dce3ff6d073a662ad35f9814e97d2a20e567f2&ssp=04673166231796368737179637972618741&ssq=29457085902465129203059024363736793193985&ssr=MjAuNTUuMjE0LjEyNQ==&sst=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/126.0%20Safari/537.36&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImJpdS5hYy5pbCIsInV6bXgiOiI3ZmMwMDAxNTQ1NTkwNS1iMWUwLTRmY2ItYjIzYi00NDhhZDUzMDgyZTcxLTE3OTYzNTkwMjQzODgwLTAxMGVjYTViOTBhNWM3MzI4NmIxMCIsIl9fdXptZiI6IjdmOTAwMGM1Yzc3NTQ2LWE4NDUtNDQwOS05MGIzLTcyYzFiMGMzMDdkYzEtMTc5NjM1OTAyNDM4ODAtMDAyM2JmZGVkMzg3N2RmOTFmZTEwIn0="
+   "HTTP 200 → https://validate.perfdrive.com/?ssa=006c16ab-c35a-47b2-82b3-13f8c21661bb&ssb=54666272641&ssc=https%3A%2F%2Facad-sec.biu.ac.il%2FPostDrE&ssi=54a5185c-dzai-4b20-b63c-c9fd48467848&ssk=botmanager_support@radware.com&ssm=73694702731728534103241110426862&ssn=98957171e9d873317d54072d6433ef380f43a512a396-5c67-4323-8c609a&sso=07fda191-b379642682f3917168b7c21f26224714a64a8d62005b23ab&ssp=10303226031796645591179660860054085&ssq=13340435156658702816651566833418080542113&ssr=MjAuNjQuMTc0Ljc3&sst=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/126.0%20Safari/537.36&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImJpdS5hYy5pbCIsIl9fdXptZiI6IjdmOTAwMGE1MTJhMzk2LTVjNjctNDMyMy04MTkxLWIzNzk2NDI2ODJmMzEtMTc5NjY1MTU2Njc1NjAtMDAyYmRlMDdkYWQ1NTkzMWQzMjEwIiwidXpteCI6IjdmYzAwMDg4ODZkNGZhLTZjMGItNDcwNC04ZTQ1LWMxMGM1YmQ2OTMzYjEtMTc5NjY1MTU2Njc1NjAtMDExOGJhNDhiMWJhNTE3OWNjYzEwIn0="
   ],
   "cityu-sye-hkpfs-2026": [
    "ok",
@@ -11958,24 +11958,24 @@
    "HTTP 200"
   ],
   "polyu-hkpfs-english-dept": [
-   "warn",
-   "ReadTimeout（超时）"
+   "ok",
+   "HTTP 200"
   ],
   "polyu-gs-hkpfs": [
-   "warn",
-   "ReadTimeout（超时）"
+   "ok",
+   "HTTP 200"
   ],
   "polyu-gs-fellowship-schemes": [
-   "warn",
-   "ReadTimeout（超时）"
+   "ok",
+   "HTTP 200"
   ],
   "polyu-cee-hkpfs": [
    "ok",
    "HTTP 200"
   ],
   "polyu-ise-fellowship-schemes": [
-   "warn",
-   "HTTP 502"
+   "ok",
+   "HTTP 200 → https://www.polyu.edu.hk/gs/prospective-students/fellowship-scholarship-schemes/"
   ],
   "nus-soc-graduate-scholarships": [
    "ok",
@@ -12134,8 +12134,8 @@
    "HTTP 200 → https://www.hhmi.org/programs/hanna-h-gray-fellows?utm_source=mpd&utm_medium=online-ad&utm_campaign=hgf-2022"
   ],
   "pasteur-research-calls": [
-   "dead",
-   "HTTP 404"
+   "ok",
+   "HTTP 200 → https://research.pasteur.fr/fr/project/call-emulate-2020-mucibiome-impact-of-the-colon-mucus-layer-colonized-by-microbiota-on-the-colonic-epithelium-mechanics-under-strech-and-on-the-pathogenesis-of-entamoeba-histolytica/"
   ],
   "fondation-arc-postdoc-france": [
    "ok",
@@ -12182,8 +12182,8 @@
    "HTTP 200 → https://www.cancerresearchuk.org:443/for-researchers/apply-for-and-manage-your-funding/our-funding-schemes/career-development-fellowship"
   ],
   "polyu-hkpfs-2027-28-news": [
-   "warn",
-   "ReadTimeout（超时）"
+   "ok",
+   "HTTP 200"
   ],
   "polyu-rpg-application-period": [
    "ok",
@@ -12483,7 +12483,7 @@
   ],
   "mpi-ds-living-matter-phd-w091": [
    "ok",
-   "HTTP 200 → https://www.mpg.de/jobboard"
+   "HTTP 200 → https://www.mpg.de/stellenboerse"
   ],
   "mpip-mainz-graduate-education": [
    "ok",
@@ -12495,19 +12495,19 @@
   ],
   "goettingen-imprs-biological-complex-systems": [
    "ok",
-   "HTTP 200"
+   "HTTP 200 → https://uni-goettingen.info"
   ],
   "dlr-graduate-program": [
    "warn",
    "HTTP 403"
   ],
   "fraunhofer-ipm-phd-program": [
-   "ok",
-   "HTTP 200"
+   "warn",
+   "ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开）"
   ],
   "fraunhofer-itwm-careers-beginners": [
-   "ok",
-   "HTTP 200"
+   "warn",
+   "ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开）"
   ],
   "fraunhofer-fokus-science-careers": [
    "ok",
@@ -12610,8 +12610,8 @@
    "HTTP 200 → https://www.universite-paris-saclay.fr/recherche/doctorat-et-hdr/proposer-un-sujet-de-these"
   ],
   "grenoble-doctorat-subjects-funding": [
-   "warn",
-   "ReadTimeout（超时）"
+   "ok",
+   "HTTP 200"
   ],
   "hamburg-promotion-jobs-guide": [
    "ok",
@@ -13171,7 +13171,7 @@
   ],
   "ggnb-goettingen-application": [
    "ok",
-   "HTTP 200"
+   "HTTP 200 → https://uni-goettingen.info"
   ],
   "giessen-gcsc-doctoral-scholarships": [
    "ok",
@@ -13266,8 +13266,8 @@
    "HTTP 403"
   ],
   "sk-bilateral-scholarships-china": [
-   "ok",
-   "HTTP 200"
+   "dead",
+   "HTTP 404"
   ],
   "hkust-octad-lab-recruiting": [
    "ok",
@@ -13394,8 +13394,8 @@
    "HTTP 200"
   ],
   "rice-ece-phd-funding": [
-   "warn",
-   "HTTP 406"
+   "ok",
+   "HTTP 200"
   ],
   "cmu-ml-phd-program": [
    "ok",
@@ -13406,8 +13406,8 @@
    "HTTP 200 → https://www.colorado.edu/cs/admissions/graduate-admissions/discover-graduate-programs"
   ],
   "fraunhofer-ilt-doctorate": [
-   "ok",
-   "HTTP 200"
+   "warn",
+   "ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开）"
   ],
   "icrr-utokyo-postdoc-careers": [
    "ok",
@@ -13422,8 +13422,8 @@
    "HTTP 200"
   ],
   "cuhk-sph-phd-public-health": [
-   "ok",
-   "HTTP 200 → https://sphpc.cuhk.edu.hk/phd-in-public-health-2025-26-hong-kong-phd-fellowship-scheme-hkpfs-open-for-application-2/"
+   "warn",
+   "ReadTimeout（超时）"
   ],
   "uwindsor-doctoral-entrance-award": [
    "ok",
@@ -13466,16 +13466,16 @@
    "HTTP 200"
   ],
   "fraunhofer-fhr-doctorate": [
-   "ok",
-   "HTTP 200"
+   "warn",
+   "ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开）"
   ],
   "fraunhofer-emft-phd": [
    "ok",
    "HTTP 200"
   ],
   "fraunhofer-iee-research-school": [
-   "ok",
-   "HTTP 200"
+   "warn",
+   "ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开）"
   ],
   "hzb-doctoral-researchers": [
    "ok",
@@ -13571,7 +13571,7 @@
   ],
   "mdc-berlin-jobs-doctoral": [
    "ok",
-   "HTTP 200 → https://www.mdc-berlin.de/de/job-types/wissenschaftler-doktoranden"
+   "HTTP 200"
   ],
   "gfz-potsdam-job-offers": [
    "ok",
@@ -13610,8 +13610,8 @@
    "HTTP 200"
   ],
   "oxford-brookes-ad-a-pt-ahrc-2027": [
-   "warn",
-   "HTTP 503"
+   "ok",
+   "HTTP 200"
   ],
   "crick-postdoc-recruitment": [
    "ok",
@@ -13694,8 +13694,8 @@
    "HTTP 200"
   ],
   "imprs-global-multiplicity-halle": [
-   "warn",
-   "HTTP 406"
+   "ok",
+   "HTTP 200"
   ],
   "imprs-gbgc-jena-apply": [
    "ok",
@@ -14059,7 +14059,7 @@
   ],
   "goettingen-phd-jobs": [
    "ok",
-   "HTTP 200"
+   "HTTP 200 → https://uni-goettingen.info"
   ],
   "nature-careers-environmental-postdoc": [
    "ok",
@@ -14086,8 +14086,8 @@
    "HTTP 200"
   ],
   "gu-cul-doctoral-school": [
-   "ok",
-   "HTTP 200 → https://www.gu.se/culf/forskarskolan-cul/ansokan-till-forskarskolan-cul"
+   "warn",
+   "ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开）"
   ],
   "prismas-maxiv-doctoral": [
    "ok",
@@ -14258,8 +14258,8 @@
    "HTTP 200"
   ],
   "imt-lucca-phd-admissions": [
-   "warn",
-   "HTTP 403"
+   "ok",
+   "HTTP 200"
   ],
   "cornell-vet-bbs-phd-funding": [
    "ok",
@@ -14294,8 +14294,8 @@
    "HTTP 200"
   ],
   "uw-social-work-phd-financial-support": [
-   "warn",
-   "ReadTimeout（超时）"
+   "ok",
+   "HTTP 200"
   ],
   "umn-fscn-phd-assistantships": [
    "ok",
@@ -14362,8 +14362,8 @@
    "HTTP 200 → https://bse.eu/masters-degrees/economics-finance/upf-phd-track"
   ],
   "jena-nano-quantum-optics-2026": [
-   "ok",
-   "HTTP 200"
+   "warn",
+   "ConnectionError（连接失败，可能限制境外访问）"
   ],
   "cuni-physics-phd-quantum-optics": [
    "ok",
@@ -14514,8 +14514,8 @@
    "HTTP 200"
   ],
   "titech-tsubame-doctoral": [
-   "ok",
-   "HTTP 200"
+   "dead",
+   "DNS 解析失败"
   ],
   "kyoto-english-taught-programs": [
    "ok",
@@ -15055,7 +15055,7 @@
   ],
   "utoronto-factor-inwentash-sw-phd-funding": [
    "ok",
-   "HTTP 200"
+   "HTTP 200 → https://socialwork.utoronto.ca/funding-page/phd-funding-2/"
   ],
   "wuerzburg-int-phd-completion-grant": [
    "ok",
@@ -15310,8 +15310,8 @@
    "HTTP 200"
   ],
   "duke-nus-nrf-postdoc-insitu-structural": [
-   "warn",
-   "ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开）"
+   "ok",
+   "HTTP 200"
   ],
   "utoronto-molecular-genetics-intl-phd": [
    "ok",
@@ -15510,8 +15510,8 @@
    "HTTP 200"
   ],
   "uk-brookes-research-funding": [
-   "warn",
-   "HTTP 503"
+   "ok",
+   "HTTP 200"
   ],
   "ucla-psych-fellowships-other-support": [
    "ok",
@@ -15730,8 +15730,8 @@
    "HTTP 200"
   ],
   "aviz-inria-hci-jobs": [
-   "warn",
-   "SSLError（境外服务器访问受限或证书问题，浏览器中通常可打开）"
+   "ok",
+   "HTTP 200 → https://aviz.saclay.inria.fr/Research/Jobs"
   ],
   "epfl-ellis-lausanne-unit": [
    "ok",
@@ -15986,8 +15986,8 @@
    "HTTP 200 → https://www.sciencespo.fr/ecole-recherche/en/academics/phd/doctorate-economics/"
   ],
   "crest-genes-doctoral-contracts": [
-   "warn",
-   "ReadTimeout（超时）"
+   "ok",
+   "HTTP 200 → https://crest.science/research/doctoral-studies-and-phd-track/"
   ],
   "ip-paris-econ-phd-track": [
    "ok",
@@ -16026,14 +16026,14 @@
   "academictransfer": {
    "count": 5,
    "error": "",
-   "seconds": 110.8,
+   "seconds": 111.4,
    "sample": "Postdoc Transitie naar de Circulaire Economie voor hygiëne producten",
    "sample_eligibility": "unknown"
   },
   "agu-careers": {
    "count": 5,
    "error": "",
-   "seconds": 3.0,
+   "seconds": 2.0,
    "sample": "Gund Institute for Environment at UVM: Gund Institute for Environment Funded PhD",
    "sample_eligibility": "unknown"
   },
@@ -16041,98 +16041,98 @@
    "count": 5,
    "error": "",
    "seconds": 2.4,
-   "sample": "PhD position: Rethinking how people and goods move in climate-neutral cities Bek",
+   "sample": "🔥PhD position in Fire Ecology available! 🪲Would you like to discover how insects",
    "sample_eligibility": "unknown"
   },
   "chemistry-world-jobs": {
    "count": 0,
    "error": "",
-   "seconds": 1.8,
+   "seconds": 2.0,
    "sample": "",
    "sample_eligibility": ""
   },
   "cstheory-jobs": {
    "count": 5,
    "error": "",
-   "seconds": 1.2,
-   "sample": "Postdoc at Simons Institute for the Theory of Computing (apply by December 15, 2",
+   "seconds": 1.3,
+   "sample": "Postdoc position in symbolic automated reasoning and/or TCS at Lund University (",
    "sample_eligibility": "unknown"
   },
   "daad-phdgermany": {
    "count": 5,
    "error": "",
-   "seconds": 3.3,
-   "sample": "Mack Foundation PhD Support",
+   "seconds": 4.0,
+   "sample": "KIT Graduate Excellence Program (GradExcPro)",
    "sample_eligibility": "unknown"
   },
   "euraxess": {
    "count": 5,
    "error": "",
-   "seconds": 3.6,
-   "sample": "184899 Research staff with a university degree (non-PhD)",
+   "seconds": 2.5,
+   "sample": "University Project Assistant (Doctorate/Ph.D.)",
    "sample_eligibility": "unknown"
   },
   "inspire-jobs": {
    "count": 5,
    "error": "",
-   "seconds": 2.8,
+   "seconds": 5.4,
    "sample": "PhD student in semiconductor devices and sensor technology",
    "sample_eligibility": "unknown"
   },
   "jobbnorge": {
    "count": 5,
    "error": "",
-   "seconds": 2.4,
-   "sample": "Postdoctoral Fellow in Sociology/Human Geography",
+   "seconds": 2.8,
+   "sample": "PhD Fellow in Arctic Microbial Ecology and Soil Microbiomes",
    "sample_eligibility": "unknown"
   },
   "jobrxiv": {
    "count": 5,
    "error": "",
-   "seconds": 3.5,
-   "sample": "Postdoctoral Research Associate, Immunology",
+   "seconds": 3.4,
+   "sample": "Postdoctoral Research Associate in Chemistry",
    "sample_eligibility": "unknown"
   },
   "jobs-ac-uk": {
    "count": 5,
    "error": "",
-   "seconds": 3.4,
-   "sample": "PhD Studentship: Robust Bayesian Experimental Design and Inference",
+   "seconds": 4.3,
+   "sample": "PhD Studentship: Investigating the Effects of Nutritional Compounds on Human Hea",
    "sample_eligibility": "unknown"
   },
   "physics-today-jobs": {
    "count": 2,
    "error": "",
-   "seconds": 17.0,
+   "seconds": 1.8,
    "sample": "Institute of Science and Technology Austria (ISTA): Fully Funded PhD Positions",
    "sample_eligibility": "unknown"
   },
   "science-careers": {
    "count": 5,
    "error": "",
-   "seconds": 1.6,
+   "seconds": 1.7,
    "sample": "Max Planck Institute for Security and Privacy: International PhD Opportunities i",
    "sample_eligibility": "unknown"
   },
   "sfn-neurojobs": {
    "count": 5,
    "error": "",
-   "seconds": 1.7,
+   "seconds": 1.9,
    "sample": "Institute of Science and Technology Austria: Fully Funded PhD Positions in Neuro",
    "sample_eligibility": "unknown"
   },
   "the-unijobs": {
    "count": 5,
    "error": "",
-   "seconds": 1.6,
+   "seconds": 1.5,
    "sample": "MASARYK UNIVERSITY: PhD Candidate in Molecular Epigenetics in Plant Vernalizatio",
    "sample_eligibility": "unknown"
   },
   "varbi": {
    "count": 5,
    "error": "",
-   "seconds": 16.7,
-   "sample": "Doctoral students in Music education, Malmö Academy of Music, 2 positions",
+   "seconds": 20.0,
+   "sample": "Doktorand i riskhantering och ekonomisk reserv i samhällsbyggnadsprojekt",
    "sample_eligibility": "unknown"
   }
  }
