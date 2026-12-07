@@ -1,7 +1,8 @@
 """巴西平台的岗位适配器，由 collect_postings.py 注册（ADAPTERS / VIA_RANK）。
 
-FAPESP Oportunidades（圣保罗州研究基金会，fapesp.br/oportunidades/）：基金会官方的奖学金岗位公告板，一页列出全部在招公告；
-  robots.txt 全部允许。只收博后（Post-Doctoral）、博士（Doctorate）与直博（Direct Doctorate）三类；
+FAPESP Oportunidades（圣保罗州研究基金会）：基金会官方的奖学金岗位公告板，一页列出全部在招公告；
+  2026-12 起从 fapesp.br/oportunidades/ 搬到子域名 oportunidades.fapesp.br（旧地址 301 跳转），岗位链接不再带 /oportunidades/ 前缀；
+  两个域名的 robots.txt 都不禁止（fapesp.br 为“Disallow:”，子域名没有 robots.txt）。只收博后（Post-Doctoral）、博士（Doctorate）与直博（Direct Doctorate）三类；
   截止日期取详情页英文栏 “Deadline for submissions: 2026-10-23”，资助额取 “Value: R$ 12.570,00”（FAPESP 月度奖学金）。
 """
 from __future__ import annotations
@@ -11,14 +12,14 @@ import re
 
 from collect_postings import Fetcher, cn_of, flags_of, page_text
 
-FAPESP = "https://fapesp.br"
-FAPESP_ITEM = re.compile(r'<li class="box_col aberta [^"]*tipo_(1|2|12)\b[^"]* en">\s*<a href="/oportunidades/(?:Control/\.\./)?([^"]+?/(\d+)/)"')
+FAPESP = "https://oportunidades.fapesp.br"
+FAPESP_ITEM = re.compile(r'<li class="box_col aberta [^"]*tipo_(1|2|12)\b[^"]* en">\s*<a href="/(?:oportunidades/)?(?:Control/\.\./)?([^"]+?/(\d+)/)"')
 
 
 def fapesp_urls(f: Fetcher, max_pages: int) -> list[tuple[str, str]]:
     out: dict[str, str] = {}
-    for _, path, jid in FAPESP_ITEM.findall(f.get(FAPESP + "/oportunidades/").text):
-        out.setdefault(jid, f"{FAPESP}/oportunidades/{htmllib.unescape(path)}")
+    for _, path, jid in FAPESP_ITEM.findall(f.get(FAPESP + "/").text):
+        out.setdefault(jid, f"{FAPESP}/{htmllib.unescape(path)}")
     return list(out.items())
 
 

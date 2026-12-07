@@ -479,6 +479,19 @@ def test_fapesp_detail():
     assert br.fapesp_detail("1", "u", master, TODAY) == (None, "非博士/博后岗位")
     item = '<li class="box_col aberta x tipo_1 en">\n <a href="/oportunidades/Control/../centro-(epic)/9768/">'
     assert br.FAPESP_ITEM.findall(item) == [("1", "centro-(epic)/9768/", "9768")]
+    # 2026-12 起公告板搬到 oportunidades.fapesp.br，链接不带 /oportunidades/ 前缀
+    new_item = '<li class="box_col aberta area_14 sao-paulo tipo_1 en">\n <a href="/Control/../o-sistema/10009/" class="link_col">'
+    assert br.FAPESP_ITEM.findall(new_item) == [("1", "o-sistema/10009/", "10009")]
+
+    class F:
+        def get(self, url):
+            assert url == "https://oportunidades.fapesp.br/"
+
+            class R:
+                text = new_item
+            return R()
+
+    assert br.fapesp_urls(F(), 1) == [("10009", "https://oportunidades.fapesp.br/o-sistema/10009/")]
 
 
 def test_linguistlist_detail():

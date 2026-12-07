@@ -122,7 +122,7 @@ PLATFORMS = [
     ("INFN（意大利国家核物理研究院）", "https://jobs.dsi.infn.it/", "https://jobs.dsi.infn.it/dettagli_job.php?id=1", "列表页 + 公告页（博后合同）",
      "INFN Jobs", ""),
     ("Institut Pasteur", "https://research.pasteur.fr/en/jobs/", "https://research.pasteur.fr/en/job/x/", "列表页 + 岗位页", "Institut Pasteur Jobs", ""),
-    ("FAPESP Oportunidades（巴西圣保罗州研究基金会）", "https://fapesp.br/oportunidades/", "https://fapesp.br/oportunidades/x/1/",
+    ("FAPESP Oportunidades（巴西圣保罗州研究基金会）", "https://oportunidades.fapesp.br/", "https://oportunidades.fapesp.br/x/1/",
      "列表页 + 公告页（博士 / 博后奖学金）", "FAPESP Oportunidades", ""),
     ("LINGUIST List（语言学）", "https://linguistlist.org/", "https://linguistlist.org/issues/37/1/", "RSS + 公告页", "LINGUIST List", ""),
     ("EGU Jobs（欧洲地球科学联合会）", "https://www.egu.eu/jobs/", "https://www.egu.eu/jobs/1/x/", "列表页 + 岗位页（结构化截止字段）", "EGU Jobs", ""),
