@@ -1,9 +1,9 @@
 # 现在可以申请的带奖博士 / 博后
 
-> 生成日期：2026-12-07。共 **118** 条，每一条都由核实员打开官网正文、确认“今天仍可申请”（或即将开放），并摘录了官网原句作证据。截止日已过的会自动移出；滚动招生条目每 14 天复核一次。
+> 生成日期：2026-12-08。共 **113** 条，每一条都由核实员打开官网正文、确认“今天仍可申请”（或即将开放），并摘录了官网原句作证据。截止日已过的会自动移出；滚动招生条目每 14 天复核一次。
 > 截止时间以官网为准（注意时区），投递前请再打开官网确认。“中国学生”一列只反映官网是否写明国际生可申请。
 
-- [30 天内截止](#30-天内截止)（45）
+- [30 天内截止](#30-天内截止)（40）
 - [之后截止](#之后截止)（73）
 - [滚动招生 / 招满为止](#滚动招生--招满为止)（0）
 - [即将开放](#即将开放)（0）
@@ -12,11 +12,6 @@
 
 | 截止 | 机会 | 地区 | 层次 | 资助 | 中国学生 | 说明 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-07 | [NBER 博士后与研究生奖学金征集页](https://nber.org/career-resources/calls-fellowship-applications) | 美国 | 博士、博后 | 视项目而定 | ❔ 官网未写明 | 博后征集页写明 2026-12-07 17:00 EST 截止；研究生项目 Gender in the Economy 另写截止 2027-01-20。页面未写国际生资格。<br>官网原句：“Calls close at 5pm EST on Monday December 7, 2026” |
-| 2026-12-07 | [NBER 财富与收入不平等博士后](https://www.nber.org/calls-papers-and-proposals/post-doctoral-fellowship-wealth-and-income-inequality) | 美国 | 博后 | 仅生活费 | ❔ 官网未写明 | 本轮（2027–28 学年）申请截止 2026 年 12 月 7 日 17:00 EST，正文显示目前接受申请；资助金额与资格以当年公告为准。<br>官网原句：“Deadline to apply: December 7, 2026, at 5 pm EST” |
-| 2026-12-07 | [华威大学 Chancellor's International Scholarship（全额博士奖学金）](https://warwick.ac.uk/services/dc/schols_fund/scholarships_and_funding/cis/) | 英国 | 博士 | 全奖（学费＋生活费） | ❔ 官网未写明 | 2027 年秋季入学的 PGR 奖学金征集已于 2026-10-05 开放；课程申请截止 12 月 7 日、奖学金申请截止 12 月 10 日（均为 16:59 GMT）。<br>官网原句：“7 December 2026” |
-| 2026-12-07 | [华威数学系博士奖学金](https://warwick.ac.uk/fac/sci/maths/studywithus/postgraduateresearch/studentships/) | 英国 | 博士 | 全奖（学费＋生活费） | 🟡 部分可申 | 课程申请关键截止 2026-12-07，奖学金申请截止 2026-12-10；正文同时称奖学金按滚动审核、无正式截止。<br>官网原句：“Course Applications - 7th December 2026” |
-| 2026-12-07 | [Warwick Statistics CDT 博士资助页](https://warwick.ac.uk/fac/sci/statistics/centre-for-doctoral-training/fees-funding) | 英国 | 博士 | 全奖（学费＋生活费） | 🟡 部分可申 | 页面列出课程申请截止 2026-12-07、奖学金申请截止 2026-12-10（2027 入学）；部门 CDT 名额无正式截止，资金常早于截止耗尽。<br>官网原句：“7 December 2026 (16:59 GMT)” |
 | 2026-12-08 | [Babraham Institute 博士项目（剑桥）](https://babraham.ac.uk/work-and-study/phd-opportunities) | 英国 | 博士 | 半奖 / 部分资助 | 🟡 部分可申 | 正文写明 2027 入学的 PhD 申请截止为 2026-12-08，需经剑桥大学申请系统提交。<br>官网原句：“The applications deadline for all PhD studentships: 8th December 2026” |
 | 2026-12-08 | [Cambridge 研究生资助总入口（含 Cambridge Trust、CSC Cambridge）](https://www.postgraduate.study.cam.ac.uk/funding) | 英国 | 博士 | 全奖（学费＋生活费） | ✅ 可申 | 2027/28 入学的主要大学资助截止为 2026 年 12 月 8 日，另有 2027 年 1 月 6 日一轮；需在课程申请中勾选资助。<br>官网原句：“Tuesday 8 December 2026” |
 | 2026-12-08 | [剑桥大学 MLG 高级机器学习博士项目](https://mlg.eng.cam.ac.uk/phd_programme_in_advanced_machine_learning.html) | 英国 | 博士 | 视项目而定 | ❔ 官网未写明 | 大学资助申请截止 2026-12-08（UK 时间 23:59）；页面另列 Cambridge–Tübingen 项目截止 2026-10-31（CET）。<br>官网原句：“Deadline for PhD Application (for University funding): 11:59pm, 8 December 2026, UK time” |
