@@ -59,8 +59,11 @@ def crick_detail(jid: str, url: str, raw: str, today: str) -> tuple[dict | None,
     h1 = re.search(r"<h1[^>]*>(.*?)</h1>", raw, re.S)
     # 标题形如“Sateriale Lab | Host-pathogen interactions …”：去掉课题组前缀，与其他平台上的同一课题能去重
     title = re.sub(r"^.{0,80}?\bLabs?\s*\|\s*", "", page_text(h1.group(1)) if h1 else "")
-    m = re.search(r"Application close date</div>\s*<div[^>]*>\s*<span[^>]*>\s*([^<]+?)\s*</span>\s*"
+    # 截止后课题页不撤，标签改成“Applications closed”并加横幅“Deadline for applications has passed.”：记为已截止
+    m = re.search(r"(?:Application close date|Applications closed)</div>\s*<div[^>]*>\s*<span[^>]*>\s*([^<]+?)\s*</span>\s*"
                   r"(?:<span[^>]*>\s*([A-Z]{2,4})\s*</span>)?", raw)
+    if "Deadline for applications has passed" in raw or (m and "Applications closed</div>" in m.group(0)):
+        return None, "已截止"
     if not m:
         return None, "页面无截止日期"
     deadline = parse_day(m.group(1).split(",")[0])

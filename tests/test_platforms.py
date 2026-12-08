@@ -66,6 +66,16 @@ def test_crick_detail():
     assert uk.crick_detail("x", "u", CRICK_POS, TODAY) == (None, "未写资助")
 
 
+
+def test_crick_detail_closed_round():
+    import platforms_uk as uk
+    # 2026-12 实际页面：本轮截止后标签改成“Applications closed”，并有横幅
+    closed = ('<h1>Sateriale Lab | Host-pathogen interactions</h1><div class="o-meta__archived"><div class="inner">'
+              'Deadline for applications has passed.</div></div><div class="o-meta__block has-archived">'
+              '<div class="o-meta__label">Applications closed</div>\n<div class="o-meta__value">\n'
+              '<span class="c-date"> 03 November 2026, 12:00</span> <span>GMT</span></div></div>')
+    assert uk.crick_detail("x", "u", closed, "2026-12-08") == (None, "已截止")
+
 def test_crick_urls_reads_every_page_twice():
     # 列表排序不固定：第 1 页与第 0 页重复，不能因此提前停；第二遍能补上第一遍没轮到的课题
     import platforms_uk as uk
