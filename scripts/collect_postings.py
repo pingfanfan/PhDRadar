@@ -109,6 +109,8 @@ RESTRICTED = _RESTRICTED + [
     r"\brequires? u\.?s\.? citizenship\b", r"\bu\.?s\.? citizens? only\b", r"\b(?:restricted|limited|open) (?:only )?to u\.?s\.? citizens\b", r"\bonly (?:to )?u\.?s\.? citizens\b", r"\bu\.?s\.? citizenship (is )?required\b", r"\bmust be (a )?u\.?s\.? citizens?\b",
     r"\binternational[^.]{0,120}\b(pay|cover|fund|meet)\b[^.]{0,60}\bdifference\b",
     r"\bdifference between (the )?(home|uk) and international", r"\bextra costs associated with international",
+    # 中国高校招国际生的项目（如山东大学“Applicants should be non-Chinese citizens”）：中国学生不能申请
+    r"\bnon-chinese (?:citizens?|nationals?|nationality)\b",
 ]
 INTERNATIONAL = _INTERNATIONAL + [  # “does not guarantee you are eligible for visa sponsorship”（Bath 招聘站模板）是否定句，不算
     r"\bfrom any country\b", r"\bavailable to (uk|home) and international (students|applicants)\b", r"\bfrom around the (globe|world)\b",
@@ -535,6 +537,9 @@ def inspire_detail(jid: str, url: str, raw: str, today: str) -> tuple[dict | Non
     ranks = set(m.get("ranks") or [])
     level = "postdoc" if "POSTDOC" in ranks else "phd" if "PHD" in ranks else None
     if not level or m.get("status") != "open":
+        return None, "非博士/博后岗位"
+    # 商业公司（如 micro1）借 INSPIRE 发的“remote AI training / evaluation contract”外包合同，勾了 POSTDOC 但不是学术岗位
+    if re.search(r"\bAI (?:training|evaluation) contracts?\b", m.get("position") or "", re.I):
         return None, "非博士/博后岗位"
     deadline = m.get("deadline_date") or ""
     if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", deadline):

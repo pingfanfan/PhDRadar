@@ -154,6 +154,13 @@ def test_inspire_detail():
     assert cp.inspire_detail("1", "u", json.dumps(rec), TODAY)[0] is None
 
 
+
+def test_inspire_skips_ai_training_contracts():
+    import json
+    rec = {"metadata": {"position": "Mathematics Expert, remote AI training contract (micro1)", "ranks": ["POSTDOC"],
+                        "status": "open", "deadline_date": "2027-01-31", "description": "Paid hourly.", "institutions": []}}
+    assert cp.inspire_detail("1", "u", json.dumps(rec), TODAY) == (None, "非博士/博后岗位")
+
 def test_ajo_detail():
     cp._AJO["33125"] = {"univ": "Ghent University", "dept": "Mechanics of Materials and Structures", "country": "BE", "city": "Gent",
                         "desc": "[Net salary (after taxes) starting from 2900 EUR/month] Belgium has been"}
@@ -651,3 +658,7 @@ def test_linguistlist_country_from_website():
     assert b2.ll_country("www.manchester.ac.uk") == "UK"
     assert b2.ll_country("www.hpsl-linguistics.org") == ""  # 通用域名：不猜
     assert b2.ll_country("lab.ai") == "" and b2.ll_country("") == ""
+
+
+def test_cn_of_non_chinese_citizens_only():
+    assert cp.cn_of("Applicants should be non-Chinese citizens in good physical and mental health.") == "no"

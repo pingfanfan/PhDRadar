@@ -291,6 +291,30 @@ def test_lboro_urls_keep_only_funded():
     assert [j for j, _ in platforms_uk.lboro_urls(F(), 1)] == ["flow-boiling", "garden-ponds"]
 
 
+
+def test_lboro_new_layout_2026_12():
+    import platforms_uk as uk
+    card = ('<li\n  class="list__item js-degree uk studentship lboro"\n  data-keywords="x"\n>\n'
+            '<a class="list__link" href="/study/postgraduate/research-degrees/phd-opportunities/{s}/"><h3>T</h3>'
+            '<span class="list__text"><span class="visually-hidden">Funding status</span>\n\n'
+            '<span class="list__text">\n\n  {st}\n\n</span></span></a></li>')
+    page = card.format(s="scour", st="Funding available") + card.format(s="own", st="Self-funded")
+
+    class F:
+        def get(self, url):
+            return type("R", (), {"text": page})()
+
+    assert [j for j, _ in uk.lboro_urls(F(), 1)] == ["scour"]
+    raw = ('<h1>3D Concrete-Printed Scour Protection</h1><p>Application deadline 15 January 2027 Start date October 2027 '
+           'Project reference AURA27-ABA Funding status Funding available Fees and funding Fees for 2027-28 (per academic year) '
+           'UK: Fully funded International: Not applicable Fees and funding Explore this degree</p>'
+           '<p>scholarships that cover fees plus a stipend set at the UKRI nationally agreed rates. This is £21,805 per annum at 2026/27 rates</p>')
+    row, why = uk.lboro_detail("scour", "u", raw, "2026-12-09")
+    assert why == "收录" and row["deadline"] == "2027-01-15" and row["cn"] == "no"
+    assert row["funding_for"] == "UK: Fully funded; International: Not applicable"
+    assert row["amount"].endswith("£21,805 per annum")
+    assert uk.lboro_detail("x", "u", raw.replace("Funding status Funding available", "Funding status Self-funded"), "2026-12-09")[1] == "自费或竞争性资助"
+
 def test_lboro_detail():
     import platforms_uk as uk
 

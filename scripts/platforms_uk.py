@@ -257,15 +257,19 @@ def cov_detail(jid: str, url: str, raw: str, today: str) -> tuple[dict | None, s
 
 LBORO = "https://www.lboro.ac.uk"
 LBORO_LIST = LBORO + "/study/postgraduate/research-degrees/phd-opportunities/"
-LBORO_CARD = re.compile(r'<li class="list__item js-degree[^"]*".*?href="(/study/postgraduate/research-degrees/phd-opportunities/'
-                        r'([^"/]+)/)".*?Funding status</span>\s*([^<]*?)\s*</span>', re.S)
-LBORO_FEES = re.compile(r"Fees for \d{4}-\d{2} \(per academic year\) \(Funded\) UK: (.{3,30}?) International: (.{3,30}?) (?:Full|Part)-time")
+# 2026-12-09 改版：<li 后换行、资助状态多套一层 <span>，“Funded”改写为“Funding available”；详情页的
+# “(Funded)”标记改成顶部字段“Funding status Funding available”。新旧两种写法都认
+LBORO_CARD = re.compile(r'<li\s+class="list__item js-degree[^"]*".*?href="(/study/postgraduate/research-degrees/phd-opportunities/'
+                        r'([^"/]+)/)".*?Funding status</span>\s*(?:<span[^>]*>\s*)?([^<]*?)\s*</span>', re.S)
+LBORO_FUNDED = ("funded", "funding available")
+LBORO_FEES = re.compile(r"Fees for \d{4}-\d{2} \(per academic year\) (?:\(Funded\) )?UK: (.{3,30}?) International: (.{3,30}?)"
+                        r" (?:(?:Full|Part)-time|Fees and funding)")
 
 
 def lboro_urls(f: Fetcher, max_pages: int) -> list[tuple[str, str]]:
     seen: dict[str, str] = {}
     for path, slug, status in LBORO_CARD.findall(f.get(LBORO_LIST).text):
-        if status.strip().lower() == "funded":
+        if status.strip().lower() in LBORO_FUNDED:
             seen.setdefault(slug, LBORO + path)
     return list(seen.items())
 
@@ -275,7 +279,7 @@ def lboro_detail(jid: str, url: str, raw: str, today: str) -> tuple[dict | None,
     h = re.search(r'degree-info__heading-title">(.*?)</span>', raw, re.S) or re.search(r"<h1[^>]*>(.*?)</h1>", raw, re.S)
     title = re.sub(r"\s+", " ", page_text(h.group(1))).strip() if h else ""
     fees = LBORO_FEES.search(text)
-    if not fees:
+    if not fees or not ("(Funded) UK:" in text or re.search(r"Funding status Funding available\b", text)):
         return None, "自费或竞争性资助"
     if re.search(r"offered on a competitive basis", text, re.I):
         return None, "培训项目课题（课题多于名额，按项目级信源收）"
