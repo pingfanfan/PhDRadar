@@ -1,10 +1,10 @@
 # 现在可以申请的带奖博士 / 博后
 
-> 生成日期：2026-12-08。共 **113** 条，每一条都由核实员打开官网正文、确认“今天仍可申请”（或即将开放），并摘录了官网原句作证据。截止日已过的会自动移出；滚动招生条目每 14 天复核一次。
+> 生成日期：2026-12-09。共 **107** 条，每一条都由核实员打开官网正文、确认“今天仍可申请”（或即将开放），并摘录了官网原句作证据。截止日已过的会自动移出；滚动招生条目每 14 天复核一次。
 > 截止时间以官网为准（注意时区），投递前请再打开官网确认。“中国学生”一列只反映官网是否写明国际生可申请。
 
-- [30 天内截止](#30-天内截止)（40）
-- [之后截止](#之后截止)（73）
+- [30 天内截止](#30-天内截止)（38）
+- [之后截止](#之后截止)（69）
 - [滚动招生 / 招满为止](#滚动招生--招满为止)（0）
 - [即将开放](#即将开放)（0）
 
@@ -12,12 +12,6 @@
 
 | 截止 | 机会 | 地区 | 层次 | 资助 | 中国学生 | 说明 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-08 | [Babraham Institute 博士项目（剑桥）](https://babraham.ac.uk/work-and-study/phd-opportunities) | 英国 | 博士 | 半奖 / 部分资助 | 🟡 部分可申 | 正文写明 2027 入学的 PhD 申请截止为 2026-12-08，需经剑桥大学申请系统提交。<br>官网原句：“The applications deadline for all PhD studentships: 8th December 2026” |
-| 2026-12-08 | [Cambridge 研究生资助总入口（含 Cambridge Trust、CSC Cambridge）](https://www.postgraduate.study.cam.ac.uk/funding) | 英国 | 博士 | 全奖（学费＋生活费） | ✅ 可申 | 2027/28 入学的主要大学资助截止为 2026 年 12 月 8 日，另有 2027 年 1 月 6 日一轮；需在课程申请中勾选资助。<br>官网原句：“Tuesday 8 December 2026” |
-| 2026-12-08 | [剑桥大学 MLG 高级机器学习博士项目](https://mlg.eng.cam.ac.uk/phd_programme_in_advanced_machine_learning.html) | 英国 | 博士 | 视项目而定 | ❔ 官网未写明 | 大学资助申请截止 2026-12-08（UK 时间 23:59）；页面另列 Cambridge–Tübingen 项目截止 2026-10-31（CET）。<br>官网原句：“Deadline for PhD Application (for University funding): 11:59pm, 8 December 2026, UK time” |
-| 2026-12-08 | [MRC 分子生物学实验室（LMB）PhD](https://mrclmb.ac.uk/?p=894) | 英国 | 博士 | 半奖 / 部分资助 | ❔ 官网未写明 | 页面写明 2027 年入学的博士申请已开放（2026-09-10 起），截止 2026-12-08，需通过剑桥 Applicant Portal 提交。<br>官网原句：“Deadline Tuesday 8th December 2026.” |
-| 2026-12-08 | [马普量子材料研究生中心（MPGC-QM）全额资助博士岗位 2026](https://www.mpg.de/26977959/fully-funded-phd-positions-mpgc-qm-2026) | 德国 | 博士 | 带薪岗位 | ✅ 可申 | 2026 年秋季全额资助博士岗位征集，申请截止 2026-12-08，需通过官网在线门户提交。<br>官网原句：“Deadline for submission of your application is” |
-| 2026-12-08 | [剑桥生物科学 BBSRC DTP（2027 入学批次）](https://bbsrcdtp.lifesci.cam.ac.uk/node/901) | 英国 | 博士 | 全奖（学费＋生活费） | 🟡 部分可申 | 2027 入学申请已开放，截止 2026-12-08；约 25 个名额，国际生（EU 与非 EU）可申请，名额有限。<br>官网原句：“Deadline: Tuesday 8 December 2026” |
 | 2026-12-09 | [Cambridge · Rao 课题组 · 物理博士 2027](https://rao.oe.phy.cam.ac.uk/join-the-group/) | 英国 | 博士 | 官网未写明 | ❔ 官网未写明 | 页面列出 2027 年 10 月入学的博士岗位，截止 2026 年 12 月 9 日；大学资助截止通常在 12 月初，页面称资助竞争激烈。<br>官网原句：“Closing date: 9 December 2026” |
 | 2026-12-09 | [卡内基梅隆大学人机交互研究所（HCII）PhD 招生与资助](https://hcii.cmu.edu/academics/phd-hci/admissions) | 美国 | 博士 | 全奖（学费＋生活费） | ❔ 官网未写明 | 页面显示 Fall 2027 入学的申请窗口已开放，早截止 2026-11-18，最终截止 2026-12-09。<br>官网原句：“Final deadline: December 9, 2026 (3 p.m. EST)” |
 | 2026-12-09 | [CMU 机器学习博士项目](https://ml.cmu.edu/academics/machine-learning-phd) | 美国 | 博士 | 全奖（学费＋生活费） | ❔ 官网未写明 | 2027 年秋季入学；页面称 2026-09-09 起开放申请，早申请截止 11 月 18 日，最终截止 12 月 9 日（美东 15:00）；页面称提供全额学费与生活费资助。<br>官网原句：“Dec. 9, 2026 (3 p.m. EST)” |
@@ -52,15 +46,15 @@
 | 2027-01-04 | [拉夫堡大学–CSC 全额学费博士奖学金](https://lboro.ac.uk/study/postgraduate/fees-funding/research-degree-funding/china-scholarship-council/) | 英国 | 博士 | 全奖（学费＋生活费） | ✅ 可申 | 2027 年 10 月入学；大学 PhD 申请截止 2027 年 1 月 4 日；需同时在 CSC 网申，CSC 截止以其公告为准。<br>官网原句：“4 January 2027” |
 | 2027-01-06 | [CENTA（中英格兰 NERC 培训联盟）博士奖学金](https://centa.ac.uk/apply/) | 英国 | 博士 | 半奖 / 部分资助 | 🟡 部分可申 | 2027 年秋季入学；国际生可申但至多占 30% 名额，CENTA 只付本土学费，学费差额需自行解决。课题多于名额，择优录取。<br>官网原句：“The deadline for submission of applications for our project-based studentships is 23:59 GMT on Wednesday 6th January 2027.” |
 | 2027-01-06 | [伯明翰大学 CENTA 环境科学博士项目](https://www.birmingham.ac.uk/postgraduate/pgr/funding/centa-phds) | 英国 | 博士 | 全奖（学费＋生活费） | 🟡 部分可申 | 伯明翰大学的 CENTA 课题，统一通过 CENTA 申请；国际生规则同 CENTA（至多 30%，学费差额自付）。<br>官网原句：“Applications for entry in Autumn 2027 are now open with a deadline of 6 th January 2027.” |
+| 2027-01-08 | [波士顿大学 Questrom 商学院 PhD 项目](https://www.bu.edu/questrom/phd-program/admissions/) | 美国 | 博士 | 全奖（学费＋生活费） | ❔ 官网未写明 | 2027 年 8 月入学的申请截止为 2027-01-08，页面未说明中国大陆学生资格。<br>官网原句：“January 8, 2027” |
+| 2027-01-08 | [佐治亚州立大学 Robinson 商学院金融 PhD 资助](https://www.gsu.edu/program/finance-phd/) | 美国 | 博士 | 视项目而定 | ❔ 官网未写明 | 页面称 2026 年 9 月 15 日起接受 2027 年秋季入学申请，建议 2027-01-08 前提交全部材料以获最充分考虑。<br>官网原句：“For fullest consideration, the application and all required materials should be submitted by January 8, 2027.” |
+| 2027-01-08 | [圣安德鲁斯 CSC 联合奖学金](https://www.st-andrews.ac.uk/study/scholarships/scholarships-catalogue/postgraduate-scholarships/china-scholarship-council/) | 英国 | 博士 | 全奖（学费＋生活费） | ✅ 可申 | 2027 入学轮：申请期 2026 年 10 月 6 日开放，截止 2027 年 1 月 8 日 23:59（GMT）；仅限中国大陆国籍且在大陆常住。<br>官网原句：“Application deadline: 23:59 (GMT) on Friday 8 January 2027.” |
+| 2027-01-08 | [马里兰大学动物科学（ANSC）研究生项目与助研/助教资助](https://www.academiccatalog.umd.edu/graduate/programs/animal-sciences-ansc/animal-sciences-ansc.pdf) | 美国 | 博士 | 视项目而定 | ❔ 官网未写明 | 2027 秋季入学的助研/助教优先考虑截止 2027-01-08；表格所示国际生最终截止为 2027-02-19。<br>官网原句：“consideration deadline (January 8, 2027).” |
 
 ## 之后截止
 
 | 截止 | 机会 | 地区 | 层次 | 资助 | 中国学生 | 说明 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2027-01-08 | [波士顿大学 Questrom 商学院 PhD 项目](https://www.bu.edu/questrom/phd-program/admissions/) | 美国 | 博士 | 全奖（学费＋生活费） | ❔ 官网未写明 | 2027 年 8 月入学的申请截止为 2027-01-08，页面未说明中国大陆学生资格。<br>官网原句：“January 8, 2027” |
-| 2027-01-08 | [佐治亚州立大学 Robinson 商学院金融 PhD 资助](https://www.gsu.edu/program/finance-phd/) | 美国 | 博士 | 视项目而定 | ❔ 官网未写明 | 页面称 2026 年 9 月 15 日起接受 2027 年秋季入学申请，建议 2027-01-08 前提交全部材料以获最充分考虑。<br>官网原句：“For fullest consideration, the application and all required materials should be submitted by January 8, 2027.” |
-| 2027-01-08 | [圣安德鲁斯 CSC 联合奖学金](https://www.st-andrews.ac.uk/study/scholarships/scholarships-catalogue/postgraduate-scholarships/china-scholarship-council/) | 英国 | 博士 | 全奖（学费＋生活费） | ✅ 可申 | 2027 入学轮：申请期 2026 年 10 月 6 日开放，截止 2027 年 1 月 8 日 23:59（GMT）；仅限中国大陆国籍且在大陆常住。<br>官网原句：“Application deadline: 23:59 (GMT) on Friday 8 January 2027.” |
-| 2027-01-08 | [马里兰大学动物科学（ANSC）研究生项目与助研/助教资助](https://www.academiccatalog.umd.edu/graduate/programs/animal-sciences-ansc/animal-sciences-ansc.pdf) | 美国 | 博士 | 视项目而定 | ❔ 官网未写明 | 2027 秋季入学的助研/助教优先考虑截止 2027-01-08；表格所示国际生最终截止为 2027-02-19。<br>官网原句：“consideration deadline (January 8, 2027).” |
 | 2027-01-10 | [UBC Kinesiology 博士（最低资助保障）](https://grad.ubc.ca/prospective-students/graduate-degree-programs/phd-kinesiology) | 加拿大 | 博士 | 半奖 / 部分资助 | ✅ 可申 | 2027 年 9 月入学，加拿大及国际申请人截止 2027 年 1 月 10 日；申请前须先获潜在导师确认，否则不予录取。<br>官网原句：“10 January 2027” |
 | 2027-01-11 | [皇家霍洛威大学 · AHRC 博士着陆奖（Doctoral Landscape Award）](https://www.royalholloway.ac.uk/studying-here/fees-and-funding/research-degrees/sources-of-funding/arts-humanities-research-council-funding-ahrc/ahrc-dla/) | 英国 | 博士 | 全奖（学费＋生活费） | 🟡 部分可申 | 页面写 2027 年 9 月 20 日入学的 DLA 名额申请截止为 2027 年 1 月 11 日 12:00 GMT，国际生最多占 30%。<br>官网原句：“Monday 11 January 2027, 12pm GMT” |
 | 2027-01-11 | [曼彻斯特–CSC 联合奖学金（人文学院）](https://www.humanities.manchester.ac.uk/study/postgraduate-research/funding/list-of-awards/university-of-manchester-joint-award-china-scholarship-council) | 英国 | 博士 | 全奖（学费＋生活费） | ✅ 可申 | 2027 年秋入学的曼彻斯特–CSC 联合奖学金申请截止 2027 年 1 月 11 日；限中国公民及永久居民，Arts, Languages and Cultures 学院不符合 2027 年 CSC 资格。<br>官网原句：“11 January 2027” |
