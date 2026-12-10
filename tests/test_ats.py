@@ -386,3 +386,13 @@ def test_workday_slows_down_per_host():
     ats.wd_urls(f, 1)
     host = ats.WORKDAY[0][1].split("/")[2]
     assert f.host_delay[host] == ats.WD_DELAY
+
+
+def test_deadline_helsinki_basel_phrasings_2026_12():
+    # 赫尔辛基英文正文与芬兰语字段、巴塞尔德语“Bewerbung … bis zum”，12-10 SuccessFactors 抽查时漏读
+    assert ats.deadline("The deadline for applications is January the 6th of 2027. The selected") == \
+        ("2027-01-06", "deadline for applications is January the 6th of 2027")
+    assert ats.deadline("Avoin työpaikka Haku päättyy: 06.01.2027 (23.59 Eurooppa/Helsinki aika)")[0] == "2027-01-06"
+    assert ats.deadline("Online-Bewerbung über das Bewerbungsportal der Universität Basel bis zum 8. Januar 2027 mit "
+                        "folgenden Unterlagen")[0] == "2027-01-08"
+    assert ats.deadline("Die Bewerbung ist bis zum Beginn des Semesters möglich. Start am 1. März 2027") == (None, "")

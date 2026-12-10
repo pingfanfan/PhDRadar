@@ -211,7 +211,9 @@ AMOUNT = re.compile(r"(?:salary|stipend|remuneration|pay)[^.]{0,100}?(?:[€$£]
 # find_deadline 之外，大学招聘页常见的截止写法（如 DTU “must be submitted no later than 4 November 2026”）
 EXTRA_KW = (r"(?:(?:submitted|received|apply|applications?)\s+(?:\w+\s+){0,3}?(?:no later than|by|before|on or before|until)|"
             r"apply for this (?:vacancy|position)[^.]{0,100}?(?:until|up to and including|before|by)|(?:accepted|considered)\s+until|due date|bewerbungsende|closing at|closes on|last (?:application|closing) date|application period ends|"
-            r"ansøgningsfrist|sista ansökningsdag|søknadsfrist|hakuaika päättyy|viimeinen hakupäivä|"
+            r"ansøgningsfrist|sista ansökningsdag|søknadsfrist|hakuaika päättyy|haku päättyy|viimeinen hakupäivä|"
+            # 巴塞尔：“Online-Bewerbung über das Bewerbungsportal der Universität Basel bis zum 8. Januar 2027”
+            r"bewerbung\w*[^.]{0,80}?\bbis (?:zum|spätestens(?: zum)?)|"
             r"scadenza|date limite|ouvert jusqu'au|fecha l[ií]mite|plazo de (?:solicitud|presentaci[oó]n))")
 # 法语、意大利语、西班牙语月份 → 英文（德语月份 find_deadline 自己会换）
 ROMANCE_MONTHS = {"janvier": "January", "février": "February", "fevrier": "February", "mars": "March", "avril": "April",
@@ -236,7 +238,7 @@ def started(text: str, pos: int) -> bool:
         not re.search(r"appl|bewerb|candidat|submi", before, re.I)
 
 
-DATE_OF = r"(\d{1,2}(?:st|nd|rd|th)?\s+of\s+[A-Za-z]{3,9},?\s+\d{4})"  # “25th of October 2026”
+DATE_OF = r"(\d{1,2}(?:st|nd|rd|th)?\s+of\s+[A-Za-z]{3,9},?\s+\d{4}|[A-Za-z]{3,9}\s+the\s+\d{1,2}(?:st|nd|rd|th)?\s+of\s+\d{4})"  # “25th of October 2026”“January the 6th of 2027”
 NUM_DATE = r"(\d{1,2})[/-](\d{1,2})[/-](\d{4})"  # “30/10/2026”“11/30/2026”：日月顺序看同页其他日期，判断不了就不收
 
 
@@ -256,7 +258,7 @@ def deadline(text: str, end_date: str = "", order_hint: str = "") -> tuple[str |
     for m in re.finditer(kw + GAP + "(?:" + cp.ANY_DATE + "|" + DATE_OF + ")", text, re.I):
         if NOT_DEADLINE.search(m.group(1)) or started(text, m.start()):
             continue
-        day = m.group(2) or m.group(3).replace(" of ", " ").replace(",", "")
+        day = m.group(2) or re.sub(r"\s+(?:the|of)\s+", " ", m.group(3)).replace(",", "")
         day = re.sub(r"[A-Za-zÀ-ÿ]+", lambda w: ROMANCE_MONTHS.get(w.group(0).lower().rstrip("."), w.group(0)), day)
         iso, _ = cp.find_deadline("deadline " + day)
         if iso:
