@@ -1,9 +1,9 @@
 # 现在可以申请的带奖博士 / 博后
 
-> 生成日期：2026-12-09。共 **107** 条，每一条都由核实员打开官网正文、确认“今天仍可申请”（或即将开放），并摘录了官网原句作证据。截止日已过的会自动移出；滚动招生条目每 14 天复核一次。
+> 生成日期：2026-12-10。共 **103** 条，每一条都由核实员打开官网正文、确认“今天仍可申请”（或即将开放），并摘录了官网原句作证据。截止日已过的会自动移出；滚动招生条目每 14 天复核一次。
 > 截止时间以官网为准（注意时区），投递前请再打开官网确认。“中国学生”一列只反映官网是否写明国际生可申请。
 
-- [30 天内截止](#30-天内截止)（38）
+- [30 天内截止](#30-天内截止)（34）
 - [之后截止](#之后截止)（69）
 - [滚动招生 / 招满为止](#滚动招生--招满为止)（0）
 - [即将开放](#即将开放)（0）
@@ -12,10 +12,6 @@
 
 | 截止 | 机会 | 地区 | 层次 | 资助 | 中国学生 | 说明 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-09 | [Cambridge · Rao 课题组 · 物理博士 2027](https://rao.oe.phy.cam.ac.uk/join-the-group/) | 英国 | 博士 | 官网未写明 | ❔ 官网未写明 | 页面列出 2027 年 10 月入学的博士岗位，截止 2026 年 12 月 9 日；大学资助截止通常在 12 月初，页面称资助竞争激烈。<br>官网原句：“Closing date: 9 December 2026” |
-| 2026-12-09 | [卡内基梅隆大学人机交互研究所（HCII）PhD 招生与资助](https://hcii.cmu.edu/academics/phd-hci/admissions) | 美国 | 博士 | 全奖（学费＋生活费） | ❔ 官网未写明 | 页面显示 Fall 2027 入学的申请窗口已开放，早截止 2026-11-18，最终截止 2026-12-09。<br>官网原句：“Final deadline: December 9, 2026 (3 p.m. EST)” |
-| 2026-12-09 | [CMU 机器学习博士项目](https://ml.cmu.edu/academics/machine-learning-phd) | 美国 | 博士 | 全奖（学费＋生活费） | ❔ 官网未写明 | 2027 年秋季入学；页面称 2026-09-09 起开放申请，早申请截止 11 月 18 日，最终截止 12 月 9 日（美东 15:00）；页面称提供全额学费与生活费资助。<br>官网原句：“Dec. 9, 2026 (3 p.m. EST)” |
-| 2026-12-09 | [CMU 计算机科学系（CSD）博士招生与资助](https://csd.cmu.edu/academics/doctoral/admissions) | 美国 | 博士 | 全奖（学费＋生活费） | ✅ 可申 | 博士申请 2026-09-09 开放，最终截止 2026-12-09 15:00 EST；11-18 为仅省费用的早申请截止；国内外学生基础资助相同。<br>官网原句：“December 9, 2026 (3 p.m. EST)” |
 | 2026-12-10 | [北海道大学生命科学院 IGP MEXT 奖学金（2027 年 10 月入学）](https://altair.sci.hokudai.ac.jp/grad/igpoverview/special-quota.php) | 日本 | 博士 | 全奖（学费＋生活费） | ❔ 官网未写明 | 2027 年 10 月入学的 IGP 文部科学省奖学金页面标注现已开放（2026-04-27 更新）；需先于 11 月 10 日前联系意向导师，导师于 12 月 10 日前向 IGP 办公室提交材料。<br>官网原句：“Application for the MEXT scholarship: IGP special quota for admission in October 2027 is Open NOW!!!” |
 | 2026-12-10 | [萨塞克斯大学 AHRC Doctoral Landscape Award（艺术与人文）](https://www.sussex.ac.uk/study/fees-funding/phd-funding/view/1963-AHRC-Doctoral-Landscape-Award-PhD-Scholarships-for-research-in-Arts-and-Humanities) | 英国 | 博士 | 半奖 / 部分资助 | 🟡 部分可申 | 2027 年秋入学的 AHRC DLA 奖学金，须同时在 PG Apply 提交 Sussex 博士申请，截止 2026-12-10 16:00；国际生只覆盖 Home 学费，差额需自付。<br>官网原句：“10 December 2026 16:00” |
 | 2026-12-10 | [华威大学 CSC 联合博士奖学金（2027 轮）](https://warwick.ac.uk/services/dc/schols_fund/2027/) | 英国 | 博士 | 全奖（学费＋生活费） | ✅ 可申 | 华威 2027 年秋季 PGR 奖学金，CSC 类别；课程申请 12 月 7 日、奖学金申请 12 月 10 日（16:59 GMT）截止；CSC 资格以页面为准。<br>官网原句：“The call for applications will open on 5 October 2026” |
