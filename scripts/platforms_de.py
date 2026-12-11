@@ -31,8 +31,12 @@ BA_FUNDED = re.compile(r"tv-?l\b|tvöd|\be\s?13\b|\beg\s?13\b|entgeltgruppe|sala
                        r"bezahl|\bpaid\b|\bpay\b", re.I)
 # 截止日期：明确的截止字样，或“bis zum/spätestens 日期”且前后有申请语境（排除“befristet bis zum 31.12.2029”这类合同期）
 BA_KW = r"(?:bewerbungsfrist|bewerbungsschluss|einsendeschluss|application deadline|deadline(?: for applications?| is| of)?|" \
-        r"closing date|apply by|applications? (?:close|due|until)|bis (?:zum|spätestens(?: zum| am)?)|spätestens (?:zum|am|bis)|\bby)"
-BA_CONTEXT = re.compile(r"bewerb|application|apply|kennziffer|ausschreibungs", re.I)
+        r"closing date|apply by|applications? (?:close|due|until)|bis (?:zum|spätestens(?: zum| am)?)|spätestens (?:zum|am|bis)|\bby|" \
+        r"bis(?=\s+\d))"  # 光秃秃的“Ihre Bewerbung bis 21.12.2026”
+BA_CONTEXT = re.compile(r"bewerb|application|apply|kennziffer|kennung|ausschreibungs|unterlagen", re.I)
+# 紧挨在“bis …”前面的是合同期 / 到岗时间（“befristet bis zum 31.12.2027”“Projektlaufzeit bis zum”），不是申请截止
+BA_NOT = re.compile(r"(?:befrist\w*|laufzeit|vertrag\w*|projektende|beschäftigungsdauer|besetzen|eintritt(?!stermin)\w*|beginn\w*|"
+                    r"dauer|TV-?L|TVöD|E\s?13|start\w*|contract\w*|duration)\W*(?:\w+\W+){0,3}$", re.I)
 
 
 def ba_day(raw: str) -> str | None:
@@ -50,18 +54,25 @@ def ba_deadline(text: str, today: str) -> tuple[str | None, str]:
     horizon = (date.fromisoformat(today) + timedelta(days=365)).isoformat()
     for m in re.finditer(BA_KW + r"[^.\d]{0,40}?" + ANY_DATE, text, re.I):
         kw = m.group(0).lower()
-        if kw.startswith(("bis ", "spätestens")):
-            if not BA_CONTEXT.search(text[max(0, m.start() - 120):m.end() + 80]):
+        if kw.startswith(("bis", "spätestens")):
+            if BA_NOT.search(text[max(0, m.start() - 60):m.start()]):
                 continue
-        elif kw.startswith("by"):  # “please apply … by 01.11.2026”：前文要有申请字样
-            if not re.search(r"apply|application", text[max(0, m.start() - 120):m.start()], re.I):
+            # 光秃秃的“bis 日期”：同一句前面要有申请字样；“bis zum / spätestens”放宽到前 250 字（中间常隔着材料清单）
+            win = text[max(0, m.start() - (100 if kw.startswith("bis ") and not kw.startswith(("bis zum", "bis spät")) else 250)):m.end() + 80]
+            if not BA_CONTEXT.search(win):
+                continue
+        elif kw.startswith("by"):  # “please apply … by 01.11.2026”：前文要有申请字样（中间常隔着材料清单）
+            if BA_NOT.search(text[max(0, m.start() - 60):m.start()]) or \
+                    not re.search(r"apply|application", text[max(0, m.start() - 250):m.start()], re.I):
                 continue
         iso = ba_day(m.group(1))
         if iso and iso <= horizon:
             quote = m.group(0).strip()
-            if kw.startswith(("bis ", "spätestens", "by")):  # 只有“bis zum 日期”读不出是申请截止：带上同一句前面的话
+            if kw.startswith(("bis", "spätestens", "by")):  # 只有“bis zum 日期”读不出是申请截止：带上同一句前面的话
                 head = text[max(0, m.start() - 100):m.start()]
-                head = re.split(r"(?<![\d.])[.!?]\s+|\s{2,}", head)[-1].strip()
+                head = re.split(r"(?<![\d.])(?<!\bmax)(?<!\bca)(?<!\bDr)(?<!\bProf)[.!?]\s+|\s{2,}", head)[-1].strip()
+                if m.start() > 100 and len(head) >= 99:  # 从词中间截断的：去掉半个词
+                    head = re.sub(r"^\S*\s+", "", head)
                 quote = f"{head} {quote}".strip()
             return iso, quote
     return None, ""

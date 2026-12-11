@@ -662,3 +662,23 @@ def test_linguistlist_country_from_website():
 
 def test_cn_of_non_chinese_citizens_only():
     assert cp.cn_of("Applicants should be non-Chinese citizens in good physical and mental health.") == "no"
+
+
+def test_arbeitsagentur_deadline_phrasings_2026_12():
+    # 12-11 抽查 140 个“页面无截止日期”时找到的漏读写法；合同期、到岗时间仍不能当截止
+    import platforms_de as de
+    t = "2026-12-11"
+    assert de.ba_deadline("Wir freuen uns auf Ihre Bewerbung bis 21.12.2026 über unser Online-Bewerbungsportal.", t) == \
+        ("2026-12-21", "Wir freuen uns auf Ihre Bewerbung bis 21.12.2026")
+    assert de.ba_deadline("Bitte senden Sie Ihre Bewerbung (Anschreiben, Lebenslauf, Zeugnisse, Publikationsliste, zwei Referenzen, "
+                          "Nachweis über den Masterabschluss, Sprachnachweise) unter Angabe der Stellenkennung KBS-XXVI-3 "
+                          "bis zum 04.01.2027 (es gilt der Poststempel", t)[0] == "2027-01-04"
+    assert de.ba_deadline("Ihre Unterlagen senden Sie bitte unter Angabe Ihres frühestmöglichen Eintrittstermins bis spätestens "
+                          "15.01.2027 in digitaler Form an Prof. Dr. X", t)[0] == "2027-01-15"
+    day, quote = de.ba_deadline("Please send your application with CV, transcripts, a letter of motivation and contact details "
+                                "of two referees; max. 10 MB by 17.01.2027 exclusively digitally", t)
+    assert day == "2027-01-17" and quote.startswith("with CV")
+    for text in ("Bewerbungen sind willkommen. Die Stelle ist befristet bis zum 31.12.2027.",
+                 "Ihre Bewerbung richten Sie an uns. E 13 TV-L) bis 31.12.2026 (Beschäftigungsdauer",
+                 "Bewerbung erwünscht. Die Stelle ist zum Eintritt bis 01.03.2027 zu besetzen."):
+        assert de.ba_deadline(text, t) == (None, "")
