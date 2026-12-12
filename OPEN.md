@@ -1,10 +1,10 @@
 # 现在可以申请的带奖博士 / 博后
 
-> 生成日期：2026-12-11。共 **100** 条，每一条都由核实员打开官网正文、确认“今天仍可申请”（或即将开放），并摘录了官网原句作证据。截止日已过的会自动移出；滚动招生条目每 14 天复核一次。
+> 生成日期：2026-12-12。共 **99** 条，每一条都由核实员打开官网正文、确认“今天仍可申请”（或即将开放），并摘录了官网原句作证据。截止日已过的会自动移出；滚动招生条目每 14 天复核一次。
 > 截止时间以官网为准（注意时区），投递前请再打开官网确认。“中国学生”一列只反映官网是否写明国际生可申请。
 
-- [30 天内截止](#30-天内截止)（32）
-- [之后截止](#之后截止)（68）
+- [30 天内截止](#30-天内截止)（40）
+- [之后截止](#之后截止)（59）
 - [滚动招生 / 招满为止](#滚动招生--招满为止)（0）
 - [即将开放](#即将开放)（0）
 
@@ -12,7 +12,6 @@
 
 | 截止 | 机会 | 地区 | 层次 | 资助 | 中国学生 | 说明 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-11 | [悉尼大学跨国音乐交流博士研究奖学金（Sydney Conservatorium）](https://www.sydney.edu.au/scholarships/a/transnational-musical-exchange.html) | 澳大利亚 | 博士 | 全奖（学费＋生活费） | 🟡 部分可申 | 页面写开放日 24 September 2026、截止 11 December 2026；页面称国际生可获学费与标准生活津贴，需先选定 ARC 项目团队导师。<br>官网原句：“11 December 2026” |
 | 2026-12-13 | [ICTP 数学博士后（的里雅斯特，2026 轮）](https://2022.ictp.it/opportunity/mathematics-postdoctoral-positions-2026) | 意大利 | 博后 | 仅生活费 | ❔ 官网未写明 | 2027 年起始的两年期数学博后，截止 2026-12-13；页面写明优先考虑来自并在发展中国家工作的候选人。<br>官网原句：“ICTP's Mathematics section is now accepting applications for postdoctoral fellowships that would start in 2027.” |
 | 2026-12-14 | [谢菲尔德大学 AHRC Doctoral Landscape Award（2027/28 入学）](https://sheffield.ac.uk/postgraduate/phd/scholarships/ahrc-dla) | 英国 | 博士 | 视项目而定 | 🟡 部分可申 | 先于 2026-12-14 提交 PhD 申请并取得编号，再于 2027-02-19 17:00（GMT）前提交资助申请；每年 4 个名额，国际候选人至多 1 个，竞争激烈。<br>官网原句：“Applications to the AHRC Doctoral Landscape Award at the University of Sheffield for 2027/28 entry are open.” |
 | 2026-12-15 | [波士顿学院计算机科学 PhD（2027 秋季入学）](https://www.bc.edu/content/bc-web/schools/morrissey/departments/computer-science/academics/phd.html) | 美国 | 博士 | 官网未写明 | ❔ 官网未写明 | 页面称 Fall 2027 入学申请窗口为 2026 年 9 月 1 日至 12 月 15 日；未列出国际生资格与具体资助金额。<br>官网原句：“Application for the Fall 2027 cohort will open on Sept. 1st and close on Dec. 15th, 2026.” |
@@ -44,11 +43,6 @@
 | 2027-01-08 | [圣安德鲁斯 CSC 联合奖学金](https://www.st-andrews.ac.uk/study/scholarships/scholarships-catalogue/postgraduate-scholarships/china-scholarship-council/) | 英国 | 博士 | 全奖（学费＋生活费） | ✅ 可申 | 2027 入学轮：申请期 2026 年 10 月 6 日开放，截止 2027 年 1 月 8 日 23:59（GMT）；仅限中国大陆国籍且在大陆常住。<br>官网原句：“Application deadline: 23:59 (GMT) on Friday 8 January 2027.” |
 | 2027-01-08 | [马里兰大学动物科学（ANSC）研究生项目与助研/助教资助](https://www.academiccatalog.umd.edu/graduate/programs/animal-sciences-ansc/animal-sciences-ansc.pdf) | 美国 | 博士 | 视项目而定 | ❔ 官网未写明 | 2027 秋季入学的助研/助教优先考虑截止 2027-01-08；表格所示国际生最终截止为 2027-02-19。<br>官网原句：“consideration deadline (January 8, 2027).” |
 | 2027-01-10 | [UBC Kinesiology 博士（最低资助保障）](https://grad.ubc.ca/prospective-students/graduate-degree-programs/phd-kinesiology) | 加拿大 | 博士 | 半奖 / 部分资助 | ✅ 可申 | 2027 年 9 月入学，加拿大及国际申请人截止 2027 年 1 月 10 日；申请前须先获潜在导师确认，否则不予录取。<br>官网原句：“10 January 2027” |
-
-## 之后截止
-
-| 截止 | 机会 | 地区 | 层次 | 资助 | 中国学生 | 说明 |
-| --- | --- | --- | --- | --- | --- | --- |
 | 2027-01-11 | [皇家霍洛威大学 · AHRC 博士着陆奖（Doctoral Landscape Award）](https://www.royalholloway.ac.uk/studying-here/fees-and-funding/research-degrees/sources-of-funding/arts-humanities-research-council-funding-ahrc/ahrc-dla/) | 英国 | 博士 | 全奖（学费＋生活费） | 🟡 部分可申 | 页面写 2027 年 9 月 20 日入学的 DLA 名额申请截止为 2027 年 1 月 11 日 12:00 GMT，国际生最多占 30%。<br>官网原句：“Monday 11 January 2027, 12pm GMT” |
 | 2027-01-11 | [曼彻斯特–CSC 联合奖学金（人文学院）](https://www.humanities.manchester.ac.uk/study/postgraduate-research/funding/list-of-awards/university-of-manchester-joint-award-china-scholarship-council) | 英国 | 博士 | 全奖（学费＋生活费） | ✅ 可申 | 2027 年秋入学的曼彻斯特–CSC 联合奖学金申请截止 2027 年 1 月 11 日；限中国公民及永久居民，Arts, Languages and Cultures 学院不符合 2027 年 CSC 资格。<br>官网原句：“11 January 2027” |
 | 2027-01-11 | [曼彻斯特大学 CSC 联合奖学金（2027 入学）](https://www.bmh.manchester.ac.uk/study/research/funding-fees/funded-programmes/csc-scholarship/) | 英国 | 博士 | 全奖（学费＋生活费） | ✅ 可申 | 2027/28 入学，申请截止 2027-01-11；仅限中国大陆公民且具永久居留，需已获无条件录取并承诺回国。<br>官网原句：“Applications are open for 2027/28 entry until 11 January 2027.” |
@@ -58,6 +52,11 @@
 | 2027-01-11 | [东英吉利大学 CSC 博士奖学金](https://www.uea.ac.uk/research/research-with-us/postgraduate-research/latest-phds-and-research-studentships/china-scholarship-council-phd-studentships) | 英国 | 博士 | 全奖（学费＋生活费） | ✅ 可申 | UEA 与 CSC 联合资助，面向中国大陆公民及永久居民，2027 年 10 月入学轮截止 2027 年 1 月 11 日。<br>官网原句：“The deadline for applications for the UEA-CSC Scholarship for October 2027 entry is” |
 | 2027-01-11 | [东英吉利 SENSS 学生主导 ESRC 博士奖学金](https://www.uea.ac.uk/course/phd-doctorate/senss-student-led-esrc-phd-studentships) | 英国 | 博士 | 全奖（学费＋生活费） | 🟡 部分可申 | 2027/28 入学：UEA 学位申请截止 2026-12-07，SENSS 资助申请截止 2027-01-11 中午（英国时间）。<br>官网原句：“SENSS deadline - Wednesday 11 January 2027 (midday UK time).” |
 | 2027-01-11 | [曼彻斯特大学 CSC 联合奖学金（各学科）](https://www.se.manchester.ac.uk/study/postgraduate-research/fees-and-funding/search-for-funding/china-scholarship-council-joint-scholarship/) | 英国 | 博士 | 全奖（学费＋生活费） | ✅ 可申 | 2027 年入学的项目申请截止 2027 年 1 月 11 日；仅限中国大陆公民，且须先获得曼彻斯特无条件录取。<br>官网原句：“11 January 2027” |
+
+## 之后截止
+
+| 截止 | 机会 | 地区 | 层次 | 资助 | 中国学生 | 说明 |
+| --- | --- | --- | --- | --- | --- | --- |
 | 2027-01-12 | [巴斯大学 SWDTP（ESRC）博士奖学金申请指南](https://www.bath.ac.uk/guides/applying-for-swdtp-funding/) | 英国 | 博士 | 官网未写明 | ✅ 可申 | 须完整提交巴斯博士申请并在资助栏选择 ESRC；需不迟于 2026 年 11 月 16 日先联系拟聘导师。<br>官网原句：“Applications close on 12 January 2027 at 12:00 Noon GMT.” |
 | 2027-01-12 | [苏黎世大学博后资助页：ERC Consolidator Grant](https://www.research.uzh.ch/en/funding/postdoc/ERC-Consolidator-Grant.html) | 瑞士 | 博后 | 官网未写明 | ✅ 可申 | 页面写明下一截止为 2027 年 1 月 12 日；申请者需取得博士学位后 5–15 年经验，并需机构书面确认（经 AVA 系统获取）。<br>官网原句：“Next deadline: 12 January 2027” |
 | 2027-01-12 | [埃克塞特 ESRC 西南 DTP](https://www.exeter.ac.uk/study/pg-research/funding/phdfunding/fundedcentres/swdtp/) | 英国 | 博士 | 全奖（学费＋生活费） | 🟡 部分可申 | 页面写 2027 年 9 月入学的申请已开放，截止 2027-01-12 12:00 GMT。<br>官网原句：“The closing date for applications is 12 noon GMT, Tuesday 12th January 2027.” |
