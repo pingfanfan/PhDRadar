@@ -682,3 +682,13 @@ def test_arbeitsagentur_deadline_phrasings_2026_12():
                  "Ihre Bewerbung richten Sie an uns. E 13 TV-L) bis 31.12.2026 (Beschäftigungsdauer",
                  "Bewerbung erwünscht. Die Stelle ist zum Eintritt bis 01.03.2027 zu besetzen."):
         assert de.ba_deadline(text, t) == (None, "")
+
+
+def test_find_deadline_ethz_phrasings_2026_12():
+    """ETH 招聘页漏掉的三种写法：序数词前带空格、receiving … until、submit … documents + 日期；审核开始日期不是截止。"""
+    t = "we exclusively accept applications submitted through our online application portal before January 3 rd , 2027 . Please"
+    assert cp.find_deadline(t) == ("2027-01-03", "applications submitted through our online application portal before January 3 rd , 2027")
+    assert cp.find_deadline("We look forward to receiving your online application until 15 February 2027, 23:59 CET")[0] == "2027-02-15"
+    assert cp.find_deadline("referees Please submit your application documents 20.01.2027 (Please note")[0] == "2027-01-20"
+    assert cp.find_deadline("We will review applications starting 4 January 2027, and plan")[0] is None
+    assert cp.find_deadline("Please submit your application documents including a CV. The start date is 1 March 2027.")[0] is None

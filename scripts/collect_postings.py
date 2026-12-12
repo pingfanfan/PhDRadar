@@ -738,10 +738,11 @@ def vb_detail(jid: str, url: str, raw: str, today: str) -> tuple[dict | None, st
 DEADLINE_KW = r"(?:application deadline|submit your application(?: online)? by|deadline for (?:receipt of )?applications?|deadline to apply|closing date|apply by|" \
               r"applications? (?:close|due)|applications?(?: and letters)? (?:are|is) due|full consideration[^.\d]{0,40}?by|" \
               r"(?:submitted|received) (?:no later than|by)|no later than|" \
+              r"applications? submitted[^.\d]{0,60}?\bbefore|submit your application documents(?= (?:by |before |until )?\d)|" \
               r"bewerbungsfrist|bewerbungsschluss|date limite de candidature|deadline)"
-ANY_DATE = r"(\d{4}-\d{2}-\d{2}|\d{1,2}(?:st|nd|rd|th)?\.?\s+[A-Za-zäé]{3,9}\.?,?\s+\d{4}|[A-Za-z]{3,9}\.?\s+\d{1,2}(?:st|nd|rd|th)?,?\s+\d{4}|\d{1,2}\.\d{1,2}\.\d{4})"
+ANY_DATE = r"(\d{4}-\d{2}-\d{2}|\d{1,2}(?:st|nd|rd|th)?\.?\s+[A-Za-zäé]{3,9}\.?,?\s+\d{4}|[A-Za-z]{3,9}\.?\s+\d{1,2}(?:\s?(?:st|nd|rd|th))?\s?,?\s+\d{4}|\d{1,2}\.\d{1,2}\.\d{4})"
 # “审核持续到 2027 年 1 月 13 日或招满为止”：带具体日期的 until 也是截止
-UNTIL_KW = r"(?:continue|accepted|considered|reviewed|open|received)[^.\d]{0,40}?\buntil\s+(?:the\s+)?"
+UNTIL_KW = r"(?:continue|accepted|considered|reviewed|open|received|receiving)[^.\d]{0,40}?\buntil\s+(?:the\s+)?"
 DE_MONTHS = {"januar": "January", "februar": "February", "märz": "March", "april": "April", "mai": "May", "juni": "June",
              "juli": "July", "august": "August", "september": "September", "oktober": "October", "november": "November",
              "dezember": "December"}
@@ -762,7 +763,8 @@ def all_deadlines(text: str) -> list[tuple[str, str]]:
             d, mo, y = raw.split(".")
             iso = f"{y}-{int(mo):02d}-{int(d):02d}"
         else:
-            words = raw.replace(".", " ")
+            # “January 3 rd , 2027”：序数词和逗号前多了空格（ETH 招聘页常见），解析前去掉；原文片段不改
+            words = re.sub(r"\s+(?=st\b|nd\b|rd\b|th\b|,)", "", raw).replace(".", " ")
             for de, en in DE_MONTHS.items():
                 words = re.sub(de, en, words, flags=re.I)
             iso = parse_day(re.sub(r"\b([A-Za-z]{3})[a-z]*\b", lambda x: MONTH3.get(x.group(1).lower(), x.group(0)), words))
