@@ -1,10 +1,10 @@
 # 现在可以申请的带奖博士 / 博后
 
-> 生成日期：2026-12-12。共 **99** 条，每一条都由核实员打开官网正文、确认“今天仍可申请”（或即将开放），并摘录了官网原句作证据。截止日已过的会自动移出；滚动招生条目每 14 天复核一次。
+> 生成日期：2026-12-13。共 **99** 条，每一条都由核实员打开官网正文、确认“今天仍可申请”（或即将开放），并摘录了官网原句作证据。截止日已过的会自动移出；滚动招生条目每 14 天复核一次。
 > 截止时间以官网为准（注意时区），投递前请再打开官网确认。“中国学生”一列只反映官网是否写明国际生可申请。
 
-- [30 天内截止](#30-天内截止)（40）
-- [之后截止](#之后截止)（59）
+- [30 天内截止](#30-天内截止)（44）
+- [之后截止](#之后截止)（55）
 - [滚动招生 / 招满为止](#滚动招生--招满为止)（0）
 - [即将开放](#即将开放)（0）
 
@@ -52,15 +52,15 @@
 | 2027-01-11 | [东英吉利大学 CSC 博士奖学金](https://www.uea.ac.uk/research/research-with-us/postgraduate-research/latest-phds-and-research-studentships/china-scholarship-council-phd-studentships) | 英国 | 博士 | 全奖（学费＋生活费） | ✅ 可申 | UEA 与 CSC 联合资助，面向中国大陆公民及永久居民，2027 年 10 月入学轮截止 2027 年 1 月 11 日。<br>官网原句：“The deadline for applications for the UEA-CSC Scholarship for October 2027 entry is” |
 | 2027-01-11 | [东英吉利 SENSS 学生主导 ESRC 博士奖学金](https://www.uea.ac.uk/course/phd-doctorate/senss-student-led-esrc-phd-studentships) | 英国 | 博士 | 全奖（学费＋生活费） | 🟡 部分可申 | 2027/28 入学：UEA 学位申请截止 2026-12-07，SENSS 资助申请截止 2027-01-11 中午（英国时间）。<br>官网原句：“SENSS deadline - Wednesday 11 January 2027 (midday UK time).” |
 | 2027-01-11 | [曼彻斯特大学 CSC 联合奖学金（各学科）](https://www.se.manchester.ac.uk/study/postgraduate-research/fees-and-funding/search-for-funding/china-scholarship-council-joint-scholarship/) | 英国 | 博士 | 全奖（学费＋生活费） | ✅ 可申 | 2027 年入学的项目申请截止 2027 年 1 月 11 日；仅限中国大陆公民，且须先获得曼彻斯特无条件录取。<br>官网原句：“11 January 2027” |
+| 2027-01-12 | [巴斯大学 SWDTP（ESRC）博士奖学金申请指南](https://www.bath.ac.uk/guides/applying-for-swdtp-funding/) | 英国 | 博士 | 官网未写明 | ✅ 可申 | 须完整提交巴斯博士申请并在资助栏选择 ESRC；需不迟于 2026 年 11 月 16 日先联系拟聘导师。<br>官网原句：“Applications close on 12 January 2027 at 12:00 Noon GMT.” |
+| 2027-01-12 | [苏黎世大学博后资助页：ERC Consolidator Grant](https://www.research.uzh.ch/en/funding/postdoc/ERC-Consolidator-Grant.html) | 瑞士 | 博后 | 官网未写明 | ✅ 可申 | 页面写明下一截止为 2027 年 1 月 12 日；申请者需取得博士学位后 5–15 年经验，并需机构书面确认（经 AVA 系统获取）。<br>官网原句：“Next deadline: 12 January 2027” |
+| 2027-01-12 | [埃克塞特 ESRC 西南 DTP](https://www.exeter.ac.uk/study/pg-research/funding/phdfunding/fundedcentres/swdtp/) | 英国 | 博士 | 全奖（学费＋生活费） | 🟡 部分可申 | 页面写 2027 年 9 月入学的申请已开放，截止 2027-01-12 12:00 GMT。<br>官网原句：“The closing date for applications is 12 noon GMT, Tuesday 12th January 2027.” |
+| 2027-01-12 | [UWE Bristol 西南与威尔士博士培训伙伴（SWW DTP）学生资助](https://uwe.ac.uk/research/postgraduate-research-study/how-to-apply/studentship-opportunities/south-west-and-wales-doctoral-training-partnership) | 英国 | 博士 | 全奖（学费＋生活费） | ✅ 可申 | 页面列出多个 2728-OCT 批次 SWDTP 项目资助，截止 2027 年 1 月 12 日中午（GMT）；页面未写生活津贴金额与国际生资格。<br>官网原句：“Closing date: 12 January 2027, 12:00 (noon) GMT” |
 
 ## 之后截止
 
 | 截止 | 机会 | 地区 | 层次 | 资助 | 中国学生 | 说明 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2027-01-12 | [巴斯大学 SWDTP（ESRC）博士奖学金申请指南](https://www.bath.ac.uk/guides/applying-for-swdtp-funding/) | 英国 | 博士 | 官网未写明 | ✅ 可申 | 须完整提交巴斯博士申请并在资助栏选择 ESRC；需不迟于 2026 年 11 月 16 日先联系拟聘导师。<br>官网原句：“Applications close on 12 January 2027 at 12:00 Noon GMT.” |
-| 2027-01-12 | [苏黎世大学博后资助页：ERC Consolidator Grant](https://www.research.uzh.ch/en/funding/postdoc/ERC-Consolidator-Grant.html) | 瑞士 | 博后 | 官网未写明 | ✅ 可申 | 页面写明下一截止为 2027 年 1 月 12 日；申请者需取得博士学位后 5–15 年经验，并需机构书面确认（经 AVA 系统获取）。<br>官网原句：“Next deadline: 12 January 2027” |
-| 2027-01-12 | [埃克塞特 ESRC 西南 DTP](https://www.exeter.ac.uk/study/pg-research/funding/phdfunding/fundedcentres/swdtp/) | 英国 | 博士 | 全奖（学费＋生活费） | 🟡 部分可申 | 页面写 2027 年 9 月入学的申请已开放，截止 2027-01-12 12:00 GMT。<br>官网原句：“The closing date for applications is 12 noon GMT, Tuesday 12th January 2027.” |
-| 2027-01-12 | [UWE Bristol 西南与威尔士博士培训伙伴（SWW DTP）学生资助](https://uwe.ac.uk/research/postgraduate-research-study/how-to-apply/studentship-opportunities/south-west-and-wales-doctoral-training-partnership) | 英国 | 博士 | 全奖（学费＋生活费） | ✅ 可申 | 页面列出多个 2728-OCT 批次 SWDTP 项目资助，截止 2027 年 1 月 12 日中午（GMT）；页面未写生活津贴金额与国际生资格。<br>官网原句：“Closing date: 12 January 2027, 12:00 (noon) GMT” |
 | 2027-01-13 | [AD[A]PT AHRC Doctoral Focal Awards（牛津布鲁克斯大学，2027 年 10 月入学）](https://www.brookes.ac.uk/courses/research/ad-a-pt-studentships-ahrc-funded-doctoral-focal) | 英国 | 博士 | 半奖 / 部分资助 | 🟡 部分可申 | 正文写申请截止 2027 年 1 月 13 日，2027 年 10 月开学；成功的国际生需自付 Home 与国际学费的差额。<br>官网原句：“Wednesday 13 January 2027, 5pm (GMT)” |
 | 2027-01-13 | [苏格兰皇家音乐学院（RCS）博士 / MPhil 项目](https://rcs.ac.uk/courses/phd-mphil) | 英国 | 博士 | 官网未写明 | ❔ 官网未写明 | 苏格兰皇家音乐学院博士/MPhil 项目，页面写明 2027 年 9 月入学，英国与国际申请截止 2027-01-13；不接受延期入学；资助情况正文未列明。<br>官网原句：“13 January 2027” |
 | 2027-01-13 | [Simons 基金会 Fellows-to-Faculty Award](https://www.simonsfoundation.org/2026/10/13/applications-open-for-2027-fellows-to-faculty-award-program/) | 全球 | 博后 | 官网未写明 | ❔ 官网未写明 | 2027 轮 Fellows-to-Faculty 申请截止 2027 年 1 月 13 日；国籍资格页面未明示，以官网为准。<br>官网原句：“Applications are due January 13, 2027.” |
