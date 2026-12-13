@@ -20,7 +20,8 @@ def test_egu_ellis_fens_uibk_detail():
     row, why = b.egu_detail("8661", "u", egu, TODAY)
     assert why == "收录" and row["deadline"] == "2026-11-16" and row["org"] == "SLU" and row["country"] == "SE"
     assert b.egu_detail("1", "u", egu.replace("16 \nNovember 2026".replace("\n", ""), "Open until the position is filled")
-                        .replace("16 November 2026", "Open until the position is filled"), TODAY) == (None, "页面无截止日期")
+                        .replace("16 November 2026", "Open until the position is filled"), TODAY) == (None, "滚动招聘但发布超过 60 天")
+    assert b.egu_detail("1", "u", egu.replace("16 November 2026", "Contact us"), TODAY) == (None, "页面无截止日期")
     ellis = ("<h1>PhD Position in Deep Learning at TU Darmstadt</h1><body>Apply by 22/10/26 Career Stage: PhD The position is "
              "fully funded (TV-L E13).</body>")
     row, why = b.ellis_detail("2026-10-22-phd", "u", ellis, TODAY)
@@ -705,3 +706,19 @@ def test_mpg_reads_english_feed_both_link_forms():
     p, why = detail("27120555", got[0][1], raw, "2026-12-06")
     assert why == "收录" and p["level"] == "postdoc" and p["deadline"] == "2026-12-31"
     assert p["quote"] == "Application deadline: 31 December 2026"
+
+
+def test_egu_rolling_2026_12():
+    """EGU 页头写“Open until the position is filled”：60 天内发布按滚动截止收；正文写了截止以正文为准；页头的 Posted 日期不能当截止。"""
+    import platforms_boards as b
+    row = lambda label, val: (f'<div class="col-md-3 mb-2 mb-md-0 strong text-md-right">{label}</div>\n'
+                              f'<div class="col-md-9">{val}</div>')
+    head = (row("Position", "PhD position in peatland hydrology") + row("Employer", "<p>Uni X</p>") + row("Location", "Bern, Switzerland")
+            + row("Salary", "25000 €/year") + row("Application deadline", "Open until the position is filled"))
+    page = lambda posted, desc: head + row("Posted", posted) + row("Job description", f"<p>{desc}</p>")
+    r, why = b.egu_detail("9", "u", page("8 December 2026", "A funded PhD project on peatlands."), "2026-12-13")
+    assert why == "收录" and r["deadline"] == "rolling" and r["quote"] == "Application deadline Open until the position is filled"
+    r, why = b.egu_detail("9", "u", page("8 December 2026", "The deadline for applications is 15 January 2027."), "2026-12-13")
+    assert why == "收录" and r["deadline"] == "2027-01-15" and r["quote"] == "deadline for applications is 15 January 2027"
+    assert b.egu_detail("9", "u", page("1 December 2026", "Application deadline: 10 December 2026."), "2026-12-13") == (None, "已截止")
+    assert b.egu_detail("9", "u", page("26 September 2026", "A funded PhD."), "2026-12-13") == (None, "滚动招聘但发布超过 60 天")

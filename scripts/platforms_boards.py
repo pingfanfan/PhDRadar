@@ -20,6 +20,7 @@ from __future__ import annotations
 import gzip
 import html as htmllib
 import re
+from datetime import date
 
 import collect_postings as cp
 from collect_postings import Fetcher, _any, _FUNDED, _SELF_FUNDED, level_of, page_text, parse_day, \
@@ -304,10 +305,19 @@ def egu_detail(jid: str, url: str, raw: str, today: str) -> tuple[dict | None, s
     if not level:
         return None, "非博士/博后岗位"
     when = egu_field(raw, "Application deadline")
-    deadline = parse_day(when)
+    deadline, quote = parse_day(when), f"Application deadline {when}"
     if not deadline:
-        return None, "页面无截止日期"
-    if deadline < today:
+        # 页头写“Open until the position is filled”：正文另写了申请截止就以正文为准（已过就算截止）；
+        # 否则按滚动截止收录，但只收 60 天内发布的，免得把早已招满、仍挂着的旧广告当在招
+        if not re.fullmatch(r"open until (?:the )?(?:position|positions|post) (?:is |are )?filled", when, re.I):
+            return None, "页面无截止日期"
+        posted = parse_day(egu_field(raw, "Posted"))
+        if not posted or (date.fromisoformat(today) - date.fromisoformat(posted)).days > 60:
+            return None, "滚动招聘但发布超过 60 天"
+        # 只看“Job description”之后的正文：页头“Application deadline Open until … Posted 8 December 2026”会被误认成截止日期
+        i = raw.find('text-md-right">Job description<')
+        deadline, quote = cp.refine_deadline("rolling", quote, page_text(raw[i:]) if i >= 0 else "", today)
+    if deadline != "rolling" and deadline < today:
         return None, "已截止"
     salary = egu_field(raw, "Salary")
     text = page_text(raw)
@@ -318,7 +328,7 @@ def egu_detail(jid: str, url: str, raw: str, today: str) -> tuple[dict | None, s
     return {
         "id": f"egu:{jid}", "title": title[:200], "url": url, "org": (page_text(emp.group(1)) if emp else "")[:120],
         "country": place_country(place), "place": place[:80], "level": level, "deadline": deadline,
-        "quote": f"Application deadline {when}", "funding_for": "", "amount": salary[:200],
+        "quote": quote, "funding_for": "", "amount": salary[:200],
         "cn": cp.cn_of(text), "flags": cp.flags_of(text), "via": "EGU Jobs",
     }, "收录"
 
