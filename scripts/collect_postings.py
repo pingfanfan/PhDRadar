@@ -584,6 +584,19 @@ def ajo_urls(f: Fetcher, max_pages: int) -> list[tuple[str, str]]:
     return out
 
 
+AJO_SOFT = re.compile(SOFT.pattern + r"|consideration|recommended", re.I)
+
+
+def _sentence(text: str, frag: str) -> str:
+    """frag 所在的整句（前后各到句号），用来判断是不是“为优先考虑请于 … 前申请”之类的软日期。"""
+    i = text.find(frag)
+    if i < 0:
+        return frag
+    j = text.find(". ", i + len(frag))
+    s = text[text.rfind(". ", 0, i) + 1: j if j >= 0 else len(text)]
+    return re.split(r",\s*but\b", s)[0]  # “… is January 6th 2027, but earlier submissions are encouraged”：转折后面不算
+
+
 def ajo_detail(jid: str, url: str, raw: str, today: str) -> tuple[dict | None, str]:
     text = page_text(raw)
     it = _AJO.get(jid) or {}
@@ -592,17 +605,23 @@ def ajo_detail(jid: str, url: str, raw: str, today: str) -> tuple[dict | None, s
     level = level_of(title)
     if not level:
         return None, "非博士/博后岗位"
-    m = re.search(r"Appl Deadline:\s*(\d{4})/(\d{2})/(\d{2})", text)  # 只写 listed until 的不算截止日期
-    if not m:
-        return None, "页面无截止日期"
-    deadline = f"{m.group(1)}-{m.group(2)}-{m.group(3)}"
-    if deadline < today:
-        return None, "已截止"
     d = text.find("Position Description:")
     body = text[d:d + 8000] if d >= 0 else it.get("desc", "")
+    m = re.search(r"Appl Deadline:\s*(\d{4})/(\d{2})/(\d{2})", text)  # 只写 listed until 的不算截止日期
+    if m:
+        deadline, quote = f"{m.group(1)}-{m.group(2)}-{m.group(3)}", m.group(0)  # 雇主填写的结构化字段，不用正文改写
+    else:
+        # 12-14：截止字段空着 / 写 none / open until filled 时，正文里写了硬性申请截止就用正文原句
+        # （SISSA “deadline for applications is January 6th 2027”）；“for full / priority consideration”这类软日期不算
+        hard = [x for x in all_deadlines(body) if not AJO_SOFT.search(_sentence(body, x[1]))]
+        if not hard:
+            return None, "页面无截止日期"
+        future = sorted(x for x in hard if x[0] >= today)
+        deadline, quote = future[0] if future else max(hard)
+    if deadline < today:
+        return None, "已截止"
     if _any(_SELF_FUNDED, body) or _any(NOT_FUNDED, body) or (level == "phd" and not _any(_FUNDED, body)):
         return None, "未写资助或自费"
-    quote = m.group(0)  # Appl Deadline 是雇主填写的结构化字段，不用正文改写
     pay = re.match(r"\[([^\]]{3,150})\]", it.get("desc", ""))  # 雇主在简介开头括注的薪资
     return {
         "id": f"ajo:{jid}", "title": title[:200], "url": url,

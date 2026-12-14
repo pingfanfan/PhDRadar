@@ -174,6 +174,23 @@ Position Description: Apply Position Description research</body></html>"""
     assert cp.ajo_detail("33125", "u", no_dl, TODAY) == (None, "页面无截止日期")
 
 
+def test_ajo_body_deadline_2026_12():
+    """截止字段空着 / open until filled 时用正文的硬性截止原句；优先考虑、full consideration 这类软日期不算。"""
+    cp._AJO["33440"] = {"univ": "SISSA", "dept": "", "country": "IT", "city": "Trieste", "desc": ""}
+    head = "<html><body>Position Title: Post-Doctoral Position in Statistical Physics at SISSA Position Type: Postdoctoral Position " \
+           "Appl Deadline: open until filled (posted 2026/11/16 , listed until 2027/01/06) Position Description: Apply Position Description "
+    def run(body):
+        return cp.ajo_detail("33440", "u", head + body + "</body></html>", "2026-12-14")
+    row, why = run("The salary is 2500 EUR per month. The deadline for applications is January 6th 2027, but earlier submissions are encouraged.")
+    assert why == "收录" and row["deadline"] == "2027-01-06" and row["quote"] == "deadline for applications is January 6th 2027"
+    row, why = run("Salary 60,000 USD. Interested candidates should apply by January 31, 2027 , by sending a CV to Prof. X.")
+    assert row["deadline"] == "2027-01-31"
+    assert run("Salary 60,000 USD. For priority consideration, please apply by January 5, 2027. Later ones reviewed.")[1] == "页面无截止日期"
+    assert run("Salary 60,000 USD. Please apply by December 15, 2026, for full consideration.")[1] == "页面无截止日期"
+    assert run("Salary 60,000 USD. Review will continue until the position is filled.")[1] == "页面无截止日期"
+    assert run("Salary 60,000 USD. The application deadline is December 1, 2026.")[1] == "已截止"
+
+
 def test_daad_detail():
     page = """<html><head><title>&quot;PhD position on Digital Twins of Magnesium Alloys&quot; -  Helmholtz-Zentrum Hereon - DAAD</title></head>
 <body>Location Geesthacht Application Deadline 12. Nov 2026 Starting Date as soon as possible Overview Financing yes
