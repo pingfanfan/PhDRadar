@@ -754,10 +754,16 @@ def vb_detail(jid: str, url: str, raw: str, today: str) -> tuple[dict | None, st
 
 # ───────────────────────── 机构自己的招聘页（列表页 + 通用截止日期识别） ─────────────────────────
 
+# 12-15 马普所招聘页：“Please apply via our online application portal by 31 January 2027”“Fill the form by …”
+# “Please submit the following documents … by January 15, 2027”“Applications … must be submitted online by …”
+# 耶拿各所 “… summarised in a PDF file (max. 10 MB) by January 04, 2027 , quoting the reference number”
 DEADLINE_KW = r"(?:application deadline|submit your application(?: online)? by|deadline for (?:receipt of )?applications?|deadline to apply|closing date|apply by|" \
               r"applications? (?:close|due)|applications?(?: and letters)? (?:are|is) due|full consideration[^.\d]{0,40}?by|" \
               r"(?:submitted|received) (?:no later than|by)|no later than|" \
               r"applications? submitted[^.\d]{0,60}?\bbefore|submit your application documents(?= (?:by |before |until )?\d)|" \
+              r"(?:please apply|apply (?:via|through|online)|fill (?:in |out )?the (?:online )?form|submit (?:your|the following|all)\b|" \
+              r"(?:applications?|documents)\b(?:[^.\d]{0,40}?)\b(?:must|should) be submitted)[^.\d]{0,80}?\bby(?= )|" \
+              r"summari[sz]ed in (?:a|one) PDF file \(max\. \d+ MB\),? by|" \
               r"bewerbungsfrist|bewerbungsschluss|date limite de candidature|deadline)"
 ANY_DATE = r"(\d{4}-\d{2}-\d{2}|\d{1,2}(?:st|nd|rd|th)?\.?\s+[A-Za-zäé]{3,9}\.?,?\s+\d{4}|[A-Za-z]{3,9}\.?\s+\d{1,2}(?:\s?(?:st|nd|rd|th))?\s?,?\s+\d{4}|\d{1,2}\.\d{1,2}\.\d{4})"
 # “审核持续到 2027 年 1 月 13 日或招满为止”：带具体日期的 until 也是截止

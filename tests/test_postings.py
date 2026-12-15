@@ -709,3 +709,20 @@ def test_find_deadline_ethz_phrasings_2026_12():
     assert cp.find_deadline("referees Please submit your application documents 20.01.2027 (Please note")[0] == "2027-01-20"
     assert cp.find_deadline("We will review applications starting 4 January 2027, and plan")[0] is None
     assert cp.find_deadline("Please submit your application documents including a CV. The start date is 1 March 2027.")[0] is None
+
+
+def test_find_deadline_mpg_phrasings_2026_12():
+    """马普所招聘页的几种申请截止写法；“apply by sending an email”、到岗日期、软日期不算。"""
+    cases = {
+        "Please apply via our online application portal by 31 January 2027 . Your application should": "2027-01-31",
+        "How to apply: Fill the form by 31 January 2027 • For information": "2027-01-31",
+        "Please submit the following documents in English and in PDF format by January 15, 2027 : a cover letter": "2027-01-15",
+        "Applications for the program must be submitted online by January 15, 2027. Applicants will": "2027-01-15",
+        "two references summarised in a PDF file (max. 10 MB) by January 04, 2027 , quoting the reference number": "2027-01-04",
+        "references, summarised in one PDF file (max. 10 MB), by December 20, 2026 , quoting": "2026-12-20",
+    }
+    for text, iso in cases.items():
+        assert cp.find_deadline(text)[0] == iso, text
+    assert cp.find_deadline("Please apply by sending an email to postdoc@example.org with the subject line. "
+                            "The position is available from December 1, 2026.") == (None, "")
+    assert cp.find_deadline("Review of applications will start on January 7, 2027 , and continue until the position is filled.") == (None, "")
