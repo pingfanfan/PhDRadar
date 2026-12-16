@@ -69,6 +69,19 @@ Salary indication max. €3115 per month Location Amsterdam</body></html>"""
     assert why == "收录" and row["deadline"] == "2026-11-17" and row["amount"] == "max. €3115 per month"
 
 
+def test_academictransfer_relative_deadline_2026_12():
+    """截止前一天内页面只写 Deadline today / tomorrow，按抓取当天换算；正文写了日期则以正文为准。"""
+    base = """<html><script type="application/ld+json">{"@type":"JobPosting","title":"PhD position on drone flight control",
+"hiringOrganization":{"name":"TU Delft"}}</script><body>PhD position on drone flight control Deadline %s Published 18 Nov ’26
+Vacancy ID 4080 Apply now %s Save Salary indication €3,059 - €3,881 per month %s</body></html>"""
+    row, why = cp.at_detail("1", "u", base % ("today", "Last day to apply", ""), TODAY)
+    assert why == "收录" and row["deadline"] == TODAY and row["quote"] == "Deadline today"
+    row, why = cp.at_detail("2", "u", base % ("tomorrow", "1 day remaining",
+                            "Please apply no later than 19 October 2026 via the application button."), TODAY)
+    assert why == "收录" and row["deadline"] == "2026-10-19"
+    assert cp.at_detail("3", "u", base % ("soon", "", ""), TODAY) == (None, "页面无截止日期")
+
+
 def test_naturecareers_detail():
     page = """<html><h1>Postdoctoral Fellow Position – Cancer Immunotherapies</h1><body>Employer University of Maryland School of Medicine
 Location 21201, Baltimore Salary 65,000 Closing date 15 Jan 2027 Website https://x</body></html>"""

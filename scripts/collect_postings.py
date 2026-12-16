@@ -342,10 +342,16 @@ def at_detail(jid: str, url: str, raw: str, today: str) -> tuple[dict | None, st
         return None, "非博士/博后岗位"
     text = page_text(raw)
     m = re.search(r"Deadline\s+(\d{1,2})\s+([A-Za-z]{3})[a-z]*\s+[’']?(\d{2,4})", text)
-    if not m:
+    # 截止前一天内页面不写日期，只写“Deadline today / tomorrow”（附“Last day to apply / 1 day remaining”），按抓取当天换算
+    rel = None if m else re.search(r"Deadline\s+(today|tomorrow)\b", text, re.I)
+    if rel:
+        deadline = (date.fromisoformat(today) + timedelta(days=rel.group(1).lower() == "tomorrow")).isoformat()
+        m = rel
+    elif not m:
         return None, "页面无截止日期"
-    year = m.group(3) if len(m.group(3)) == 4 else "20" + m.group(3)
-    deadline = parse_day(f"{m.group(1)} {MONTH3.get(m.group(2).lower(), m.group(2))} {year}")
+    else:
+        year = m.group(3) if len(m.group(3)) == 4 else "20" + m.group(3)
+        deadline = parse_day(f"{m.group(1)} {MONTH3.get(m.group(2).lower(), m.group(2))} {year}")
     if not deadline or deadline < today:
         return None, "已截止"
     sm = re.search(r"Salary indication\s+(.{3,80}?per (?:month|year))", text, re.I)
