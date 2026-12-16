@@ -1,10 +1,10 @@
 # 现在可以申请的带奖博士 / 博后
 
-> 生成日期：2026-12-15。共 **97** 条，每一条都由核实员打开官网正文、确认“今天仍可申请”（或即将开放），并摘录了官网原句作证据。截止日已过的会自动移出；滚动招生条目每 14 天复核一次。
+> 生成日期：2026-12-16。共 **88** 条，每一条都由核实员打开官网正文、确认“今天仍可申请”（或即将开放），并摘录了官网原句作证据。截止日已过的会自动移出；滚动招生条目每 14 天复核一次。
 > 截止时间以官网为准（注意时区），投递前请再打开官网确认。“中国学生”一列只反映官网是否写明国际生可申请。
 
-- [30 天内截止](#30-天内截止)（46）
-- [之后截止](#之后截止)（51）
+- [30 天内截止](#30-天内截止)（48）
+- [之后截止](#之后截止)（40）
 - [滚动招生 / 招满为止](#滚动招生--招满为止)（0）
 - [即将开放](#即将开放)（0）
 
@@ -12,15 +12,6 @@
 
 | 截止 | 机会 | 地区 | 层次 | 资助 | 中国学生 | 说明 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-15 | [波士顿学院计算机科学 PhD（2027 秋季入学）](https://www.bc.edu/content/bc-web/schools/morrissey/departments/computer-science/academics/phd.html) | 美国 | 博士 | 官网未写明 | ❔ 官网未写明 | 页面称 Fall 2027 入学申请窗口为 2026 年 9 月 1 日至 12 月 15 日；未列出国际生资格与具体资助金额。<br>官网原句：“Application for the Fall 2027 cohort will open on Sept. 1st and close on Dec. 15th, 2026.” |
-| 2026-12-15 | [加州理工地震实验室主任博士后学者](https://www.gps.caltech.edu/about/positions-available/postdoctoral-positions/seismological-laboratory-directors-postdoctoral-scholar) | 美国 | 博后 | 带薪岗位 | ✅ 可申 | 2026 轮，年薪 $78,000，初聘 2 年（首年表现良好后续聘）；申请材料与推荐信截止 2026 年 12 月 15 日，需 3 位推荐人。<br>官网原句：“All applications and references are due by December 15, 2026.” |
-| 2026-12-15 | [剑桥 IEEF 能源与环境方向 PhD 奖学金](https://ieef.cam.ac.uk/?p=8567) | 英国 | 博士 | 半奖 / 部分资助 | ❔ 官网未写明 | 页面称“建议”在 2026-12-15 前提交，属推荐日期而非硬截止；需通过大学系统列明项目并注明在研究所开展。<br>官网原句：“It is recommended that applications should be submitted before 15 December 2026.” |
-| 2026-12-15 | [CISPA CRISTAL 实验室 可信 AI 博士与博后招聘](https://career.cispa.de/jobs/cristal-lab-26-146) | 德国 | 博士、博后 | 带薪岗位 | ❔ 官网未写明 | PhD 与博后岗位滚动评审至 2026 年 12 月 15 日，入职时间 2026–2027 年灵活。<br>官网原句：“Applications are reviewed on a rolling basis” |
-| 2026-12-15 | [EPFL AMCV 组 · 偏微分方程与变分方法博士岗位](https://www.epfl.ch/labs/amcv/amcv/open-positions/) | 瑞士 | 博士 | 带薪岗位 | ❔ 官网未写明 | 博士岗位下一截止 2026 年 12 月 15 日，按月评审直至招满；须按页面要求邮件申请（主题 PhD Application AMCV）。<br>官网原句：“December 15th, 2026.” |
-| 2026-12-15 | [哈佛地球与行星科学系博士招生](https://eps.harvard.edu/education/graduate-program/admissions) | 美国 | 博士 | 全奖（学费＋生活费） | ❔ 官网未写明 | 2027 年秋季入学，申请截止 2026 年 12 月 15 日下午 5 点（东部时间）；只招博士，申请时可列最多三位感兴趣的教师。<br>官网原句：“the application deadline is December 15, 2026 at 5 p.m. EST” |
-| 2026-12-15 | [NUS 计算机学院研究生项目总览](https://www.comp.nus.edu.sg/graduate/) | 新加坡 | 博士 | 视项目而定 | ❔ 官网未写明 | 页面 PhD Intake 写申请时间为现在至 2026 年 12 月 15 日（计算机科学、信息系统方向）；研究生助教博士计划等奖学金截止未列出。<br>官网原句：“Now – 15 December 2026” |
-| 2026-12-15 | [香港大学人文学科研究员学会（Society of Fellows in the Humanities）](https://sof-wix.arts.hku.hk/call-for-applications) | 中国香港 | 博后 | 带薪岗位 | ✅ 可申 | 2027-28 轮截止 2026 年 12 月 15 日 23:59（香港时间）；仅限 2025-01-01 后至 2027-06-30 前获得博士学位者，HKU 博士不予考虑。<br>官网原句：“The deadline for application is 23:59 on Tuesday, December 15, 2026 (Hong Kong time).” |
-| 2026-12-15 | [UC Berkeley 物理系研究生招生页](https://physics.berkeley.edu/node/1711) | 美国 | 博士 | 官网未写明 | ❔ 官网未写明 | 正文写明 2027 年秋季入学的截止为 2026 年 12 月 15 日（太平洋时间 8:59 PM），仅招秋季；2027 秋季需提交 Physics GRE。<br>官网原句：“15 2026, at 8:59 PM (Pacific Standard Time)/11:59 PM (Eastern Standard Time)” |
 | 2026-12-16 | [ARIES 博士培训伙伴奖学金（含 Cefas 合作 CASE 项目）](https://aries-dtp.ac.uk/studentships/) | 英国 | 博士 | 全奖（学费＋生活费） | ❔ 官网未写明 | 2027 年 10 月 1 日开学的 NERC DLA 资助博士项目，申请截止 2026-12-16 23:59；中国大陆学生资格仍为 check。<br>官网原句：“The closing date for applications is 23:59 on 16 December 2026.” |
 | 2026-12-16 | [根特大学 × 国家留学基金委（CSC）联合博士项目](https://www.ugent.be/en/research/funding/bof/chn) | 比利时 | 博士 | 半奖 / 部分资助 | ✅ 可申 | UGent 预选截止 2026-12-16（需先获 UGent 教授同意担任导师）；CSC 截止约 2027 年 3 月。<br>官网原句：“Deadline for UGent pre-selection for CSC Preference Scholarships: December 16, 2026.” |
 | 2026-12-16 | [布里斯托地理数据科学博士（含奖学金）](https://www.bristol.ac.uk/geography/courses/postgraduate/phd-in-geographic-data-science/) | 英国 | 博士 | 全奖（学费＋生活费） | ✅ 可申 | 2027 年 9 月入学：大学第一步截止 2026-12-16，SWDTP 2027-01-12，大学奖学金 2027-01-18。<br>官网原句：“University of Bristol deadline: 12:00 noon Monday 16th December 2026.” |
@@ -58,11 +49,6 @@
 | 2027-01-13 | [苏格兰皇家音乐学院（RCS）博士 / MPhil 项目](https://rcs.ac.uk/courses/phd-mphil) | 英国 | 博士 | 官网未写明 | ❔ 官网未写明 | 苏格兰皇家音乐学院博士/MPhil 项目，页面写明 2027 年 9 月入学，英国与国际申请截止 2027-01-13；不接受延期入学；资助情况正文未列明。<br>官网原句：“13 January 2027” |
 | 2027-01-13 | [Simons 基金会 Fellows-to-Faculty Award](https://www.simonsfoundation.org/2026/10/13/applications-open-for-2027-fellows-to-faculty-award-program/) | 全球 | 博后 | 官网未写明 | ❔ 官网未写明 | 2027 轮 Fellows-to-Faculty 申请截止 2027 年 1 月 13 日；国籍资格页面未明示，以官网为准。<br>官网原句：“Applications are due January 13, 2027.” |
 | 2027-01-14 | [SEDarc (ESRC) studentship · 皇家霍洛威](https://www.royalholloway.ac.uk/studying-here/fees-and-funding/research-degrees/sources-of-funding/sedarc/) | 英国 | 博士 | 半奖 / 部分资助 | 🟡 部分可申 | 正文称 2027 年 9 月入学的 SEDarc 博士生资助申请已开放；皇家霍洛威总截止 2027-01-14 12:00，部分院系更早（如 Cyber Security 为 2026-12-17），输入中的 2027-01-29 与正文不符。<br>官网原句：“Applications for SEDarc PhD studentships commencing in September 2027 are now open.” |
-
-## 之后截止
-
-| 截止 | 机会 | 地区 | 层次 | 资助 | 中国学生 | 说明 |
-| --- | --- | --- | --- | --- | --- | --- |
 | 2027-01-15 | [巴塞罗那经济学院/UPF 经济与金融 Master’s-PhD Track](https://bse.eu/study/masters-programs/upf-phd-track) | 西班牙 | 博士 | 官网未写明 | ❔ 官网未写明 | 2027-28 入学申请已开放，截止 2027 年 1 月 15 日；正文未见学费与资助细节。<br>官网原句：“Application deadline: January 15, 2027” |
 | 2027-01-15 | [布法罗大学城市与区域规划 PhD](https://archplan.buffalo.edu/academics/graduate-degrees/phd/phd-in-urban-and-regional-planning-admissions.html) | 美国 | 博士 | 官网未写明 | ❔ 官网未写明 | 页面写 Fall 2026 申请已截止，Fall 2027 入学的博士申请截止 2027 年 1 月 15 日；资助以系方说明为准。<br>官网原句：“January 15, 2027” |
 | 2027-01-15 | [DIW Berlin Graduate Center 博士项目（经济学，柏林）](https://www.diw.de/en/diw_01.c.799242.en/application.html) | 德国 | 博士 | 仅生活费 | ❔ 官网未写明 | 2027 入学轮申请期自 2026-10-15 起，截止 2027-01-15 23:59 CET，仅可经官网门户提交；页面称课程阶段每月 1,650 欧元，国际生资格未见限制。<br>官网原句：“Deadline for applications: 15 January 2027, 23:59 CET.” |
@@ -74,6 +60,11 @@
 | 2027-01-15 | [SMU Dedman 经济学系博士项目（资助与申请政策）](https://www.smu.edu/dedman/academics/departments/economics/graduate/phd/apply) | 美国 | 博士 | 全奖（学费＋生活费） | ❔ 官网未写明 | 页面为 2027 秋季入学政策：优先考虑截止 2027-01-15，最终截止 2027-05-01；正文未写明申请系统开放日期。<br>官网原句：“Final deadline. However, we rarely accept students applying after mid-late January.” |
 | 2027-01-15 | [马里兰大学 Merrill 学院新闻学研究博士](https://merrill.umd.edu/admissions/phd-admissions) | 美国 | 博士 | 视项目而定 | ❔ 官网未写明 | 马里兰大学 Merrill 学院新闻学博士，页面写明 2027 年秋季入学申请截止 1 月 15 日，需通过 UMD 研究生院申请，申请费 75 美元。<br>官网原句：“Jan. 15, 2027” |
 | 2027-01-15 | [Western 大学 FIMS 博士学费与资助说明（WGRS 国际生补充）](https://www.fims.uwo.ca/phd-media-studies/tuition-finances.html) | 加拿大 | 博士 | 半奖 / 部分资助 | ✅ 可申 | 页面写明 2027 年 9 月入学的申请已于 2026 年 10 月 1 日开放，截止 2027 年 1 月 15 日。<br>官网原句：“Applications for September 2027 open on October 1, 2026. The deadline to apply is January 15, 2027.” |
+
+## 之后截止
+
+| 截止 | 机会 | 地区 | 层次 | 资助 | 中国学生 | 说明 |
+| --- | --- | --- | --- | --- | --- | --- |
 | 2027-01-18 | [曼彻斯特大学 · 规划、地产与环境管理博士项目](https://www.manchester.ac.uk/study/postgraduate-research/programmes/list/21419/phd-planning-property-and-environmental-management) | 英国 | 博士 | 视项目而定 | ❔ 官网未写明 | 2027 入学；内部奖学金竞赛截止 2027-01-18，外部或自费申请截止 2027-06-30；国际生学费每年 £23,000，雅思 7.0。<br>官网原句：“18 January 2027.” |
 | 2027-01-18 | [萨里大学 SEDarc ESRC 社科博士奖学金](https://www.surrey.ac.uk/fees-and-funding/studentships/south-east-doctoral-training-arc-sedarc-studentship) | 英国 | 博士 | 全奖（学费＋生活费） | 🟡 部分可申 | 页面写明 2027 年 9 月入学的申请截止为 2027 年 1 月 18 日，需先通过萨里大学校内申请。<br>官网原句：“18 January 2027” |
 | 2027-01-20 | [伯明翰城市大学 AHRC 博士地标奖学金（2027 年 9 月入学）](https://www.bcu.ac.uk/research/doctoral-landscape-awards) | 英国 | 博士 | 视项目而定 | ❔ 官网未写明 | 正式申请截止 2027-01-20 12:00（英国时间）；意向书截止 2026-11-16，非强制；页面称国际申请人每年仅 1 名可获全额学费减免与 UKRI 标准津贴。<br>官网原句：“20 January 2027, 12pm (Noon, UK Time).” |
