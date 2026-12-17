@@ -61,7 +61,8 @@ PLATFORMS = [
     ("Physics Today Jobs", "https://jobs.physicstoday.org/", "https://jobs.physicstoday.org/job/1/x/", "站点地图 + 岗位页",
      "Physics Today Jobs", ""),
     ("THE Unijobs", "https://www.timeshighereducation.com/unijobs/", "https://www.timeshighereducation.com/unijobs/listing/1/x/",
-     "站点地图 + 岗位页", "THE Unijobs", ""),
+     "", "THE Unijobs", "2026-12-17 起整站（包括 robots.txt 与 RSS）改成要运行 JavaScript 的人机验证页，按规则不绕过；"
+     "原先经它收到最多的学校改读学校自己的招聘页（已接马萨里克大学）"),
     ("Jobbnorge（挪威）", "https://www.jobbnorge.no/", "https://publicapi.jobbnorge.no/v1/jobs?lang=2", "官方公开接口", "Jobbnorge", ""),
     ("Varbi（瑞典高校）", "https://lu.varbi.com/en/", "https://lu.varbi.com/en/what:job/jobID:1/", "各校列表页 + 岗位页", "Varbi", ""),
     ("ETH Zurich Jobs", "https://jobs.ethz.ch/", "https://jobs.ethz.ch/job/view/1", "列表页 + 岗位页", "ETH Zurich Jobs", ""),
@@ -131,6 +132,8 @@ PLATFORMS = [
      "列表页 + 岗位页", "FENS Job Market", ""),
     ("Universität Innsbruck 招聘门户", "https://lfuonline.uibk.ac.at/public/karriereportal.home?rubrik_in=PSP",
      "https://lfuonline.uibk.ac.at/public/karriereportal.details?asg_id_in=1", "列表页 + 岗位页", "Universität Innsbruck", ""),
+    ("Masaryk University 招聘页（捷克）", "https://www.muni.cz/en/about-us/careers/find-the-right-job-for-you",
+     "https://www.muni.cz/en/about-us/careers/vacancies/1", "列表页 + 岗位页（THE Unijobs 被拦后改读原始出处）", "Masaryk University", ""),
     ("KU Leuven 招聘站（比利时）", "https://www.kuleuven.be/personeel/jobsite/jobs/phd",
      "https://www.kuleuven.be/personeel/jobsite/jobs/1?lang=en", "学校搜索组件的公开列表 + 岗位页", "KU Leuven Jobsite", ""),
     ("ADUM（法国博士论文岗位）", "https://adum.fr/", "https://adum.fr/as/ed/proposition.pl", "", "",

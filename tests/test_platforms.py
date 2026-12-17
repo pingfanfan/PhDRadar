@@ -722,3 +722,31 @@ def test_egu_rolling_2026_12():
     assert why == "收录" and r["deadline"] == "2027-01-15" and r["quote"] == "deadline for applications is 15 January 2027"
     assert b.egu_detail("9", "u", page("1 December 2026", "Application deadline: 10 December 2026."), "2026-12-13") == (None, "已截止")
     assert b.egu_detail("9", "u", page("26 September 2026", "A funded PhD."), "2026-12-13") == (None, "滚动招聘但发布超过 60 天")
+
+
+def test_muni_masaryk_2026_12():
+    """马萨里克大学官网招聘页（THE Unijobs 被拦后改读原始出处）：列表只挑博士 / 博后，岗位页取截止与写了金额的薪资。"""
+    import platforms_cz as cz
+
+    class F:
+        pages = {
+            cz.MUNI_LIST: '<a href="/en/about-us/careers/vacancies/82193" class="x"><h3>PhD Candidate in Metallodrugs</h3></a>'
+                          '<a href="/en/about-us/careers/vacancies/82158">Head of the Department of Civil Law</a>'
+                          '<a href="?page=2">2</a><a href="/en/about-us/careers/find-the-right-job-for-you?page=2">2</a>',
+            cz.MUNI_LIST + "?page=2": '<a href="/en/about-us/careers/vacancies/82074">POSTDOC POSITION in Stem Cell Biology</a>'
+                                      '<a href="/en/about-us/careers/vacancies/82193">PhD Candidate in Metallodrugs</a>',
+        }
+
+        def get(self, url):
+            return type("R", (), {"text": self.pages[url]})()
+
+    assert cz.muni_urls(F(), 0) == [("82193", cz.MUNI + "vacancies/82193"), ("82074", cz.MUNI + "vacancies/82074")]
+    page = ("<h1>Fully Funded PhD Position in Structural Biology of Eukaryotic Translation Control</h1><body>Department Petr Těšina "
+            "Research Group – Central European Institute of Technology Deadline 8 Jan 2027 Start date Q1 2027 (negotiable) Job type "
+            "full-time This position comes with an attractive ERC-funded salary (starting at 30,000 CZK net, with yearly increase).</body>")
+    row, why = cz.muni_detail("81701", "u", page, "2026-12-17")
+    assert why == "收录" and row["id"] == "muni:81701" and row["level"] == "phd" and row["deadline"] == "2027-01-08"
+    assert row["org"] == "Masaryk University" and row["amount"] == "30,000 CZK net" and row["quote"] == "Deadline 8 Jan 2027"
+    assert cz.muni_detail("1", "u", page, "2027-01-09") == (None, "已截止")
+    assert cz.muni_detail("2", "u", page.replace("Deadline 8 Jan 2027 ", ""), "2026-12-17") == (None, "页面无截止日期")
+    assert cz.muni_detail("3", "u", "<h1>Head of the Department of Civil Law</h1>Deadline 3 Jan 2027", TODAY) == (None, "非博士/博后岗位")
