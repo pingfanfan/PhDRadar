@@ -1,30 +1,30 @@
 # 信源可用性报告
 
-生成时间：2026-12-14T19:47:56+00:00（由 `scripts/probe_sources.py` 在 GitHub Actions 中真实访问生成）
+生成时间：2026-12-17T10:13:17+00:00（由 `scripts/probe_sources.py` 在 GitHub Actions 中真实访问生成）
 
-- 链接：4005 个，✅ 可访问 3667，⚠️ 被拦截/需登录 240，❌ 失效 98
-- 抓取器：16 个，能拿到岗位 14 个
+- 链接：4005 个，✅ 可访问 3671，⚠️ 被拦截/需登录 235，❌ 失效 99
+- 抓取器：16 个，能拿到岗位 13 个
 
 ## 抓取器
 
 | 信源 | 状态 | 样例岗位 | 耗时 | 错误 |
 | --- | :-: | --- | --- | --- |
-| `academictransfer` | ✅ 5 | Postdoc Transitie naar de Circulaire Economie voor hygiëne producten | 111.1s |  |
-| `agu-careers` | ✅ 5 | Gund Institute for Environment at UVM: Gund Institute for Environment Funded PhD | 2.0s |  |
-| `bluesky-phd-position` | ✅ 5 | PhD Position: 'MetaBayes: Automated Bayesian Model Discovery’ at the Donders Cen | 2.3s |  |
-| `chemistry-world-jobs` | ⚠️ 0 条  |  | 1.7s |  |
-| `cstheory-jobs` | ✅ 5 | PhD and Postdoctoral Positions at Center for Secure Agentic Control, MBZUAI (app | 1.1s |  |
-| `daad-phdgermany` | ✅ 5 | Fully Funded PhD Positions – IMPRS “From Molecules to Organisms” | 3.6s |  |
-| `euraxess` | ✅ 5 | Call for Research Grant Assignment - IT137-26-449 | 2.8s |  |
-| `inspire-jobs` | ✅ 5 | Constrain nuclear structure with exclusive vector meson photoproduction in ultra | 2.8s |  |
-| `jobbnorge` | ✅ 5 | PhD Fellow in Artificial Intelligence for Personalized Digital Health Promotion | 2.7s |  |
-| `jobrxiv` | ✅ 5 | Research Fellow in Observational Cosmology | 3.4s |  |
-| `jobs-ac-uk` | ✅ 5 | PhD Studentship: NIHR ARC East of England PhD Studentship 2027-28 | 5.4s |  |
-| `physics-today-jobs` | ✅ 2 | Institute of Science and Technology Austria (ISTA): Fully Funded PhD Positions | 1.7s |  |
-| `science-careers` | ✅ 5 | Max Planck Institute for Security and Privacy: International PhD Opportunities i | 1.7s |  |
+| `academictransfer` | ✅ 5 | Post Doc: Learning interactions in collective cell migration | 110.7s |  |
+| `agu-careers` | ✅ 5 | Cleveland State University Department of Biological, Geological, and Environment | 2.4s |  |
+| `bluesky-phd-position` | ✅ 5 | #OceanOpportunities PhD position: PINN for firn water content retrieval in the E | 2.4s |  |
+| `chemistry-world-jobs` | ⚠️ 0 条  |  | 1.6s |  |
+| `cstheory-jobs` | ✅ 5 | PhD and Postdoctoral Positions at Center for Secure Agentic Control, MBZUAI (app | 1.0s |  |
+| `daad-phdgermany` | ✅ 5 | Doctoral Research Scholarship on “Energy and Infrastructure Impacts of Automated | 3.2s |  |
+| `euraxess` | ✅ 5 | assistant professor | 2.4s |  |
+| `inspire-jobs` | ✅ 5 | 3 PhD Positions in Hadron Theory | 2.7s |  |
+| `jobbnorge` | ✅ 5 | PhD Candidate in Adaptive Anti-Slug Control | 2.2s |  |
+| `jobrxiv` | ✅ 5 | Postdoctoral Fellow: Microbiome and Precision Medicine | 3.7s |  |
+| `jobs-ac-uk` | ✅ 5 | PhD Studentship: Neural correlates of insight and psychotic symptoms in Lewy Bod | 3.3s |  |
+| `physics-today-jobs` | ✅ 2 | Institute of Science and Technology Austria (ISTA): Fully Funded PhD Positions | 1.6s |  |
+| `science-careers` | ✅ 5 | Forschungszentrum Jülich GmbH: PHD FELLOWSHIPS | 1.4s |  |
 | `sfn-neurojobs` | ❌  |  | 1.4s | HTTPError: 404 Client Error: Not Found for url: https://neurojobs.sfn.org/jobsrss/?keywords=phd |
-| `the-unijobs` | ✅ 5 | MASARYK UNIVERSITY: PhD Candidate in Molecular Epigenetics in Plant Vernalizatio | 1.7s |  |
-| `varbi` | ✅ 5 | Doctoral student in Food and Formulation Engineering | 19.4s |  |
+| `the-unijobs` | ❌  |  | 1.1s | ParseError: syntax error: line 1, column 0 |
+| `varbi` | ✅ 5 | At least one PHD position at the Sociology of Law Department | 16.5s |  |
 
 ## 需要关注的链接
 
@@ -41,23 +41,22 @@
 | `basel-bgsh-starter-scholarships-2027` 巴塞尔历史研究生院（BGSH）Starter Scholarship（2027 年 4 月开始） | ❌ | HTTP 404 |
 | `bauhaus-weimar-doctorate` 魏玛包豪斯大学艺术与设计博士 | ❌ | HTTP 404 → https://www.uni-weimar.de/en/university/research-and-art/academic-careers/doctorate/doctoral-programmes |
 | `bristol-csc-joint-scholarship` 布里斯托大学 CSC 联合奖学金（化学学院） | ❌ | HTTP 404 |
+| `caltech-seismolab-postdoc` 加州理工地震实验室主任博士后学者 | ❌ | HTTP 404 |
 | `chicago-social-sciences-phd-funding` 芝加哥大学社会科学 division 博士资助说明 | ❌ | HTTP 404 |
 | `cispa-jobs-portal-phd-postdoc` CISPA 亥姆霍兹信息安全中心招聘门户（博士与博后岗位列表） | ❌ | HTTP 404 → https://career.cispa.de/jobs/jobs/detail/phd-students-1 |
 | `cispa-postdoc-general` CISPA 博士后岗位（通用页） | ❌ | HTTP 404 → https://career.cispa.de/jobs/jobs/detail/3 |
 | `cita-postdoc-2026` CITA 理论天体物理博后（多伦多大学，2027 入职） | ❌ | HTTP 404 |
-| `cmu-hcii-phd-fellowship` 卡内基梅隆大学人机交互研究所（HCII）PhD 招生与资助 | ❌ | DNS 解析失败 |
 | `cobene-pooled-calls` CoBeNe 定期统一招生（pooled calls） | ❌ | HTTP 404 |
 | `cobene-vienna-how-to-apply` 维也纳 CoBeNe 认知与行为神经科学博士学院 申请入口 | ❌ | HTTP 404 |
 | `courtauld-phd-funding-scholarships` 考陶德艺术学院博士奖学金与资助 | ❌ | HTTP 404 |
-| `crg-bgi-joint-phd` CRG-BGI 联合国际博士项目（巴塞罗那 CRG × 深圳 BGI，生信/组学/AI） | ❌ | DNS 解析失败 |
-| `crg-international-phd-2027` CRG 国际博士项目 2027 批次（巴塞罗那） | ❌ | DNS 解析失败 |
 | `cuhk-japanese-studies-mphil-phd` 港中大日本研究系 MPhil–PhD | ❌ | HTTP 404 |
 | `data61-phd-rmit` RMIT Data61 博士奖学金 | ❌ | HTTP 404 → https://www.rmit.edu.au/scholarships/research/phd-data61 |
 | `dfe-qub-phd-funding` 北爱尔兰 DfE 博士奖学金（女王大学贝尔法斯特分校） | ❌ | HTTP 404 |
-| `eco-n-leipzig-graduiertenkolleg` ECO-N 莱比锡博士培训组（Graduiertenkolleg） | ❌ | HTTP 404 |
+| `dff-international-postdoc-grant` 丹麦 DFF 国际博士后资助 | ❌ | HTTP 404 |
 | `edinburgh-neuro-jobs-phds` 爱丁堡神经科学中心职位与博士机会汇总 | ❌ | HTTP 404 |
 | `edinburgh-neuroscience-jobs` Edinburgh Neuroscience 职位页 | ❌ | HTTP 404 → https://edinburghneuroscience.ed.ac.uk/opportunities/jobs-internships-phds |
 | `edstep-phd-financing` 格勒诺布尔阿尔卑斯大学 EDSTEP 博士经费类型说明（合同博士 / CIFRE） | ❌ | HTTP 404 |
+| `eth-ai-center-doctoral-fellowships` ETH AI Center Doctoral Fellowships | ❌ | HTTP 404 |
 | `ethz-dphys-open-positions` ETH Zürich 物理系 D-PHYS 博士/博后岗位入口页 | ❌ | HTTP 404 |
 | `fau-math-phd-ta-stipend` 佛罗里达大西洋大学数学系博士助教 | ❌ | HTTP 404 → https://www.fau.edu/science/departments/math/ta.php |
 | `fr-lille-engsys-thesis-funding-2026` 里尔大学 ENGSYS 博士资助征集汇总（2026） | ❌ | HTTP 404 → https://egengsys.univ-lille.fr/en/welcome/news/news-detail/campagnes-de-financements-de-these-2026 |
@@ -71,22 +70,23 @@
 | `igbmc-thesis-internships` IGBMC 博士课题与实习页 | ❌ | HTTP 404 |
 | `imprs-qd-heidelberg-application` IMPRS-QD 海德堡量子动力学与凝聚态国际研究生院（申请页） | ❌ | HTTP 404 |
 | `imprs-quantum-science-technology` IMPRS 量子科学与技术（慕尼黑）博士招生 | ❌ | HTTP 404 |
-| `inphinit-la-caixa-incoming` INPhINIT “la Caixa” 博士奖学金（Incoming，西班牙/葡萄牙） | ❌ | DNS 解析失败 |
+| `iza-jobs-portal` IZA 劳动经济研究所招聘平台 | ❌ | DNS 解析失败 |
 | `jk-kaist-kim-group-openings` KAIST Sangsik Kim 课题组招生（博后/博士/硕士） | ❌ | HTTP 404 |
 | `jpl-nasa-npp` NASA Postdoctoral Program（NPP，可派驻 JPL） | ❌ | DNS 解析失败 |
 | `kaist-mlv-openings` KAIST 机器学习与视觉实验室（MLV）招聘页 | ❌ | HTTP 404 |
 | `kavli-institute-cosmology-fellowship` 剑桥 Kavli 宇宙学研究所研究员（Kavli Institute Fellowship） | ❌ | HTTP 404 |
 | `kcl-imaging-cdt` KCL EPSRC 成像博士培训中心（Imaging CDT）博士 | ❌ | HTTP 404 |
 | `laval-goodman-doctoral-studentship` 拉瓦尔大学 Goodman 药物研发博士奖学金 | ❌ | HTTP 404 |
-| `leipzig-gsgas-daad` 莱比锡大学 GSGAS DAAD 研究生院奖学金（GSSP） | ❌ | HTTP 404 → https://www.uni-leipzig.de/fakultaet-fuer-sozialwissenschaften-und-philosophie/fileadmin/Fakult%c3%a4t_SozPhil/CfA_DAAD_Graduate_School_Scholarship_Programme_2025.pdf |
 | `london-nerc-dtp` 伦敦 NERC 博士培训伙伴（London NERC DTP） | ❌ | HTTP 404 |
 | `manchester-social-anthropology-phd` 曼彻斯特大学社会人类学博士 | ❌ | HTTP 404 → https://www.manchester.ac.uk/study/postgraduate-research/programmes/list/03205/phd-social-anthropology/SOAN70652#programme-details |
 | `mannheim-baor-phd` 曼海姆大学 商业分析与运筹学 博士助研岗位 | ❌ | HTTP 404 |
 | `mannheim-om-phd-programme` 曼海姆商学院运营管理全奖博士项目 | ❌ | HTTP 404 |
+| `mlai-studyinaustria-ista` ISTA 全额资助博士岗（奥地利留学门户） | ❌ | HTTP 404 |
 | `mpifg-postdoctoral-program-2027` 马普社会研究所（MPIfG）博士后项目 2027 | ❌ | HTTP 410 |
 | `nationalarchives-cdp-guidance` 英国国家档案馆 · 合作博士（Collaborative Doctoral Partnerships）指南 | ❌ | HTTP 410 |
 | `nl-nwo-phd-humanities-rug` 格罗宁根大学 NWO「人文学博士」项目（2026 轮） | ❌ | HTTP 404 |
 | `novo-research-abroad-postdoc-bioscience` Novo Nordisk Foundation 海外研究博后（Bioscience and Basic Biomedicine） | ❌ | HTTP 404 |
+| `oead-ista-fully-funded-phd` IST Austria 全额资助博士项目（OeAD 公告） | ❌ | HTTP 404 |
 | `oead-scholarships` OeAD 奥地利奖学金项目汇总 | ❌ | HTTP 404 |
 | `onera-doctoral-training` ONERA 法国航空航天研究院博士合同 | ❌ | HTTP 404 |
 | `oslomet-camelot-phd-climate-governance` Manjana Milkoreit · OsloMet · CAMELOT（ERC CoG）长期气候治理博士岗 | ❌ | HTTP 404 |
@@ -100,6 +100,8 @@
 | `oxford-maths-ociam-research-staff-announce` 牛津 OCIAM 研究人员公告列表 | ❌ | HTTP 404 |
 | `oxford-maths-pdra-announce` 牛津数学研究所 PDRA 岗位公告列表（pdra-announce） | ❌ | HTTP 404 |
 | `oxford-maths-sa-postdoc-announce` 牛津随机分析组博后公告列表（sa-postdoc-announce） | ❌ | HTTP 404 |
+| `paris-region-phd` Paris Region PhD 大巴黎地区产学合作博士资助 | ❌ | HTTP 404 |
+| `physics-utah-phd-appguide` 犹他大学物理系博士申请指南（资助条款） | ❌ | HTTP 404 → https://www.physics.utah.edu/wp-content/uploads/sites/65/2024/08/AppGuideF25.pdf |
 | `postech-financial-aid` POSTECH 国际研究生资助政策 | ❌ | HTTP 404 |
 | `postech-intl-admission-guide-2026` POSTECH 国际研究生招生指南（2026） | ❌ | HTTP 404 |
 | `psl-curie-immunology-postdoc` PSL / Institut Curie 免疫学博士后岗位（2026） | ❌ | HTTP 404 |
@@ -113,13 +115,12 @@
 | `st-andrews-epsrc-studentship` 圣安德鲁斯大学 EPSRC 博士奖学金 | ❌ | HTTP 404 |
 | `swinburne-research-stipend` Swinburne 博士研究津贴奖学金 | ❌ | HTTP 404 |
 | `swinburne-supra` 斯威本科技大学研究生研究奖（SUPRA） | ❌ | HTTP 404 |
-| `syracuse-maxwell-phd-admission` 雪城大学 Maxwell 学院公共行政博士招生页 | ❌ | HTTP 404 |
-| `tcd-irish-hci-mailing-list` 爱尔兰 HCI 邮件列表（TCD SIGCHI 分部） | ❌ | DNS 解析失败 |
 | `telethon-global-call` Fondazione Telethon 全球科学人才征集 | ❌ | HTTP 404 → https://www.fondazionetelethon.org/global-call-for-scientific-talent-at-the-fondazione-telethon-institutes |
 | `toronto-phs-phd-funding-policy` 多伦多大学 Dalla Lana 公共卫生学院博士资助政策 | ❌ | HTTP 404 → https://www.dlsph.utoronto.ca/academic-policies/phd-funding-policy-for-phs-students-2025-26 |
 | `tuebingen-ml-cluster-open-positions` 图宾根大学机器学习卓越集群岗位页 | ❌ | HTTP 404 |
 | `uchicago-social-sciences-fellowship-support` 芝加哥大学社会科学部博士资助（Fellowship Support） | ❌ | HTTP 404 |
 | `uib-vacant-positions` 卑尔根大学空缺岗位总页（指向 Jobbnorge） | ❌ | HTTP 404 |
+| `uk-2027-lstm-mrc-icase` LSTM 与兰开斯特大学 MRC iCASE DTP（全球健康转化研究） | ❌ | HTTP 404 |
 | `uk-brookes-research-funding` 牛津布鲁克斯大学研究生资助页 | ❌ | HTTP 404 |
 | `uk-qub-csc-phd-2026` Queen's University Belfast / CSC 博士奖学金（2026 版） | ❌ | HTTP 404 |
 | `uk-strathclyde-diamond-jubilee-hass` Strathclyde Diamond Jubilee 博士奖学金（人文与社会科学学院，国际生） | ❌ | HTTP 404 |
@@ -134,6 +135,7 @@
 | `aalto-msca-solar-wind-sail-phd` Aalto 大学 MSCA 博士网络岗：电推进太阳风帆任务设计 | ⚠️ | HTTP 403 |
 | `aarhus-math-phd-2027` 奥胡斯大学数学系博士岗位（概率论与分析，2027 年 2 月起） | ⚠️ | HTTP 403 |
 | `acls-fellowships-competition` ACLS Fellowships（美国学术团体协会人文社科奖学金） | ⚠️ | HTTP 403 |
+| `afd-cifre` 法国 CIFRE 企业联合培养博士说明 | ⚠️ | HTTP 503 |
 | `agu-findajob-geology` AGU FindAJob 地质学职位页 | ⚠️ | HTTP 403 |
 | `agu-findajob-ocean-science-phd` AGU FindAJob 海洋科学博士/博后筛选页 | ⚠️ | HTTP 403 |
 | `ajou-university-graduate-scholarship` 亚洲大学（Ajou University）研究生奖学金（BK21 与校内奖学金） | ⚠️ | ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开） |
@@ -143,10 +145,12 @@
 | `aries-dtp-studentships` ARIES 博士培训伙伴奖学金（含 Cefas 合作 CASE 项目） | ⚠️ | HTTP 405 |
 | `aston-phd-health-life-sciences` 阿斯顿大学博士项目（健康与生命科学，含资助岗位） | ⚠️ | HTTP 403 |
 | `au-health-perfusion-pet-phd` 奥胡斯大学 Perfusion PET 成像工具博士项目 · 招生 | ⚠️ | HTTP 403 |
+| `au-hudson-student-brochure` Hudson 研究所研究生手册（Monash 授位） | ⚠️ | HTTP 403 |
 | `au-physics-orbitronics-phd` 奥胡斯大学 轨道电子学与拓扑物理博士（2026 年 11 月征集） | ⚠️ | HTTP 403 |
 | `au-tech-mass-spec-imaging-phd` 奥胡斯大学 计算质谱成像与空间代谢组学博士 · 招生 | ⚠️ | HTTP 403 |
 | `biblhertz-census-reception-antiquity` Census Fellowship in the Reception of Antiquity（洪堡大学 / 沃伯格 / Hertziana） | ⚠️ | SSLError（境外服务器访问受限或证书问题，浏览器中通常可打开） |
 | `bih-phd-programme-en` 柏林卫生研究院 BIH 英文博士项目（Translate to English PhD Programme） | ⚠️ | HTTP 403 → https://www.bihealth.org/en/translation/innovation-enabler/academy/promotion-of-young-talents/translate-to-englisch-bih-phd-programm |
+| `birmingham-sr-phd-admissions` 伯明翰大学空间研究与引力波博士招生页 | ⚠️ | ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开） |
 | `bonn-math-postdoc-positions` 波恩大学数学系 · 博士后岗位 | ⚠️ | HTTP 403 → https://www.mathematics.uni-bonn.de/login?came_from=/hcm/opportunities/jobs/postdoc-positions |
 | `brandeis-heller-phd-funding` 布兰迪斯大学 Heller 学院博士资助页 | ⚠️ | HTTP 403 |
 | `brandeis-ibs-econ-finance-phd` Brandeis 国际商学院国际经济与金融博士（全额资助） | ⚠️ | HTTP 403 |
@@ -157,18 +161,21 @@
 | `cam-esrc-dtp-studentship` 剑桥 CAM-DTP ESRC 社科博士奖学金页 | ⚠️ | ConnectionError（连接失败，可能限制境外访问） |
 | `cea-dam-postdocs-2026-livret` CEA DAM 2026 博士后岗位手册 | ⚠️ | HTTP 503 |
 | `cea-dam-theses-2026-livret` CEA DAM 2026 博士课题手册 | ⚠️ | HTTP 503 |
+| `cfa-postdoc-fellowship` 哈佛-史密森天体物理中心（CfA）博士后奖学金 | ⚠️ | ReadTimeout（超时） |
 | `cgu-studyintaiwan-scholarship-339` 长庚大学博士奖学金（Study in Taiwan 页） | ⚠️ | HTTP 526 |
 | `che-intl-scholarship-programs` 以色列高教委（CHE）国际生奖学金项目总目录 | ⚠️ | HTTP 403 |
-| `citius-expressions-of-interest-archive` CiTIUS 兴趣表达与职位存档 | ⚠️ | ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开） |
+| `cifre-anrt` CIFRE（法国企业联合培养博士）说明 | ⚠️ | ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开） |
+| `cispa-cristal-lab-trustworthy-ai-phd-postdoc` CISPA CRISTAL 实验室 可信 AI 博士与博后招聘 | ⚠️ | HTTP 403 |
+| `classics-l-mailing-list` Classics-L 古典学邮件列表（Kentucky MCL 列表页） | ⚠️ | ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开） |
 | `cornell-kic-nanoscale-postdoc` 康奈尔 Kavli 研究所（KIC）纳米科学实验博士后奖学金 | ⚠️ | HTTP 403 |
 | `csiro-ai-for-missions-phd` CSIRO AI for Missions 博士奖学金（澳大利亚） | ⚠️ | HTTP 403 |
+| `csiro-iphd-opportunities` CSIRO 工业博士（iPhD）项目机会 | ⚠️ | HTTP 403 |
 | `csiro-iphd-program-research-opportunities` CSIRO iPhD 工业博士项目（研究机会列表） | ⚠️ | HTTP 403 |
 | `csiro-postdoctoral-fellowships` CSIRO Postdoctoral Fellowships（含 CERC 研究员岗位） | ⚠️ | HTTP 403 |
 | `csiro-postgraduate-studentships` CSIRO 研究生奖学金计划 | ⚠️ | HTTP 403 |
-| `cuhk-phd-public-health-hkpfs` CUHK 公共卫生 PhD（HKPFS 资助名额） | ⚠️ | ReadTimeout（超时） |
-| `cuhk-sph-research-postgrad` 香港中文大学公共卫生及基层医疗学院研究生（MPhil/PhD） | ⚠️ | ReadTimeout（超时） |
+| `cuhk-history-hkpfs` CUHK 历史学系 HKPFS 博士页 | ⚠️ | ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开） |
+| `cuhk-stat-hkpfs-2024` 香港中文大学统计学系 HKPFS 说明 | ⚠️ | ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开） |
 | `curie-ic-phd` Institut Curie 国际博士项目（IC-PhD，巴黎） | ⚠️ | ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开） |
-| `cyber-valley-jobs` Cyber Valley 职位总页（图宾根/斯图加特） | ⚠️ | HTTP 429 → https://cyber-valley.de/jobs |
 | `daad-ainet-postdoc-network` DAAD AInet 国际 AI 早期职业研究者项目（Postdoc-NeT-AI） | ⚠️ | HTTP 403 |
 | `daad-dlr-research-fellowships` DAAD-DLR 研究奖学金（航空航天/能源/交通） | ⚠️ | HTTP 403 |
 | `daad-ifi-postdoc-ai-cs` DAAD IFI 研究奖学金（AI 与计算机科学国际流动项目，博后线） | ⚠️ | HTTP 403 |
@@ -177,11 +184,7 @@
 | `daad-phdgermany-programme-page` DAAD PhDGermany 项目说明页 | ⚠️ | HTTP 403 |
 | `daad-prime-postdoc` DAAD PRIME 博士后研究项目（德国） | ⚠️ | HTTP 403 |
 | `daad-scholarship-db` DAAD 奖学金数据库 | ⚠️ | HTTP 403 |
-| `dff-international-postdoc` DFF 国际博士后资助（丹麦独立研究基金） | ⚠️ | ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开） |
-| `dff-international-postdoc-grant` 丹麦 DFF 国际博士后资助 | ⚠️ | ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开） |
-| `dff-sapere-aude-research-leader` 丹麦独立研究基金（DFF）Sapere Aude：DFF-Research Leader 青年研究领袖资助 | ⚠️ | ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开） |
 | `diw-graduate-center-phd` DIW Berlin Graduate Center 博士项目（经济学，柏林） | ⚠️ | HTTP 403 |
-| `dlgs-dresden-leibniz-graduate-school` Dresden Leibniz Graduate School（DLGS）奖学金 | ⚠️ | ConnectionError（连接失败，可能限制境外访问） |
 | `dlr-graduate-program` DLR 博士研究生培训计划（DLR Graduate Program） | ⚠️ | HTTP 403 |
 | `doaks-fellowships` Dumbarton Oaks 拜占庭与古典研究初级研究员奖 | ⚠️ | HTTP 403 |
 | `dumbarton-oaks-mellon-landscape-fellowships` Dumbarton Oaks Mellon 园林与景观研究员奖学金 | ⚠️ | HTTP 403 |
@@ -197,32 +200,30 @@
 | `essex-government-scholarships` 埃塞克斯大学政府系博士奖学金页 | ⚠️ | SSLError（境外服务器访问受限或证书问题，浏览器中通常可打开） |
 | `essex-leverhulme-sustainable-transitions` 埃塞克斯大学 Leverhulme 可持续转型博士中心奖学金 | ⚠️ | SSLError（境外服务器访问受限或证书问题，浏览器中通常可打开） |
 | `essex-scholarships-index` 埃塞克斯大学研究生奖学金总入口 | ⚠️ | SSLError（境外服务器访问受限或证书问题，浏览器中通常可打开） |
-| `eth-ai-center-doctoral-fellowships` ETH AI Center Doctoral Fellowships | ⚠️ | HTTP 429 |
 | `eurofusion-engineering-grants` EUROfusion 工程资助（Engineering Grants） | ⚠️ | SSLError（境外服务器访问受限或证书问题，浏览器中通常可打开） |
-| `eutopia-cotutelle-programme-hub` EUTOPIA 联合培养（co-tutelle）博士项目总页 | ⚠️ | HTTP 503 |
 | `fau-imprs-sc` IMPRS-SC 突触与神经回路国际马普研究生院（FAU） | ⚠️ | ConnectionError（连接失败，可能限制境外访问） |
 | `fbk-international-phd` 布鲁诺·凯斯勒基金会（FBK）国际博士项目 | ⚠️ | HTTP 403 |
 | `federation-hdr-scholarships` Federation University 研究生（HDR）奖学金总页 | ⚠️ | HTTP 403 |
 | `ford-predoctoral-fellowship-sfsu` Ford Foundation Predoctoral Fellowship（经高校页面介绍） | ⚠️ | HTTP 403 → https://www.sfsu.edu/departments/fellowships |
-| `fr-polytech-cote-azur-csc` Polytech Côte d'Azur 中国学生 CSC 博士资助 | ⚠️ | HTTP 503 |
-| `fraunhofer-emft-phd` Fraunhofer EMFT 博士入口（微系统与传感器方向） | ⚠️ | ConnectionError（连接失败，可能限制境外访问） |
-| `fraunhofer-fhr-doctorate` Fraunhofer FHR 博士入口（Doctoral Degree at Fraunhofer FHR） | ⚠️ | ConnectionError（连接失败，可能限制境外访问） |
-| `fraunhofer-fokus-science-careers` 弗劳恩霍夫 FOKUS（柏林）科研与博士培养入口 | ⚠️ | ConnectionError（连接失败，可能限制境外访问） |
+| `fr-ens-lyon-csc` ENS de Lyon CSC 博士资助 | ⚠️ | HTTP 403 |
+| `fr-insa-lyon-utt-csc` INSA Lyon × UTT CSC 全额博士项目 | ⚠️ | HTTP 500 |
+| `fraunhofer-emft-phd` Fraunhofer EMFT 博士入口（微系统与传感器方向） | ⚠️ | ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开） |
+| `fraunhofer-fhr-doctorate` Fraunhofer FHR 博士入口（Doctoral Degree at Fraunhofer FHR） | ⚠️ | ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开） |
 | `fraunhofer-iee-jobs-theses-phd` Fraunhofer IEE · 博士论文与博士岗位招聘页 | ⚠️ | ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开） |
-| `fraunhofer-ilt-doctorate` 弗劳恩霍夫激光技术研究所（ILT）直接入职博士岗位 | ⚠️ | ConnectionError（连接失败，可能限制境外访问） |
+| `fraunhofer-ilt-doctorate` 弗劳恩霍夫激光技术研究所（ILT）直接入职博士岗位 | ⚠️ | ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开） |
 | `fraunhofer-individual-doctoral-projects` Fraunhofer 个人博士项目（Individual Doctoral Projects） | ⚠️ | HTTP 403 |
-| `fraunhofer-ipa-doing-a-phd` Fraunhofer IPA 生产技术研究所 Doing a PhD 页面 | ⚠️ | ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开） |
-| `fraunhofer-promovieren-guide` Fraunhofer《Promovieren mit Fraunhofer》博士说明（官方 PDF） | ⚠️ | ConnectionError（连接失败，可能限制境外访问） |
+| `fraunhofer-ipm-phd-program` 弗劳恩霍夫物理测量技术研究所（IPM）博士项目 | ⚠️ | ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开） |
+| `fraunhofer-itwm-careers-beginners` 弗劳恩霍夫工业数学研究所（ITWM）入门与博士岗位 | ⚠️ | ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开） |
+| `fraunhofer-promovieren-guide` Fraunhofer《Promovieren mit Fraunhofer》博士说明（官方 PDF） | ⚠️ | ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开） |
 | `fred-hutch-graduate-program` Fred Hutch 与华盛顿大学联合分子与细胞生物学博士项目 | ⚠️ | SSLError（境外服务器访问受限或证书问题，浏览器中通常可打开） |
 | `fredhutch-postdoc-programs` Fred Hutch 博士后项目总览 | ⚠️ | SSLError（境外服务器访问受限或证书问题，浏览器中通常可打开） |
-| `fsbi-phd-studentships` 英国与爱尔兰鱼类学会（FSBI）博士奖学金 | ⚠️ | ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开） |
 | `fwo` FWO（Research Foundation – Flanders） | ⚠️ | SSLError（境外服务器访问受限或证书问题，浏览器中通常可打开） |
 | `fwo-junior-postdoc` FWO 比利时初级博士后奖学金（Junior Postdoctoral） | ⚠️ | SSLError（境外服务器访问受限或证书问题，浏览器中通常可打开） |
 | `fwo-phd-fundamental` FWO 博士研究员奖学金（基础研究，佛兰德） | ⚠️ | SSLError（境外服务器访问受限或证书问题，浏览器中通常可打开） |
 | `fwo-senior-postdoc` FWO 比利时高级博士后奖学金（Senior Postdoctoral） | ⚠️ | SSLError（境外服务器访问受限或证书问题，浏览器中通常可打开） |
 | `g-evol-muenster-open-phd` G-Evol 开放博士岗位列表（明斯特大学） | ⚠️ | ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开） |
 | `gal-predoc-usc` 加利西亚大区预博士资助（含 USC） | ⚠️ | HTTP 500 |
-| `getty-predoc-postdoc-fellowships` Getty 基金会博士前与博后研究员（艺术史） | ⚠️ | HTTP 403 → https://www.getty.edu/projects/pre-and-postdoctoral-fellowships/ |
+| `grass-fellowship-mbl` Grass Fellowship（MBL 神经科学夏季研究基金） | ⚠️ | ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开） |
 | `gsas-harvard-natsci-support` 哈佛 GSAS 自然科学与工程博士资助保障 | ⚠️ | HTTP 403 |
 | `gsi-hgs-hire-graduate-school` GSI 亥姆霍兹重离子研究中心 HGS-HIRe for FAIR 研究生院 | ⚠️ | HTTP 503 → https://hgs-hire.de/ |
 | `gurdon-wellcome-masters-phd` Gurdon Institute（剑桥）Wellcome Masters+PhD 发育生物学项目 | ⚠️ | HTTP 403 |
@@ -231,92 +232,81 @@
 | `harvard-gsas-phd-financial-aid-page` Harvard GSAS 博士资助页 | ⚠️ | HTTP 403 |
 | `harvard-gsas-phd-funding-news` Harvard GSAS 博士资助扩展公告 | ⚠️ | HTTP 403 |
 | `helsinki-doctoral-researcher-positions` 赫尔辛基大学博士生院统一资助的博士研究员职位 | ⚠️ | ConnectionError（连接失败，可能限制境外访问） |
-| `hkust-cfp-postdoc` 香港科技大学基本物理中心博士后 | ⚠️ | ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开） |
-| `hkust-cse-early-recruiting` HKUST 计算机科学与工程系研究生早期招募 | ⚠️ | ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开） |
-| `hkust-econ-phd-2026-27` HKUST 经济学哲学博士（MPhil/PhD in Economics）项目页 | ⚠️ | ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开） |
-| `hkust-fytgs-fees` 科大研究生院 学费与奖学金页 | ⚠️ | ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开） |
-| `hkust-hkpfs` HKUST 香港博士学位奖学金计划（HKPFS）入口 | ⚠️ | ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开） |
-| `hkust-ias-cfp-postdoc` HKUST 基础物理中心（CFP）博士后岗位 | ⚠️ | ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开） |
-| `hkust-marine-environmental-science-phd` 香港科技大学海洋环境科学 MPhil/PhD 项目（海洋科学系） | ⚠️ | ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开） |
-| `hkust-math-pg-funding` HKUST 数学系博士研究生资助说明 | ⚠️ | ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开） |
-| `hkust-octad-lab-recruiting` OCTAD 实验室 · 香港科技大学 · 机械与航空工程 博士招生 | ⚠️ | ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开） |
-| `hkust-pgs` HKUST 研究生奖学金（Postgraduate Studentship） | ⚠️ | ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开） |
-| `hkust-physics-scholarship` HKUST 物理学系研究生奖学金与奖项页 | ⚠️ | ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开） |
-| `hkust-physics-scholarships` 香港科技大学物理系研究生奖学金与奖项 | ⚠️ | ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开） |
-| `hkust-physics-summer-camp` 香港科技大学物理系夏令营与博士入学通道 | ⚠️ | ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开） |
-| `hkust-ppol-phd` HKUST 公共政策博士项目页 | ⚠️ | ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开） |
-| `hkust-redbird` 港科大入学奖学金（RedBird PhD Award 等） | ⚠️ | ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开） |
-| `hkust-science-rpg` HKUST 理学院研究型博士（RPG）入学页 | ⚠️ | ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开） |
-| `hkust-seng-scholarships` 科大工学院 研究生奖学金、助学金与奖项 | ⚠️ | ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开） |
-| `hkust-sqml-opportunities` HKUST SQML 实验室（自旋量子材料）· 博士/博后招聘 | ⚠️ | ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开） |
-| `huji-csc-scholarship` 希伯来大学 CSC–HUJI 联合奖学金（中国籍博士/博后） | ⚠️ | ConnectionError（连接失败，可能限制境外访问） |
-| `huji-doctoral-research` 希伯来大学国际办公室：博士研究 | ⚠️ | ConnectionError（连接失败，可能限制境外访问） |
+| `herbert-miami-marketing-phd` University of Miami Herbert 商学院营销学博士 | ⚠️ | HTTP 403 |
+| `huji-csc-scholarship` 希伯来大学 CSC–HUJI 联合奖学金（中国籍博士/博后） | ⚠️ | ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开） |
+| `huji-funding-opportunities` 希伯来大学国际生资助机会汇总 | ⚠️ | ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开） |
 | `huji-mandel-scholarships-page` 希伯来大学 Mandel 学院奖学金与资助页 | ⚠️ | HTTP 403 |
+| `huji-postdoc-fellowships-2027` 希伯来大学博士后奖学金（2027–28 学年，Scholarship Portal 申请） | ⚠️ | ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开） |
 | `icgeb-arturo-falaschi-fellowships` ICGEB Arturo Falaschi 博士/博后奖学金（生命科学，的里雅斯特/新德里/开普敦） | ⚠️ | HTTP 520 |
-| `icm-csic-inphinit-hosts` ICM-CSIC INPhINIT 博士候选人接收公告（巴塞罗那） | ⚠️ | ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开） |
-| `icm-csic-pif-phd-calls` ICM-CSIC（巴塞罗那海洋科学研究所）PIF 全额资助博士岗位 | ⚠️ | ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开） |
-| `icmat-severo-ochoa-fpi-past` ICMAT Severo Ochoa 博士研究奖学金（FPI，马德里） | ⚠️ | ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开） |
+| `icmat-severo-ochoa-fpi-past` ICMAT Severo Ochoa 博士研究奖学金（FPI，马德里） | ⚠️ | ReadTimeout（超时） |
 | `idrc-idra-doctoral-awards` IDRC 国际博士研究奖（Universities Canada） | ⚠️ | HTTP 403 |
-| `ieee-npss-graduate-scholarship` IEEE 核与等离子体科学学会（NPSS）研究生奖学金 | ⚠️ | ReadTimeout（超时） |
 | `ieee-photonics-graduate-scholarship` IEEE Photonics Society 研究生奖学金（Graduate Student Scholarship） | ⚠️ | HTTP 403 |
 | `ieee-photonics-gs-scholarship` IEEE Photonics Society 研究生奖学金（Graduate Student Scholarship） | ⚠️ | HTTP 403 |
 | `ieee-vis-positions` IEEE VIS Open Positions 邮件列表 | ⚠️ | ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开） |
 | `ifom-cancer-biology-phd` IFOM 癌症生物学博士项目（米兰） | ⚠️ | SSLError（境外服务器访问受限或证书问题，浏览器中通常可打开） |
+| `iit-cognitive-architecture-openings` IIT 协作技术认知架构实验室招聘页 | ⚠️ | ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开） |
+| `iitb-ipdf-postdoc` IIT Bombay 博士后研究员（IPDF） | ⚠️ | ConnectionError（连接失败，可能限制境外访问） |
 | `iitkgp-rolling-phd` IIT Kharagpur 滚动制博士招生 | ⚠️ | ConnectionError（连接失败，可能限制境外访问） |
 | `iium-ummatic-phd` IIUM Postgraduate Ummatic 博士奖学金（2026） | ⚠️ | ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开） |
 | `imprs-ml` IMPRS-ML 分子生命科学国际研究生院（慕尼黑） | ⚠️ | HTTP 403 |
 | `imprs-neuro-goettingen` IMPRS Neurosciences（哥廷根） | ⚠️ | HTTP 403 |
 | `imprs-qdc-dresden` IMPRS Quantum Dynamics and Control（德累斯顿） | ⚠️ | HTTP 403 |
-| `infoclio-jobs` infoclio.ch 瑞士人文社科招聘板 | ⚠️ | ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开） |
 | `innovation-fund-denmark-industrial-phd` Innovation Fund Denmark 工业博士（Industrial PhD） | ⚠️ | HTTP 454 |
 | `institut-curie-ic-phd` 居里研究所国际博士项目 IC-PhD（巴黎） | ⚠️ | ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开） |
 | `ip-paris-csc-joint` IP Paris 与 CSC 联合博士资助项目 | ⚠️ | HTTP 403 → https://www.ip-paris.fr/en/education/useful-information/international/cooperation-china |
-| `iza-jobs-portal` IZA 劳动经济研究所招聘平台 | ⚠️ | ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开） |
-| `jrfs-2026-27-flyer-hkust` RGC 初级研究学者计划（JRFS）2026-27 单张 | ⚠️ | ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开） |
+| `jhu-xdbio-phd-2026` 约翰霍普金斯大学 XDBio 跨学科生物博士项目（2026 年 9 月入学要求） | ⚠️ | ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开） |
+| `jobindex-research-search` Jobindex 科研岗位搜索（丹麦） | ⚠️ | HTTP 429 |
 | `jsmc-jena` 耶拿微生物通讯研究生院（JSMC） | ⚠️ | HTTP 403 |
+| `kaist-coe-phd-stipend` KAIST 工学院博士学费减免与生活费说明 | ⚠️ | ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开） |
 | `kas-auslaender-promotion` 康拉德·阿登纳基金会（KAS）外国博士生奖学金（2026 指南） | ⚠️ | HTTP 403 |
 | `kavli-ipmu-postdoc` Kavli IPMU 博士后研究员（PD 计划） | ⚠️ | HTTP 403 |
 | `kempner-research-fellowship` Kempner Research Fellowship（哈佛 Kempner 研究所） | ⚠️ | HTTP 403 |
-| `kit-doctoral-programs` 卡尔斯鲁厄理工学院（KIT）博士项目总入口 | ⚠️ | ReadTimeout（超时） |
 | `koc-gsb-phd-business` 科奇大学商学院博士项目 | ⚠️ | HTTP 403 |
 | `koc-gsse-financial-aid` 科奇大学理工研究生院奖学金与资助 | ⚠️ | HTTP 403 |
 | `ksu-postdoc` KSU 沙特国王大学全职博士后 | ⚠️ | HTTP 403 |
 | `lanl-postdoc-eligibility-appointments` Los Alamos National Laboratory 博士后项目 · 资格与聘任说明 | ⚠️ | HTTP 403 |
+| `lbl-als-collaborative-postdoc` LBNL ALS 合作博士后奖学金（Advanced Light Source） | ⚠️ | HTTP 403 |
 | `lebesgue-math-phd-grants` Henri Lebesgue 数学中心博士资助（雷恩、南特、布雷斯特等实验室） | ⚠️ | ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开） |
 | `leibniz-graduate-schools-rig` 莱布尼茨研究生院（Leibniz Graduate Schools）奖学金 | ⚠️ | HTTP 403 |
-| `leibniz-hki-ilrs` 莱布尼茨 HKI 国际研究生项目（ILRS，耶拿） | ⚠️ | ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开） |
 | `leibniz-individual-doctoral-projects` Leibniz 个人博士项目（Individual Doctoral Projects） | ⚠️ | HTTP 403 |
 | `luce-acls-china-studies` Luce/ACLS 中国研究项目奖学金 | ⚠️ | HTTP 403 |
-| `mba-plymouth-phd-opportunities` 普利茅斯海洋生物协会（MBA）博士机会页 | ⚠️ | ConnectionError（连接失败，可能限制境外访问） |
+| `maastricht-csc-paused` 马斯特里赫特大学 CSC 博士奖学金页 | ⚠️ | ReadTimeout（超时） |
 | `mbl-whitman-fellowship` 海洋生物实验室（MBL）Whitman 中心研究员计划 | ⚠️ | HTTP 403 |
 | `miami-first-year-biomedical` 迈阿密大学米勒医学院博士第一年项目（生物医学科学）资助 | ⚠️ | HTTP 403 |
+| `miami-um-fellowship` 迈阿密大学 UM Fellowship（研究生院） | ⚠️ | HTTP 403 → https://www.grad.miami.edu/about/costs-fellowships-and-other-funding/fellowships,-financial-aid,-and-other-funding-opportunities/graduate-school-fellowships-and-scholarships/um-fellowship/index.html |
 | `middlesex-senss-studentships` ESRC SENSS 博士奖学金（埃塞克斯大学牵头的社会科学 DTP） | ⚠️ | SSLError（境外服务器访问受限或证书问题，浏览器中通常可打开） |
+| `mit-biological-engineering-phd` MIT 生物工程博士 | ⚠️ | HTTP 403 |
 | `mit-fellowship-stipend-ay2027` MIT 研究生 Fellowship 标准月薪（AY2027，2026-27 学年） | ⚠️ | HTTP 403 |
+| `mit-microbiology-phd` MIT 微生物学博士 | ⚠️ | HTTP 403 |
+| `mit-sloan-phd-program` MIT 斯隆管理学院博士项目（研究生教育办公室入口） | ⚠️ | HTTP 403 |
+| `mlai-idiap-calinon-openings` Sylvain Calinon 团队 · Idiap · 机器人学习博士招生页 | ⚠️ | HTTP 403 |
 | `mount-sinai-icahn-phd-intl` 西奈山伊坎医学院国际学生资助页（生物医学科学与神经科学博士） | ⚠️ | HTTP 403 |
-| `mpi-cbg-jobs-feed` MPI-CBG 德累斯顿官方招聘信息流（博士与博后） | ⚠️ | ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开） |
-| `mpi-cbg-phd-program` MPI-CBG 博士项目入口（德累斯顿） | ⚠️ | ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开） |
 | `mpi-susmat-admission` 马普可持续材料研究所（MPI-SusMat）博士招生页 | ⚠️ | SSLError（境外服务器访问受限或证书问题，浏览器中通常可打开） |
+| `mrc-impact-midlands-dtp` MRC AIM 博士培训项目（伯明翰/莱斯特/诺丁汉） | ⚠️ | ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开） |
 | `munich-aerospace-doctoral-scholarships` Munich Aerospace 博士奖学金（TUM 与慕尼黑联邦国防军大学） | ⚠️ | HTTP 403 |
-| `nantes-universite-doctoral-funding` 南特大学博士资助与合同 | ⚠️ | ConnectionError（连接失败，可能限制境外访问） |
 | `nber-fellowship-calls` NBER 博士后与研究生奖学金征集页 | ⚠️ | HTTP 403 → https://www.nber.org/career-resources/calls-fellowship-applications |
 | `nber-postdoc-wealth-inequality` NBER 财富与收入不平等博士后 | ⚠️ | HTTP 403 |
 | `nber-predoc-postings` NBER 非 NBER 岗位 Pre-doc / RA 公告 | ⚠️ | HTTP 403 → https://www.nber.org/jobs/nonnberjobs.html |
 | `ncku-studyintaiwan-scholarship-434` 成功大学（NCKU）国际博士生奖学金（Study in Taiwan 页） | ⚠️ | HTTP 526 |
 | `ncu-studyintaiwan-scholarship-29` 中央大学博士奖学金（Study in Taiwan 页） | ⚠️ | HTTP 526 |
-| `ndseg-fellowship` NDSEG Fellowship（美国国防部） | ⚠️ | SSLError（境外服务器访问受限或证书问题，浏览器中通常可打开） |
+| `ndseg-fellowship` NDSEG Fellowship（美国国防部） | ⚠️ | ConnectionError（连接失败，可能限制境外访问） |
 | `nextstep-esrf-ill-cofund` NEXTSTEP 博士项目（ESRF 与 ILL，MSCA COFUND） | ⚠️ | HTTP 403 → https://www.esrf.fr/home/UsersAndScience/the-phd-programme-at-the-esrf/nextstep.html |
 | `nl-tudelft-radiation-science-vacancies` 代尔夫特理工大学辐射科学与技术系职位（博士雇员） | ⚠️ | HTTP 403 → https://www.tudelft.nl/tnw/over-faculteit/afdelingen/radiation-science-technology/about-us/vacancies |
+| `nord-university-phd-business` Nord 大学商学院博士项目（挪威） | ⚠️ | HTTP 403 |
 | `nrc-canada-postdoc` 加拿大国家研究理事会（NRC）Luise and Gerhard Herzberg 博士后奖学金 | ⚠️ | HTTP 403 |
 | `nrc-research-associateship` NRC Research Associateship Programs（联邦实验室博士后） | ⚠️ | HTTP 403 |
 | `nsf-grfp` NSF GRFP（仅作提醒） | ⚠️ | ConnectionError（连接失败，可能限制境外访问） |
 | `nwo-rubicon-2026` NWO Rubicon 博后流动资助（荷兰，NWO 官方项目页） | ⚠️ | HTTP 403 |
+| `oeaw-apart-gsk` ÖAW APART-GSK（奥地利科学院·人文社科博后） | ⚠️ | HTTP 403 → https://www.oeaw.ac.at/en/stipendien/fellowships/apart-gsk |
+| `oeaw-apart-mint` ÖAW APART-MINT（奥地利科学院·数理/自然/工程/医学早期博后） | ⚠️ | HTTP 403 → https://www.oeaw.ac.at/en/stipendien/fellowships/apart-mint |
+| `oeaw-doc-fellowship` ÖAW DOC 博士奖学金（奥地利科学院） | ⚠️ | HTTP 403 → https://www.oeaw.ac.at/en/stipendien/fellowships/doc |
+| `oeaw-post-doctrack` 奥地利科学院 Post-DocTrack | ⚠️ | HTTP 403 → https://www.oeaw.ac.at/en/stipendien/fellowships/post-doctrack |
 | `ohio-state-ece-funding` Ohio State ECE 博士资助 | ⚠️ | HTTP 403 |
 | `oxford-gresearch-scholarship` G-Research 研究生奖学金（牛津数学所） | ⚠️ | HTTP 403 |
-| `paris-region-phd` Paris Region PhD 大巴黎地区产学合作博士资助 | ⚠️ | HTTP 403 |
+| `penn-gse-phd-funding` 宾夕法尼亚大学教育学院博士资助 | ⚠️ | HTTP 403 |
 | `penn-state-philosophy-phd-funding` Penn State 哲学系博士资助与支持 | ⚠️ | HTTP 403 |
 | `penn-state-political-science-funding` 宾州州立大学政治学系资助 | ⚠️ | HTTP 403 |
-| `physics-utah-phd-appguide` 犹他大学物理系博士申请指南（资助条款） | ⚠️ | ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开） |
-| `polito-dottorato-42-second-session` 都灵理工大学第 42 周期博士招生第二批次 | ⚠️ | ConnectionError（连接失败，可能限制境外访问） |
+| `pitt-civil-transport-gra` 匹兹堡大学 Pitts 实验室交通/土木研究生助研岗 | ⚠️ | HTTP 503 |
 | `polyu-yi-zhang-group` PolyU 张毅课题组 · 博士、MPhil 与博后招生 | ⚠️ | HTTP 403 |
 | `porsche-industrial-doctorate` 保时捷博士项目（Doktorarbeit bei Porsche） | ⚠️ | HTTP 403 |
 | `psa-uk-opportunities` 英国政治研究协会（PSA）机会页 | ⚠️ | HTTP 520 |
@@ -327,49 +317,55 @@
 | `psi-lnq-open-positions` PSI 量子纳米科学组（LNQ）岗位 | ⚠️ | HTTP 403 |
 | `psi-phds-careercenter` 瑞士保罗谢尔研究所 PSI 博士与博后页 | ⚠️ | HTTP 403 → https://www.psi.ch/en/hr/job-opportunities |
 | `psi-sinq-open-positions` PSI SINQ 中子源博士岗位 | ⚠️ | HTTP 403 |
-| `research-in-bavaria-phd-programmes` Research in Bavaria · 结构化博士项目（英文授课） | ⚠️ | HTTP 500 |
+| `psl-math-doctoral-contracts` PSL 数学与应用研究生项目博士合同（2026 批次） | ⚠️ | ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开） |
+| `purdue-usmart-positions` 普渡大学 uSMART 研究中心在招博士岗 | ⚠️ | ReadTimeout（超时） |
 | `research-in-germany-phd-portals` Research in Germany 博士岗位招聘门户汇总 | ⚠️ | HTTP 403 |
+| `rice-ece-phd-funding` Rice 大学 ECE 博士资助政策 | ⚠️ | HTTP 406 |
+| `riken-aip-student-recruitment` 理研先进智能项目（RIKEN AIP）海外学生招收 | ⚠️ | HTTP 503 |
 | `riken-chromdyna-recruitment` RIKEN 化学动力学研究组招聘页 | ⚠️ | ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开） |
 | `riken-rqc-career-opportunities` 理研（RIKEN）量子计算中心招聘页（含 IPA 国际项目） | ⚠️ | ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开） |
-| `rki-berlin-global-health-phd` 柏林全球卫生博士项目（RKI，英文授课，每年约 15 人） | ⚠️ | ReadTimeout（超时） |
-| `rwth-medit-phd` 亚琛工大医学技术教席博士（研究助理）岗位 | ⚠️ | ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开） |
-| `sainsbury-swc-vacancies` Sainsbury Wellcome Centre 职位空缺页（UCL） | ⚠️ | ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开） |
+| `rki-berlin-global-health-phd` 柏林全球卫生博士项目（RKI，英文授课，每年约 15 人） | ⚠️ | HTTP 403 |
 | `schlumberger-faculty-future` Schlumberger Foundation Faculty for the Future（女性 STEM 博士奖学金） | ⚠️ | ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开） |
-| `schmidt-ai-in-science-toronto` Schmidt AI in Science 博后奖学金（多伦多大学站） | ⚠️ | ReadTimeout（超时） |
 | `science-careers` Science Careers | ⚠️ | HTTP 403 |
 | `scripps-research-phd` Scripps Research 研究生院博士资助 | ⚠️ | SSLError（境外服务器访问受限或证书问题，浏览器中通常可打开） |
+| `sedarc-sussex-esrc-2027` SEDarc (ESRC) PhD 奖学金 · 萨塞克斯大学 · 2027 入学 | ⚠️ | ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开） |
 | `serbia-world-in-serbia-scholarship` 塞尔维亚政府奖学金 World in Serbia | ⚠️ | ReadTimeout（超时） |
 | `sgbm-freiburg` 弗赖堡 Spemann 生物与医学研究生院（SGBM） | ⚠️ | HTTP 403 |
+| `siegen-hyt-young-academy` 锡根大学 HYT Young Academy 博士奖学金征集 | ⚠️ | ConnectionError（连接失败，可能限制境外访问） |
 | `sk-nsp-scholarships` 斯洛伐克国家奖学金计划（NSP，博士/研究） | ⚠️ | HTTP 403 |
 | `soas-teaching-scholarships` SOAS 教学奖学金（博士） | ⚠️ | HTTP 403 |
+| `study-in-india-portal` Study in India 外国学生统一门户（含奖学金入口） | ⚠️ | SSLError（境外服务器访问受限或证书问题，浏览器中通常可打开） |
+| `sussex-phd-funding-browse` 苏塞克斯大学 PhD 资助浏览页 | ⚠️ | ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开） |
+| `tcd-irish-hci-mailing-list` 爱尔兰 HCI 邮件列表（TCD SIGCHI 分部） | ⚠️ | ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开） |
 | `tml-tuebingen-jobs` 图宾根大学机器学习理论组（TML）职位页 | ⚠️ | ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开） |
-| `tobb-etu-full-scholarship` TOBB 经济与技术大学（ETÜ）研究生全额奖学金 | ⚠️ | SSLError（境外服务器访问受限或证书问题，浏览器中通常可打开） |
-| `tohoku-cijs-eajs-fellowship` 东北大学 JF-CIJS-EAJS 日本研究博士生奖学金 | ⚠️ | SSLError（境外服务器访问受限或证书问题，浏览器中通常可打开） |
+| `toronto-epic-doctoral-awards` 多伦多大学 EPIC 传染病与大流行博士奖 | ⚠️ | HTTP 403 |
 | `tudelft-bk-phd-vacatures` TU Delft 建筑与建成环境学院博士职位 | ⚠️ | HTTP 403 → https://www.tudelft.nl/bk/over-faculteit/afdelingen/architectural-engineering-and-technology/onderzoek/phd-vacatures |
 | `tudelft-cheme-careers` 代尔夫特理工大学（TU Delft）化工系博士岗位页 | ⚠️ | HTTP 403 → https://www.tudelft.nl/tnw/over-faculteit/afdelingen/chemical-engineering/career-at-cheme |
 | `tudelft-flexechem-phd` FlexEChem 博士岗位（TU Delft 化工系 / e-Refinery） | ⚠️ | HTTP 403 |
-| `ua-grad-college-ga-benefits` 亚利桑那大学研究生院助教/助研（GA）福利 | ⚠️ | HTTP 502 → https://grad.arizona.edu/gaships/ |
 | `ub-csc-phd` 巴塞罗那大学 CSC 博士项目 | ⚠️ | HTTP 403 → https://web.ub.edu/ca/web/beques-doctorat |
 | `uea-csc` 东英吉利大学 CSC 博士奖学金 | ⚠️ | HTTP 405 |
 | `uea-phd-funding-deadlines-2027` 东英吉利大学（UEA）博士资助截止日期总表 | ⚠️ | HTTP 405 |
 | `uea-senss-studentships` 东英吉利 SENSS 学生主导 ESRC 博士奖学金 | ⚠️ | HTTP 405 |
 | `uiuc-geography-gis-graduate-funding` 伊利诺伊大学厄巴纳-香槟分校 地理与GIS系研究生资助页 | ⚠️ | HTTP 403 |
 | `uiuc-polsci-graduate-faq` UIUC 政治学博士招生 FAQ（五年资助） | ⚠️ | HTTP 403 |
-| `ukp-lab-darmstadt-jobs-index` UKP Lab (TU Darmstadt) 官方岗位总页 · NLP 博士/博后 | ⚠️ | ConnectionError（连接失败，可能限制境外访问） |
 | `ulb-geometry-phd-funding` 布鲁塞尔自由大学（ULB）几何组博士资助说明 | ⚠️ | ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开） |
 | `ulb-uni-international-phd` ULB 神经科学研究所（UNI）国际博士项目 | ⚠️ | ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开） |
 | `unam-pbep-posgrado-2026-1` UNAM 研究生奖学金 PBEP 招生条款（硕博） | ⚠️ | SSLError（境外服务器访问受限或证书问题，浏览器中通常可打开） |
-| `unibo-42-ciclo-programmes` 博洛尼亚大学第 42 周期博士项目（数据科学与计算等） | ⚠️ | ConnectionError（连接失败，可能限制境外访问） |
-| `unibo-csc-call-2026-27` 博洛尼亚大学 CSC 博士征集公告（2026–27） | ⚠️ | ConnectionError（连接失败，可能限制境外访问） |
-| `unist-grad-admissions` UNIST 蔚山科技院研究生招生 | ⚠️ | ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开） |
-| `univpm-phd-xlii` 马尔凯理工大学（UNIVPM）XLII 周期博士公告 | ⚠️ | ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开） |
-| `upec-ed-cs-cd-procedure-2026` 巴黎东部大学 ED CS 博士合同申请流程（2026） | ⚠️ | ReadTimeout（超时） |
-| `us-brown-cs-phd` Brown CS 博士资助 | ⚠️ | ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开） |
+| `unibo-42-ciclo-programmes` 博洛尼亚大学第 42 周期博士项目（数据科学与计算等） | ⚠️ | ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开） |
+| `unibo-csc-call-2026-27` 博洛尼亚大学 CSC 博士征集公告（2026–27） | ⚠️ | ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开） |
+| `unibo-csc-joint-phd` 博洛尼亚大学 CSC 联合博士选拔页 | ⚠️ | HTTP 503 → https://www.unibo.it/en/study/phd-professional-masters-specialisation-schools-and-other-programmes/phd/information-enrolling-phd-programme/phd-programmes-in-collaboration-with-china-scholarship-council |
+| `unibo-industrial-chemistry-2026-27` 博洛尼亚大学工业化学博士（第 42 期 2026-27） | ⚠️ | ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开） |
+| `unibo-physics-phd-2026` 博洛尼亚大学物理博士（2026–2027，INFN 合作） | ⚠️ | ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开） |
+| `univpm-phd-xlii` 马尔凯理工大学（UNIVPM）XLII 周期博士公告 | ⚠️ | ReadTimeout（超时） |
+| `univr-dottorati-xlii` 维罗纳大学（Univr）博士招生门户（XLII 周期） | ⚠️ | HTTP 503 |
+| `uoft-utias-funding-2026-27` 多伦多大学航空航天研究所（UTIAS）2026-27 博士资助 | ⚠️ | ReadTimeout（超时） |
 | `us-buffalo-engineering-paid-assistantships` 布法罗大学工学院带薪助理（Paid Assistantships） | ⚠️ | HTTP 403 |
 | `us-cs-osu-cse-graduate-associateship` 俄亥俄州立大学 CSE 博士研究/教学助理资助 | ⚠️ | HTTP 403 |
 | `us-umich-presidents-postdoc` 密歇根大学总统博士后项目 | ⚠️ | HTTP 403 |
+| `utoronto-factor-inwentash-sw-phd-funding` 多伦多大学 Factor-Inwentash 社会工作学院博士资助 | ⚠️ | ReadTimeout（超时） |
 | `vuw-csc-scholarship-scheme` 惠灵顿维多利亚大学 · 国家留学基金委（CSC）联合奖学金 | ⚠️ | HTTP 403 |
 | `vuw-wellington-doctoral-scholarship` 惠灵顿维多利亚大学博士奖学金 | ⚠️ | HTTP 403 |
+| `weizmann-merbl-lab-recruiting` Merbl 课题组 · 魏茨曼研究所 · 免疫学 招生 | ⚠️ | ConnectTimeout（境外服务器访问受限或证书问题，浏览器中通常可打开） |
 
 ## 发生跳转的链接（可考虑更新为最终地址）
 
@@ -378,8 +374,9 @@
 | `mpg-jobboard` | HTTP 200 → https://www.mpg.de/jobboard |
 | `helmholtz-jobs` | HTTP 200 → https://www.helmholtz.de/en/career |
 | `daad-china` | HTTP 200 → https://www.daad.org.cn/zh/ |
-| `gks` | HTTP 200 → https://www.studyinkorea.go.kr/ko/main.do;jsessionid=NW5pLWNuTE77W2Bm4Eru7pYcnYq7lAFF0KzQoTOU.studyinkorea10 |
+| `gks` | HTTP 200 → https://www.studyinkorea.go.kr/ko/main.do;jsessionid=7lzlBn3BiP4Ij-WQFe_UAvCfn81aVFjiUd0n7BHa.studyinkorea10 |
 | `rhodes` | HTTP 200 → https://www.rhodeshouse.ox.ac.uk/scholarships/applications/china/ |
+| `hkust-pgs` | HTTP 200 → https://fytgs.hkust.edu.hk/admissions/Admissions-to-Hong-Kong-Campus/submitting-an-application/scholarships-and-fees |
 | `hkbu-pg-scholarships` | HTTP 200 → https://gs.hkbu.edu.hk/fees-scholarships-and-financial-aid/other-funding-and-scholarship |
 | `eduhk-phd` | HTTP 200 → https://gs.eduhk.hk/prospective/rpg/scholarship-and-financial-assistance/ |
 | `cryolist` | HTTP 200 → https://lists.cryolist.org/mailman/listinfo/cryolist |
@@ -398,6 +395,7 @@
 | `sissa-phd` | HTTP 200 → https://www.sissa.it/en/job-opportunities/ammissione-corsi-phd-sissa-lanno-accademico-202627-admission-sissa-phd-courses |
 | `champalimaud-indp` | HTTP 200 → https://fchampalimaud.org/education-art-science/research |
 | `sutd-pgf` | HTTP 200 → https://www.sutd.edu.sg/admissions/graduate/scholarship/sutd-graduate-fellowships-scholarships/ |
+| `unist-grad-admissions` | HTTP 200 → https://admg-intl.unist.ac.kr/admg-eng/admission/graduate-admissions.do |
 | `usyd-rtp-international` | HTTP 200 → https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html |
 | `ibm-academic-awards-phd` | HTTP 200 → https://research.ibm.com/labs/yorktown-heights/ibm-academic-awards-program |
 | `aisg-phd-fellowship` | HTTP 200 → https://aisingapore.org/research/phd-fellowship-programme/ |
@@ -422,6 +420,7 @@
 | `ubc-pharmsci-funding-awards` | HTTP 200 → https://pharmsci.ubc.ca/programs/msc-phd-degrees/tuition-funding-and-awards |
 | `utoronto-pharmacy-funding-policy` | HTTP 200 → https://www.pharmacy.utoronto.ca/sites/default/files/2024-07/PHM%20Graduate%20Student%20Financial%20Support%20Policy%20-%20Sept%202024_0.pdf |
 | `miccai-job-board` | HTTP 200 → https://miccai.org/job-board/ |
+| `cyber-valley-jobs` | HTTP 200 → https://cyber-valley.de/career/ |
 | `hku-airlab-open-positions` | HTTP 200 → https://airlab.hku.hk/open-positions/ |
 | `epfl-cvlab-positions` | HTTP 200 → https://www.epfl.ch/labs/cvlab/employment/ |
 | `aag-student-opportunities` | HTTP 200 → https://www.aag.org/studentopportunities/ |
@@ -485,6 +484,7 @@
 | `eiffel-france-excellence-campusfrance` | HTTP 200 → https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-program |
 | `uk-liverpool-pgr-scholarships` | HTTP 200 → https://www.liverpool.ac.uk/study/fees-and-funding/scholarships-and-bursaries/postgraduate-researchers/ |
 | `uk-newcastle-pgr-funding` | HTTP 200 → https://www.ncl.ac.uk/postgraduate-research/fees-and-funding/ |
+| `research-in-bavaria-phd-programmes` | HTTP 200 → https://www.research-in-bavaria.de/fileadmin-research/user_upload/Research_in_Bavaria/PDFs/PhD_Programs_in_English.pdf |
 | `studyinholland-phd-info` | HTTP 200 → https://www.studyinnl.org/dutch-education/phd |
 | `sheffield-fully-funded-epsrc-phds` | HTTP 200 → https://sheffield.ac.uk/postgraduate/phd/scholarships/science-engineering |
 | `sutd-istd-phd-opportunities` | HTTP 200 → https://www.sutd.edu.sg/programme-listing/istd-phd-programme |
@@ -537,7 +537,6 @@
 | `uoregon-lundquist-phd-funding` | HTTP 200 → https://business.uoregon.edu/programs/phd/apply/tuition-financing |
 | `clemson-graduate-finance` | HTTP 200 → https://www.clemson.edu/admissions/graduate-admissions/cost-and-aid.html |
 | `uga-graduate-funding` | HTTP 200 → https://grad.uga.edu/funding/ |
-| `miami-um-fellowship` | HTTP 200 → https://www.grad.miami.edu/about/costs-fellowships-and-other-funding/fellowships,-financial-aid,-and-other-funding-opportunities/graduate-school-fellowships-and-scholarships/um-fellowship/index.html |
 | `unl-future-phd-students` | HTTP 200 → https://business.unl.edu/graduate-programs/phd-programs/phd-economics/ |
 | `drexel-lebow-phd-funding` | HTTP 200 → https://www.lebow.drexel.edu/admissions/doctorate/phd-admissions/assistantships-and-financial-aid |
 | `es-upm-programa-propio-talento-2026` | HTTP 200 → https://www.upm.es/investigacion/el-programa-propio-de-financiacion-como-estrategia-cientifica |
@@ -568,7 +567,6 @@
 | `meduni-open-phd` | HTTP 200 → https://oc10.meduniwien.ac.at/open-phd-positions |
 | `hbku-scholarship-policy-pdf` | HTTP 200 → https://www.hbku.edu.qa/en/scholarship |
 | `nyuad-global-phd-electrical-engineering` | HTTP 200 → https://nyuad.nyu.edu/en/academics/graduate-and-phd/phd-programs/global-phd-student-fellowship-in-electrical-engineering.html |
-| `weizmann-merbl-lab-recruiting` | HTTP 200 → https://www.weizmann.ac.il/immunology/merbl/join-us |
 | `oxford-law-clarendon-scholarships` | HTTP 200 → https://www.law.ox.ac.uk/admissions/scholarships-index/other-sources-funding-index/clarendon-scholarships |
 | `research-ireland-placement` | HTTP 200 → https://www.researchireland.ie/funding/enterprise-fellowships/ |
 | `eit-digital-industrial-phd` | HTTP 200 → https://www.eit.europa.eu/our-activities/opportunities/eit-digital-call-phd-students-and-partners |
@@ -584,7 +582,7 @@
 | `tigp-biodiv-taiwan` | HTTP 200 → https://tigp-biodiv.biodiv.tw/index.php/2019-admission-information/ |
 | `cambridge-creates-nerc-dla-funding` | HTTP 200 → https://nercdtp.esc.cam.ac.uk/prospective-students/funding-information-updated-2026-entry |
 | `sussex-ahrc-dla-stuart-hall` | HTTP 200 → https://archive.sussex.ac.uk/study/scholarships/1964-AHRC-Doctoral-Landscape-Award-Stuart-Hall-Foundation-Studentships |
-| `roehampton-leverhulme-doctoral` | HTTP 200 → https://www.roehampton.ac.uk/connected-waters/how-to-apply/ |
+| `roehampton-leverhulme-doctoral` | HTTP 200 → https://www.roehampton.ac.uk/connected-waters/ |
 | `utoronto-utm-university-fellowship` | HTTP 200 → https://www.utm.utoronto.ca/cps/graduate/chemistry/financial-support/scholarshipsfellowshipsawards/regular-university-toronto |
 | `nyu-shanghai-doctoral-fellowship` | HTTP 200 → https://shanghai.nyu.edu/page/neural-science-phd-program |
 | `rajan-lab-comp-neuro-join` | HTTP 200 → https://www.rajanlab.com/join-us |
@@ -653,6 +651,7 @@
 | `uts-research-degree-closing-dates` | HTTP 200 → https://www.uts.edu.au/for-students/admissions-entry/how-to-apply/masters-by-research-phd/application-closing-dates |
 | `canberra-research-scholarships` | HTTP 200 → https://www.canberra.edu.au/scholarships/?study-level=Higher+Degree+by+Research |
 | `bond-hdr-scholarships` | HTTP 200 → https://bond.edu.au/researchers/research-degrees/hdr-scholarships |
+| `leipzig-gsgas-daad` | HTTP 200 → https://www.sozphil.uni-leipzig.de/fileadmin/Fakult%c3%a4t_SozPhil/CfA_DAAD_Graduate_School_Scholarship_Programme_2025.pdf |
 | `giessen-gcsc-stipendien` | HTTP 200 → https://www.uni-giessen.de/login?came_from=/de/fbz/ggkgcsc/graduierten-programme/index/promotion/stipendien/ausschreibung |
 | `birmingham-csc-joint-phd` | HTTP 200 → https://www.birmingham.ac.uk/study/scholarships-funding/china-scholarship-council-university-of-birmingham-phd-scholarships |
 | `naples-federico-ii-csc-humanities` | HTTP 200 → https://www.dottoratostoria.unina.it/index.php/call-for-pre-selection-china-scholarship-council-csc-grant-2025/ |
@@ -709,7 +708,7 @@
 | `oxford-education-dphil` | HTTP 200 → https://www.education.ox.ac.uk/course/dphil/ |
 | `uab-csc-phd-opportunities` | HTTP 200 → https://www.uab.cat/web/mobility-international-exchange/international-support-service/phd-opportunities-at-the-uab-1345830338586.html |
 | `imprs-cim-muenster` | HTTP 200 → https://www.uni-muenster.de/CiM-IMPRS/application/ |
-| `unibo-csc-joint-phd` | HTTP 200 → https://www.unibo.it/en/study/phd-professional-masters-specialisation-schools-and-other-programmes/phd/phd-programmes-funded-by-the-china-scholarship-council |
+| `mpi-cbg-phd-program` | HTTP 200 → https://www.mpi-cbg.de/join-us/phd-program |
 | `simons-dissertation-math` | HTTP 200 → https://www.simonsfoundation.org/mathematics-physical-sciences/simons-dissertation-fellowship-in-mathematics/ |
 | `us-priv-brown-five-year-guarantee` | HTTP 200 → https://graduateschool.brown.edu/financing-support/funding-guarantee |
 | `us-priv-nyu-global-public-health-fellowship` | HTTP 200 → https://publichealth.nyu.edu/admissions/financial-aid |
@@ -735,14 +734,12 @@
 | `mit-aeroastro-funding` | HTTP 200 → https://aeroastro.mit.edu/education/funding/ |
 | `ntu-cee-phd-by-research` | HTTP 200 → https://www.ntu.edu.sg/admissions/graduate/programme/cee-PhD-programme-(by-research) |
 | `isae-supaero-doctoral-teams` | HTTP 200 → https://www.isae-supaero.fr/notre-offre-de-formations/formation-doctorale-isae-supaero/ |
-| `sedarc-sussex-esrc-2027` | HTTP 200 → https://archive.sussex.ac.uk/study/scholarships/1962-SEDarc-ESRC-PhD-scholarships-for-research-in-the-Social-Sciences |
 | `sedarc-royal-holloway-esrc` | HTTP 200 → https://www.royalholloway.ac.uk/studying-here/fees-and-funding/research-degrees/sources-of-funding/sedarc-student-led-studentships/ |
 | `senss-dtp-reading-esrc` | HTTP 200 → https://www.reading.ac.uk/doctoral-researcher-college/funding/phd-studentships/esrc-sedarc-dtp |
 | `scdtp-southampton-esrc` | HTTP 200 → https://www.southampton.ac.uk/study/fees-funding/scholarships/scdtp |
 | `asu-sanford-sociology-phd` | HTTP 200 → https://degrees.asu.edu/masters-phd/major/ASU00/LASOCPHD/sociology-phd |
 | `dfk-paris-doctoral-contracts` | HTTP 200 → https://www.dfk-paris.org/en/page/contracts-doctoral-candidates-3928.html |
 | `leiden-nwo-phd-humanities-archaeology` | HTTP 200 → https://www.universiteitleiden.nl/en/archaeology/graduate-school-archaeology/prospective-phd-candidates/nwo-call-phds-in-the-humanities |
-| `classics-l-mailing-list` | HTTP 200 → https://mcl.as.uky.edu/listservs |
 | `sheffield-philosophy-phd-funding` | HTTP 200 → https://sheffield.ac.uk/hpdh/postgraduate/phd-funding |
 | `frankfurt-school-doctoral` | HTTP 200 → https://www.frankfurt-school.de/en/study/doctoral |
 | `bis-phd-fellowship` | HTTP 200 → https://www.bis.org/about/careers/early-careers |
@@ -759,7 +756,6 @@
 | `ssf-research-institute-doctoral-fid26` | HTTP 200 → https://strategiska.se/wp-content/uploads/sites/2/fid26_en.pdf |
 | `au-csiro-topup-uow` | HTTP 200 → https://www.uow.edu.au/research/graduate-research/scholarships/items/csiro-top-up-scholarships.php |
 | `qmul-csc-projects` | HTTP 200 → https://www.qmul.ac.uk/maths/postgraduate/postgraduate-research/phd-projects/current-phd-projects/china-scholarship-council-projects/ |
-| `maastricht-csc-paused` | HTTP 200 → https://www.maastrichtuniversity.nl/um-china-team |
 | `polito-csc-phd` | HTTP 200 → https://www.polito.it/ateneo/un-ateneo-internazionale/il-politecnico-nel-mondo/china-center/polito-csc |
 | `uab-csc-agreement` | HTTP 200 → https://www.uab.cat/web/mobility-international-exchange/international-support-service/china-scholarship-council/csc-uab-1345830338586.html |
 | `cambridge-studentships-list` | HTTP 200 → https://www.cam.ac.uk/taxonomy/jobs-categories/studentships |
@@ -814,6 +810,7 @@
 | `lmu-csc-scholarship-program` | HTTP 200 → https://www.lmu.de/en/about-lmu/lmu-globally-connected/global-partnerships-and-networks/lmu-csc-scholarship-program/ |
 | `canada-postdoctoral-research-award` | HTTP 200 → https://nserc-crsng.canada.ca/en/funding-opportunity/canada-postdoctoral-research-award-program |
 | `us-pcm-uw-ess-funding` | HTTP 200 → https://ess.uw.edu/education/graduate-program/ |
+| `dff-sapere-aude-research-leader` | HTTP 200 → https://dff.dk/en/managing-your-grant/previous-calls-and-guidelines/previous-calls-and-guidelines/expired-instruments/2026/oktober/sapere-aude-dff-research-leader-e26/ |
 | `anu-jcsmr-taiyang-loong-phd` | HTTP 200 → https://jcsmr.anu.edu.au/study/scholarships/taiyang-and-loong-talo-phd-supplementary-scholarship |
 | `bifold-graduate-school-berlin` | HTTP 200 → https://www.bifold.berlin/education/graduate-school/admission |
 | `econ-princeton-phd-admissions` | HTTP 200 → https://economics.princeton.edu/graduate-program/ |
@@ -841,11 +838,15 @@
 | `ocb-jobs` | HTTP 200 → https://www.us-ocb.org/ |
 | `crick-phd-programme` | HTTP 200 → https://www.crick.ac.uk/careers-and-study/students/summer-students/phd-student-recruitment |
 | `tampere-ippe-epi-phd` | HTTP 200 → https://www.tuni.fi/en/tau/doctoral-programmes/international-doctoral-programme-epidemiology-and-public-health-ippe |
+| `cuhk-sph-research-postgrad` | HTTP 200 → https://sphpc.cuhk.edu.hk/rpg-programme/ |
+| `cuhk-phd-public-health-hkpfs` | HTTP 200 → https://sphpc.cuhk.edu.hk/phd-in-public-health-2025-26-hong-kong-phd-fellowship-scheme-hkpfs-open-for-application-2/?lang=zh |
 | `cambridge-dtp-mr` | HTTP 200 → https://www.medschl.cam.ac.uk/school-clinical-medicine-doctoral-training-programme |
 | `illinois-ischool-phd-assistantships` | HTTP 200 → https://ischool.illinois.edu/academics/graduate/phd-information-sciences/tuition-financial-support |
 | `indiana-luddy-funding` | HTTP 200 → https://luddy.iu.edu/cost-financial-aid/graduate-funding/index.html |
 | `mila-edi-scholarships` | HTTP 200 → https://mila.quebec/en/news/twenty-one-edi-scholarships-awarded-to-exceptional-researchers |
 | `schmidt-ai2050-early-career` | HTTP 200 → https://www.schmidtsciences.org/ai2050-early-career-fellows-2024/ |
+| `schmidt-ai-in-science-toronto` | HTTP 200 → https://brn.utoronto.ca |
+| `hkust-hkpfs` | HTTP 200 → https://fytgs.hkust.edu.hk/scholarships/hong-kong-phd-fellowship-scheme |
 | `sheffield-energy2050-phd` | HTTP 200 → https://sheffield.ac.uk/energy2050/study/phd-opportunities |
 | `toronto-chemeng-grad` | HTTP 200 → https://chem-eng.utoronto.ca/graduate-studies/ |
 | `oise-funded-phd-cohort` | HTTP 200 → https://www.oise.utoronto.ca/registrar-students/grad-funding |
@@ -856,6 +857,7 @@
 | `nl-rug-phd-vacancies` | HTTP 200 → https://www.rug.nl/cf/research/phd-programme/phd-vacancies |
 | `nl-euraxess-netherlands` | HTTP 200 → https://www.euraxess.nl:443/ |
 | `be-imec-phd` | HTTP 200 → https://www.imec-int.com/en/work-at-imec/job-opportunities/phd-at-imec |
+| `getty-predoc-postdoc-fellowships` | HTTP 200 → https://www.getty.edu/projects/pre-and-postdoctoral-fellowships/ |
 | `uottawa-phd-intl-research-scholarship` | HTTP 200 → https://www.uottawa.ca/study/graduate-studies/funding-financing/awards/phd-student-international-research-scholarship |
 | `utoronto-sgs-financial-support` | HTTP 200 → https://sgs.calendar.utoronto.ca/financial-support |
 | `utoronto-connaught-intl` | HTTP 200 → https://www.sgs.utoronto.ca/awards/connaught-doctoral-scholarships/ |
@@ -909,6 +911,7 @@
 | `lumc-graduate-school-phd` | HTTP 200 → https://www.lumc.nl/en/research/graduate-school/becoming-a-phd-candidate/ |
 | `nus-cs-phd-scholarships` | HTTP 200 → https://www.comp.nus.edu.sg/programmes/pg/phdcs/scholarships/ |
 | `ntu-ccds-phd-cs-engineering` | HTTP 200 → https://www.ntu.edu.sg/spms/admissions/grad/detail/ccds-phd-computing-datascience |
+| `hkust-science-rpg` | HTTP 200 → https://science.hkust.edu.hk/academic_programs/postgrad_prog/research_postgraduate/admissions |
 | `uts-csc-phd` | HTTP 200 → https://www.uts.edu.au/for-students/admissions-entry/scholarships/scholarships-search/csc-uts-phd-scholarship |
 | `uow-csc-joint-phd` | HTTP 200 → https://www.uow.edu.au/research/graduate-research/scholarships/items/joint-postgraduate-scholarships-program---china-scholarship-council-csc.php |
 | `auckland-csc-phd` | HTTP 200 → https://www.auckland.ac.nz/en/study/international-students/scholarships-loans-and-funding/country-specific-scholarships-and-funding0.html |
@@ -965,14 +968,14 @@
 | `uva-phd-vacancies-page` | HTTP 200 → https://www.uva.nl/en/phd |
 | `ut-careers-phd-page` | HTTP 200 → https://utwentecareers.nl/en/ut-as-employer/phd/ |
 | `eur-university-phd-vacancies` | HTTP 200 → https://www.eur.nl/en/working-at-eur/vacancies/overview |
-| `uoft-utias-funding-2026-27` | HTTP 200 → https://www.utias.utoronto.ca/graduate-students/2026-27-funding-and-financial-support/ |
 | `uoft-cs-funding-tuition` | HTTP 200 → https://web.cs.toronto.edu/graduate/funding-tuition-awards |
 | `waterloo-international-doctoral-funding` | HTTP 200 → https://uwaterloo.ca/environment/graduate/future-graduate-students/funding-packages/funding-international-doctoral-students |
 | `ubc-okanagan-phd-minimum-funding` | HTTP 200 → https://gradstudies.ok.ubc.ca/prospective-students/research-graduate-programs/ |
 | `mcgill-chiu-kay-lui-csc-fellowships` | HTTP 200 → https://www.mcgill.ca/gps/funding/chiu-kay-lui-csc-fellowships |
 | `imperial-design-engineering-deps` | HTTP 200 → https://www.imperial.ac.uk/design-engineering/study/phd/funding-opportunities/design-engineering-scholarships/design-engineering-phd-scholarships-deps/ |
 | `nus-overseas-postdoc-fellowship` | HTTP 200 → https://www.nus.edu.sg/careers/wp-content/uploads/2024/01/NUS-OPF-scheme.pdf |
-| `bar-ilan-postdoc-fellowship` | HTTP 200 → https://validate.perfdrive.com/?ssa=051da717-19f6-49f7-ab08-b55367a2ae36&ssb=16887286737&ssc=https%3A%2F%2Facad-sec.biu.ac.il%2FPostDrE&ssi=34ca6c5b-dzai-44ff-9243-c1c96eb4317c&ssk=botmanager_support@radware.com&ssm=75533196164917077107343529565536&ssn=601e5c22b85c53784fe234b086b02d51a520ea181086-ef87-4989-a5778f&sso=d5e81862-67baf86980a4e940de4443b349b007b945b5fe0a35fc8883&ssp=34592234271797205913179722850905522&ssq=34605577735417072696077354899735708823440&ssr=MTM0LjMzLjEwMi45OA==&sst=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/126.0%20Safari/537.36&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImJpdS5hYy5pbCIsInV6bXgiOiI3ZmMwMDBlMDAyNjU4Ni02N2NjLTQ4YTktYjQ4OC0xZTJlOWU5YmY2N2MxLTE3OTcyNzczNTQ0NjEwLTAxMmZmMWQyMzg0N2Y2NzVjNzMxMCIsIl9fdXptZiI6IjdmOTAwMGVhMTgxMDg2LWVmODctNDk4OS1hODYyLTY3YmFmODY5ODBhNDEtMTc5NzI3NzM1NDQ2MTAtMDAyMTkyMmFhMzkzMzQ4YzMwZDEwIn0= |
+| `bar-ilan-postdoc-fellowship` | HTTP 200 → https://validate.perfdrive.com/?ssa=d5d37f84-1e28-4db3-bef7-40b007799c17&ssb=30434296684&ssc=https%3A%2F%2Facad-sec.biu.ac.il%2FPostDrE&ssi=94078c0a-dzai-41e3-ad26-ecea722235de&ssk=botmanager_support@radware.com&ssm=72136818205113920100839226717496&ssn=3ac9f2c11c1458521f7179a89c92f171c8e6d656b5e9-f7b9-4c2b-be14ec&sso=8df8ca31-da33ffc7db9dbd5847a6ec981a122234a32740faa5b18614&ssp=00045361531797597105179754815279543&ssq=28909980208714043231302087167550965571623&ssr=MTcyLjE5MC4xMTAuMTIy&sst=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/126.0%20Safari/537.36&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImJpdS5hYy5pbCIsInV6bXgiOiI3ZmMwMDA3NjYyYmY1Mi04YjVlLTRlOGEtOWZlNC0yOGQ2MWE5MDJhMGUxLTE3OTc1MDIwODcyMzEwLTAxMjk0Mzg4YjkxZTQ2NDI3OTkxMCIsIl9fdXptZiI6IjdmOTAwMGQ2NTZiNWU5LWY3YjktNGMyYi1iYTMxLWRhMzNmZmM3ZGI5ZDEtMTc5NzUwMjA4NzIzMTAtMDAyMmU5ZDhmMWE1NzYyNzcxZTEwIn0= |
+| `hkust-fytgs-fees` | HTTP 200 → https://fytgs.hkust.edu.hk/admissions/Admissions-to-Hong-Kong-Campus/submitting-an-application/scholarships-and-fees#fees |
 | `polyu-ise-fellowship-schemes` | HTTP 200 → https://www.polyu.edu.hk/gs/prospective-students/fellowship-scholarship-schemes/ |
 | `nus-soc-graduate-scholarships` | HTTP 200 → https://www.comp.nus.edu.sg/financial-support/graduate-scholarships/ |
 | `cshl-graduate-program` | HTTP 200 → https://www.cshl.edu/phd-program/how-to-apply/ |
@@ -996,6 +999,7 @@
 | `uni-lu-yadias-doctoral-fellowship-2026` | HTTP 200 → https://yadias.uni.lu/call-information/ |
 | `us-umass-cics-funding` | HTTP 200 → https://www.cics.umass.edu/academics/academic-policies/graduate-programs-policies/msphd-degree-requirements/other-msphd-program-information |
 | `us-uci-bren-funding` | HTTP 200 → https://informatics.ics.uci.edu/graduate-application-process/ |
+| `us-brown-cs-phd` | HTTP 200 → https://cs.brown.edu/degrees/doctoral/ |
 | `bath-research-with-impact-phd` | HTTP 200 → https://www.bath.ac.uk/announcements/university-of-bath-launches-research-with-impact-phd-scholarships/ |
 | `aberdeen-csc-china-funding` | HTTP 200 → https://www.abdn.ac.uk/study/international/country-territory/china/funding |
 | `aberystwyth-aberdoc-scholarships` | HTTP 200 → https://www.aber.ac.uk/en/study-with-us/pg-studies/scholarships/ |
@@ -1003,7 +1007,7 @@
 | `hk-sg-hkust-weihan-phd-openings` | HTTP 200 → https://weihan.people.ust.hk/?page_id=40 |
 | `ru-phd-decolonising-reparations-2026` | HTTP 200 → https://www.ru.nl/en/working-at/job-opportunities/opportunity-expired |
 | `eur-future-phd-candidates` | HTTP 200 → https://www.eur.nl/en/working-at-eur/working-areas/phd |
-| `mpi-ds-living-matter-phd-w091` | HTTP 200 → https://www.mpg.de/jobboard |
+| `mpi-ds-living-matter-phd-w091` | HTTP 200 → https://www.mpg.de/stellenboerse |
 | `mpip-mainz-landfester-jobs` | HTTP 200 → https://www.mpip-mainz.mpg.de/en/landfester/jobs |
 | `mpg-susmat-jobs-page` | HTTP 200 → https://www.mpg.de/152964/sustainable-materials?filter=jobs |
 | `macdiarmid-phd-scholarships` | HTTP 200 → https://www.macdiarmid.ac.nz/about-us/join-us/phd-scholarships |
@@ -1034,7 +1038,6 @@
 | `oxford-earth-sciences-dphil-admissions` | HTTP 200 → https://www.earth.ox.ac.uk/graduate/admissions |
 | `mcgill-eps-funding` | HTTP 200 → https://www.mcgill.ca/eps/programs/graduate-programs/funding |
 | `hku-sph-research-postgraduate` | HTTP 200 → https://sph.hku.hk/en/Teaching-and-Learning/Research-Postgraduate |
-| `toronto-epic-doctoral-awards` | HTTP 200 → https://epic.utoronto.ca/opportunities/doctoral-awards/ |
 | `lmu-munich-epi-public-health-daad` | HTTP 200 → https://www.med.lmu.de/ibe/de/ph.d.-medical-research-in-epidemiology-and-public-health/ |
 | `uoregon-cms-phd-ge-funding` | HTTP 200 → https://journalism.uoregon.edu/scholarships-funding/graduate-funding |
 | `lindner-cincinnati-phd` | HTTP 200 → https://www.business.uc.edu/programs-degrees/graduate/phd.html |
@@ -1072,8 +1075,8 @@
 | `usc-annenberg-communication-phd` | HTTP 200 → https://annenberg.usc.edu/admissions/tuition-and-financial-aid |
 | `purdue-me-phd-guarantee` | HTTP 200 → https://engineering.purdue.edu/ME/graduate/prospective |
 | `dzne-doctoral-researchers` | HTTP 200 → https://www.dzne.de/en/career/career-options/science/ |
+| `mdc-berlin-jobs-doctoral` | HTTP 200 → https://www.mdc-berlin.de/de/job-types/wissenschaftler-doktoranden |
 | `gfz-potsdam-job-offers` | HTTP 200 → https://www.gfz.de/en/career/job-offers |
-| `herbert-miami-marketing-phd` | HTTP 200 → https://www.mbs.miami.edu/graduate/find-and-compare-programs/phd-in-marketing/index.html |
 | `marshall-usc-phd-funding` | HTTP 200 → https://www.marshall.usc.edu/programs/graduate-programs/phd-program |
 | `arizona-infosci-phd-funding` | HTTP 200 → https://infosci.arizona.edu/phd-information/admissions-funding |
 | `jic-foundation-rotation-phd` | HTTP 200 → https://jic.ac.uk/training-careers/postgraduate-opportunities/rotation-phd/ |
@@ -1099,7 +1102,7 @@
 | `unsw-canberra-csc-phd` | HTTP 200 → https://www.unsw.edu.au/canberra/study-with-us/scholarships |
 | `pitt-biostat-phd-faq` | HTTP 200 → https://www.publichealth.pitt.edu/biostatistics/financial-aid/frequently-asked-questions-financial-aid |
 | `huji-leonard-davis-postdoc` | HTTP 200 → https://en.davis.huji.ac.il/leonard-davis-institute-post-doctoral-fellowship |
-| `stanford-gap-12-month-phd-funding` | HTTP 200 → https://bulletin.stanford.edu/policies/tuition-fees-financial-aid/9-5-graduate-financial-aid |
+| `stanford-gap-12-month-phd-funding` | HTTP 200 → https://vpge.stanford.edu/fellowships-funding/graduate-student-funding |
 | `hirszfeld-doctoral-school-recruitment` | HTTP 200 → https://szkoladoktorska.hirszfeld.pl/en/doctoral-school/recruitment/current-recruitment/ |
 | `bse-upf-economics-phd-track` | HTTP 200 → https://bse.eu/masters-degrees/economics-finance/upf-phd-track |
 | `cuni-physics-phd-quantum-optics` | HTTP 200 → https://www.mff.cuni.cz/en/physicsphd/f6/program-overview |
@@ -1116,9 +1119,11 @@
 | `stanford-sdss-deans-graduate-scholars` | HTTP 200 → https://sustainability.stanford.edu/our-community/access-belonging-community/community-resources/prospective-students/sdss-deans-graduate-scholars-award/ |
 | `epfl-edmx-applicants` | HTTP 200 → https://www.epfl.ch/education/phd/edmx-materials-science-and-engineering/edmx-how-to-apply/ |
 | `stipendium-hungaricum-study-finder` | HTTP 200 → https://stipendiumhungaricum.hu/wp-content/uploads/2019/11/study.jpg |
+| `polito-dottorato-42-second-session` | HTTP 200 → https://www.polito.it/didattica/dottorato-di-ricerca/ammissione-al-dottorato/ammissione/bando-di-concorso |
 | `stockholm-zoology-work-with-us` | HTTP 200 → https://www.su.se/english/divisions/department-of-zoology/about-the-department/work-with-us |
 | `ista-phd-program` | HTTP 200 → https://phd.pages.ista.ac.at/apply/ |
 | `sbp-phd-program` | HTTP 200 → https://sbpdiscovery.org/education/graduate-school/curriculum-policies/ |
+| `syracuse-maxwell-phd-admission` | HTTP 200 → https://www.maxwell.syr.edu/academics/public-administration-international-affairs-department/public-administration-all-programs/phd-in-public-administration/admission |
 | `ku-graduate-scholarships` | HTTP 200 → https://www.ku.ac.ae/scholarships-postgraduate |
 | `ethz-robotx-phd-fellowship-2027` | HTTP 200 → https://jobs.ethz.ch/site/index |
 | `ethz-robotx-postdoc-fellowship` | HTTP 200 → https://jobs.ethz.ch/site/index |
@@ -1133,7 +1138,6 @@
 | `hanken-doctoral-funding-routes` | HTTP 200 → https://www.hanken.fi/en/apply/programmes/phd-programme/financing-doctoral-studies |
 | `usm-postdoctoral-research-program` | HTTP 200 → https://dgiie.usm.cl/concursos/postdoctoral-research-program-2026/ |
 | `auckland-fmhs-deans-intl-doctoral` | HTTP 200 → https://www.auckland.ac.nz/en/study/scholarships-and-awards/find-a-scholarship/deans-international-doctoral-scholarship-640-fmhs.html |
-| `utoronto-factor-inwentash-sw-phd-funding` | HTTP 200 → https://socialwork.utoronto.ca/funding-page/phd-funding-2/ |
 | `ruc-vacant-positions` | HTTP 200 → https://ruc.dk/en/working-roskilde-university |
 | `nyu-tandon-phd-fellowship` | HTTP 200 → https://engineering.nyu.edu/research/office-research/phd-student-funding |
 | `jax-phd-cooperative` | HTTP 200 → https://www.jax.org/education-and-learning/pre-and-postdoctoral-program/phd-programs |
@@ -1146,7 +1150,6 @@
 | `camk-doctoral-recruitment-2026` | HTTP 200 → https://geoplanetschool.camk.edu.pl/2026-2027-recruitment-in-the-discipline-of-astronomy/ |
 | `esa-exploration-science-cofunded-phd` | HTTP 200 → https://explorationscience.esa.int/research-opportunities/call-for-co-funded-phd-research-proposals-for-esa-exploration-science/ |
 | `mila-supervision-requests` | HTTP 200 → https://mila.quebec/en/prospective-students-and-postdocs/research-programs/request-supervisor |
-| `riken-aip-student-recruitment` | HTTP 200 → https://aip.riken.jp/aip-osc2-0/ |
 | `hessian-ai-research` | HTTP 200 → https://www.hessian.ai/research/ |
 | `imperial-chem-eng-phd-scholarships` | HTTP 200 → https://www.imperial.ac.uk/chemical-engineering/courses/postgraduate/phd/scholarships/ |
 | `nef-cdt-southwest-nuclear` | HTTP 200 → https://southwestnuclearhub.ac.uk/cdt-nuclear-energy-futures/ |
@@ -1158,6 +1161,7 @@
 | `gatech-me-funding-ga-gta` | HTTP 200 → https://me.gatech.edu/index.php/financial-aid |
 | `gatech-eas-graduate-financial-assistance` | HTTP 200 → https://eas.gatech.edu/graduate-student-financial-assistance |
 | `colorado-mechanical-phd-funding` | HTTP 200 → https://www.colorado.edu/mechanical/academics/ms-programs/funding-and-fellowships |
+| `ua-grad-college-ga-benefits` | HTTP 200 → https://grad.arizona.edu/gaships/ |
 | `uci-socsci-funding-within` | HTTP 200 → https://www.gradstudies.socsci.uci.edu/funding/funding_within_uci.php |
 | `queens-psych-funding` | HTTP 200 → https://www.queensu.ca/psychology/graduate-program/prospective-students/funding-awards-and-financial-support |
 | `dal-psych-financial-information` | HTTP 200 → https://www.dal.ca/faculty/science/psychology_neuroscience/programs/graduate-programs/financial-information.html |
@@ -1173,6 +1177,7 @@
 | `semmelweis-sh-social-science` | HTTP 200 → https://apply.stipendiumhungaricum.hu/courses/course/4126-phd-semmelweis-university-doctoral-school-social-science-sociological-sciences |
 | `renyi-doctoral-calls` | HTTP 200 → https://www.renyi.hu/en/news/renyi-institute-announces-calls-doctoral-and-visiting-researcher-applications |
 | `unicamp-pppd-imecc-2026` | HTTP 200 → https://prpg.unicamp.br/wp-content/uploads/sites/10/2026/03/Edital-PPPD-IMECC-2026.pdf |
+| `tobb-etu-full-scholarship` | HTTP 200 → https://www.etu.edu.tr/en/uluslararasi/sayfa/tuition-fees-and-scholarship-opportunities-2 |
 | `ozyegin-gsb-phd-scholarship` | HTTP 200 → https://library.ozyegin.edu.tr/en/phd-business/scholarship-opportunities-2026-2027 |
 | `bocconi-phd-econ-fin-fellowships` | HTTP 200 → https://www.unibocconi.it/en/programs/phd/admission-phd-programs/financial-conditions |
 | `sciences-po-econ-doctoral-contract` | HTTP 200 → https://www.sciencespo.fr/ecole-recherche/en/academics/phd/doctorate-economics/ |
