@@ -1,10 +1,10 @@
 # 现在可以申请的带奖博士 / 博后
 
-> 生成日期：2026-12-18。共 **84** 条，每一条都由核实员打开官网正文、确认“今天仍可申请”（或即将开放），并摘录了官网原句作证据。截止日已过的会自动移出；滚动招生条目每 14 天复核一次。
+> 生成日期：2026-12-19。共 **83** 条，每一条都由核实员打开官网正文、确认“今天仍可申请”（或即将开放），并摘录了官网原句作证据。截止日已过的会自动移出；滚动招生条目每 14 天复核一次。
 > 截止时间以官网为准（注意时区），投递前请再打开官网确认。“中国学生”一列只反映官网是否写明国际生可申请。
 
-- [30 天内截止](#30-天内截止)（44）
-- [之后截止](#之后截止)（40）
+- [30 天内截止](#30-天内截止)（45）
+- [之后截止](#之后截止)（38）
 - [滚动招生 / 招满为止](#滚动招生--招满为止)（0）
 - [即将开放](#即将开放)（0）
 
@@ -12,7 +12,6 @@
 
 | 截止 | 机会 | 地区 | 层次 | 资助 | 中国学生 | 说明 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-18 | [悉尼大学国际生研究奖学金](https://sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html) | 澳大利亚 | 博士 | 全奖（学费＋生活费） | ✅ 可申 | RTP 奖学金 2027 年 Research Period 3 和 4 的提交截止为 2026-12-18；2027 年 Period 1 和 2 的截止 2026-09-11 已过。<br>官网原句：“18 December 2026” |
 | 2026-12-20 | [TSE-IAST 政治经济学博士后（2027 年 1 月入职）](https://www.tse-fr.eu/sites/default/files/TSE/documents/doc/document/2027_TSE-IAST_Political_Economy.pdf) | 法国 | 博后 | 带薪岗位 | ❔ 官网未写明 | 正文写明申请截止 2026-12-20，入职 2027-01-01（最晚 2027-09-01），为期两年；申请材料以英文发送至指定邮箱。<br>官网原句：“Application deadline: December 20th, 2026.” |
 | 2026-12-30 | [越南科学技术大学（USTH）2026 联合培养博士（co-tutelle）岗位](https://usth.edu.vn/en/call-for-co-tutelle-partners-and-phd-subjects-2026-11462/) | VN | 博士 | 半奖 / 部分资助 | ❔ 官网未写明 | 页面写明 2026 年 12 月 30 日前滚动接受申请，名额招满即关闭；需找到法国或其他欧洲合作方导师。<br>官网原句：“Applications are accepted on a rolling basis until December 30, 2026 and will close once all positions are filled.” |
 | 2026-12-31 | [中央研究院资讯科学研究所 Research Fellow 招聘](https://web.iis.sinica.edu.tw/en/page/Recruitment/ResearchFellows.html) | 中国台湾 | 博后 | 带薪岗位 | ❔ 官网未写明 | 页面写明招聘窗口 2026-01-01 至 2026-12-31；国籍与陆生资格未确认，需向所里询问。<br>官网原句：“2026-01-01 ~ 2026-12-31” |
@@ -56,13 +55,13 @@
 | 2027-01-15 | [SMU Dedman 经济学系博士项目（资助与申请政策）](https://www.smu.edu/dedman/academics/departments/economics/graduate/phd/apply) | 美国 | 博士 | 全奖（学费＋生活费） | ❔ 官网未写明 | 页面为 2027 秋季入学政策：优先考虑截止 2027-01-15，最终截止 2027-05-01；正文未写明申请系统开放日期。<br>官网原句：“Final deadline. However, we rarely accept students applying after mid-late January.” |
 | 2027-01-15 | [马里兰大学 Merrill 学院新闻学研究博士](https://merrill.umd.edu/admissions/phd-admissions) | 美国 | 博士 | 视项目而定 | ❔ 官网未写明 | 马里兰大学 Merrill 学院新闻学博士，页面写明 2027 年秋季入学申请截止 1 月 15 日，需通过 UMD 研究生院申请，申请费 75 美元。<br>官网原句：“Jan. 15, 2027” |
 | 2027-01-15 | [Western 大学 FIMS 博士学费与资助说明（WGRS 国际生补充）](https://www.fims.uwo.ca/phd-media-studies/tuition-finances.html) | 加拿大 | 博士 | 半奖 / 部分资助 | ✅ 可申 | 页面写明 2027 年 9 月入学的申请已于 2026 年 10 月 1 日开放，截止 2027 年 1 月 15 日。<br>官网原句：“Applications for September 2027 open on October 1, 2026. The deadline to apply is January 15, 2027.” |
+| 2027-01-18 | [曼彻斯特大学 · 规划、地产与环境管理博士项目](https://www.manchester.ac.uk/study/postgraduate-research/programmes/list/21419/phd-planning-property-and-environmental-management) | 英国 | 博士 | 视项目而定 | ❔ 官网未写明 | 2027 入学；内部奖学金竞赛截止 2027-01-18，外部或自费申请截止 2027-06-30；国际生学费每年 £23,000，雅思 7.0。<br>官网原句：“18 January 2027.” |
+| 2027-01-18 | [萨里大学 SEDarc ESRC 社科博士奖学金](https://www.surrey.ac.uk/fees-and-funding/studentships/south-east-doctoral-training-arc-sedarc-studentship) | 英国 | 博士 | 全奖（学费＋生活费） | 🟡 部分可申 | 页面写明 2027 年 9 月入学的申请截止为 2027 年 1 月 18 日，需先通过萨里大学校内申请。<br>官网原句：“18 January 2027” |
 
 ## 之后截止
 
 | 截止 | 机会 | 地区 | 层次 | 资助 | 中国学生 | 说明 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2027-01-18 | [曼彻斯特大学 · 规划、地产与环境管理博士项目](https://www.manchester.ac.uk/study/postgraduate-research/programmes/list/21419/phd-planning-property-and-environmental-management) | 英国 | 博士 | 视项目而定 | ❔ 官网未写明 | 2027 入学；内部奖学金竞赛截止 2027-01-18，外部或自费申请截止 2027-06-30；国际生学费每年 £23,000，雅思 7.0。<br>官网原句：“18 January 2027.” |
-| 2027-01-18 | [萨里大学 SEDarc ESRC 社科博士奖学金](https://www.surrey.ac.uk/fees-and-funding/studentships/south-east-doctoral-training-arc-sedarc-studentship) | 英国 | 博士 | 全奖（学费＋生活费） | 🟡 部分可申 | 页面写明 2027 年 9 月入学的申请截止为 2027 年 1 月 18 日，需先通过萨里大学校内申请。<br>官网原句：“18 January 2027” |
 | 2027-01-20 | [伯明翰城市大学 AHRC 博士地标奖学金（2027 年 9 月入学）](https://www.bcu.ac.uk/research/doctoral-landscape-awards) | 英国 | 博士 | 视项目而定 | ❔ 官网未写明 | 正式申请截止 2027-01-20 12:00（英国时间）；意向书截止 2026-11-16，非强制；页面称国际申请人每年仅 1 名可获全额学费减免与 UKRI 标准津贴。<br>官网原句：“20 January 2027, 12pm (Noon, UK Time).” |
 | 2027-01-20 | [Edinburgh Centre for Doctoral Training in AI（项目页）](https://study.ed.ac.uk/programmes/postgraduate-research/1117-centre-for-doctoral-training-in-artificial-intelligence-for) | 英国 | 博士 | 全奖（学费＋生活费） | ❔ 官网未写明 | 2027 年入学的 CDT 下一批次申请截止 2027-01-20，申请免费，申请即自动考虑全额资助。<br>官网原句：“20 January 2027” |
 | 2027-01-20 | [IESE 管理学博士招生与奖学金](https://www.iese.edu/phd-in-management/admissions/) | 西班牙 | 博士 | 全奖（学费＋生活费） | ❔ 官网未写明 | 第一轮截止 2027 年 1 月 20 日，第二轮滚动审核至 2027 年 2 月 20 日；需先完成 Master in Research in Management 或已持有同等研究方法学位。<br>官网原句：“Open – Deadline January 20th, 2027” |
