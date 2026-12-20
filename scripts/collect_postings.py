@@ -16,6 +16,7 @@ import importlib
 import json
 import re
 import sys
+import time
 from datetime import date, timedelta
 from pathlib import Path
 
@@ -1132,6 +1133,8 @@ def main() -> int:
     ap.add_argument("--today", default=date.today().isoformat())
     ap.add_argument("--max-pages", type=int, default=80)
     ap.add_argument("--max-details", type=int, default=3000)
+    ap.add_argument("--max-seconds", type=int, default=0,
+                    help="每个平台读详情页的时间上限（秒，0 = 不限）：到点就不再读剩下的岗位，先保存已读到的；没读到的旧记录照旧保留到截止日")
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--dedupe-only", action="store_true", help="不采集，只对现有 _data/postings.yml 去重")
     ap.add_argument("--fail-if-none", action="store_true", help="所列平台一条岗位都没读到（列表失败或被拦）时以退出码 3 结束，让 Actions 如实显示失败")
@@ -1163,7 +1166,12 @@ def main() -> int:
             print(f"[{name}] 列表失败：{e}")
             continue
         stats: dict[str, int] = {}
-        for i, (jid, url) in enumerate(urls[: args.max_details]):
+        t0 = time.monotonic()
+        todo = urls[: args.max_details]
+        for i, (jid, url) in enumerate(todo):
+            if args.max_seconds and time.monotonic() - t0 > args.max_seconds:
+                stats["到时间上限未读（旧记录保留）"] = len(todo) - i
+                break
             try:
                 raw = f.get(url, headers=HEADERS.get(name)).text
                 if i < args.save_samples:

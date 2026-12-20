@@ -46,3 +46,23 @@ def test_fail_if_none_passes_when_something_was_read(monkeypatch, tmp_path):
     def blocked(f, pages):
         raise RuntimeError("403")
     assert _run_main(monkeypatch, tmp_path, {"findaphd": (blocked, None)}) == 0  # 不加选项时照旧返回 0
+
+
+def test_max_seconds_stops_reading_and_keeps_unread_old_rows(monkeypatch, tmp_path, capsys):
+    import collect_postings as cp
+    import yaml
+    old = [{"id": "demo:2", "deadline": "2026-12-01", "cn": "check", "title": "old"}]
+    (tmp_path / "postings.yml").write_text(yaml.safe_dump(old), encoding="utf-8")
+    clock = iter([0.0, 0.0, 100.0, 100.0, 100.0])  # 第 1 个岗位读完后已超过上限
+    monkeypatch.setattr(cp.time, "monotonic", lambda: next(clock))
+    seen = []
+
+    def detail(jid, url, raw, today):
+        seen.append(jid)
+        return None, "已截止"
+    adapters = {"demo": (lambda f, pages: [("1", "https://ex.org/1"), ("2", "https://ex.org/2"), ("3", "https://ex.org/3")], detail)}
+    assert _run_main(monkeypatch, tmp_path, adapters, ["--max-seconds", "50"]) == 0
+    out = capsys.readouterr().out
+    assert seen == ["1"]
+    assert "到时间上限未读（旧记录保留）': 2" in out
+    assert "岗位清单共 1 条" in out  # demo:2 没读到，旧记录保留
