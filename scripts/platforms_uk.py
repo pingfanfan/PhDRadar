@@ -162,7 +162,15 @@ def soton_day(s: str) -> str | None:
 def soton_urls(f: Fetcher, max_pages: int) -> list[tuple[str, str]]:
     seen: dict[str, str] = {}
     for page in range(min(max_pages, 40)):
-        cards = SOTON_CARD.findall(f.get(SOTON_LIST.format(page=page)).text)
+        # 翻到后面某页偶尔 504：第 1 页就失败才算列表失败，之后的页失败就停在已拿到的页
+        try:
+            raw = f.get(SOTON_LIST.format(page=page)).text
+        except Exception as e:  # noqa: BLE001
+            if not page:
+                raise
+            print(f"[soton] 第 {page + 1} 页失败（{type(e).__name__}），保留前 {page} 页的 {len(seen)} 个")
+            break
+        cards = SOTON_CARD.findall(raw)
         if not cards:
             break
         for path, slug, funding in cards:

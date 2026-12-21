@@ -197,6 +197,24 @@ def test_soton_urls_keep_only_fully_funded():
     assert urls[0][1] == "https://www.southampton.ac.uk/study/postgraduate-research/projects/realising-upconversion"
 
 
+def test_soton_urls_keep_pages_read_before_a_later_page_fails():
+    import platforms_uk
+    import pytest
+
+    class F:
+        def __init__(self, fail_at):
+            self.fail_at = fail_at
+
+        def get(self, url):
+            if url.endswith(f"page={self.fail_at}"):
+                raise RuntimeError("504 Server Error: Gateway Time-out")
+            return type("R", (), {"text": SOTON_LIST_PAGE})()
+
+    assert [j for j, _ in platforms_uk.soton_urls(F(2), 30)] == ["realising-upconversion", "macroevolution-of-seastars"]
+    with pytest.raises(RuntimeError):  # 第 1 页就失败仍按列表失败处理（旧记录照旧保留）
+        platforms_uk.soton_urls(F(0), 30)
+
+
 def test_soton_detail():
     import platforms_uk
 
