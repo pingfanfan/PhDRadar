@@ -1,10 +1,10 @@
 # 现在可以申请的带奖博士 / 博后
 
-> 生成日期：2026-12-22。共 **82** 条，每一条都由核实员打开官网正文、确认“今天仍可申请”（或即将开放），并摘录了官网原句作证据。截止日已过的会自动移出；滚动招生条目每 14 天复核一次。
+> 生成日期：2026-12-23。共 **82** 条，每一条都由核实员打开官网正文、确认“今天仍可申请”（或即将开放），并摘录了官网原句作证据。截止日已过的会自动移出；滚动招生条目每 14 天复核一次。
 > 截止时间以官网为准（注意时区），投递前请再打开官网确认。“中国学生”一列只反映官网是否写明国际生可申请。
 
-- [30 天内截止](#30-天内截止)（52）
-- [之后截止](#之后截止)（30）
+- [30 天内截止](#30-天内截止)（53）
+- [之后截止](#之后截止)（29）
 - [滚动招生 / 招满为止](#滚动招生--招满为止)（0）
 - [即将开放](#即将开放)（0）
 
@@ -64,12 +64,12 @@
 | 2027-01-20 | [White Rose ESRC DTP 2027/28 奖学金](https://phd.leeds.ac.uk/funding/470-esrc-white-rose-dtp-studentships-2027-28) | 英国 | 博士 | 全奖（学费＋生活费） | 🟡 部分可申 | 2027/28 入学，截止 2027-01-20 17:00（英国时间）；页面写明面向国际生（含欧盟）开放，需经合作院校申请。<br>官网原句：“The studentship application for these awards for 2027/28 entry is now open. The deadline for applications will be: 17:00 (UK Time) 20 January 2027” |
 | 2027-01-20 | [约克大学艺术史系 AHRC 博士地标奖学金（2027/28 入学）](https://www.york.ac.uk/history-of-art/prospective-postgraduates/partnerships/) | 英国 | 博士 | 半奖 / 部分资助 | 🟡 部分可申 | 2027/28 入学，共 6 个名额，国际生（含欧盟与非欧盟）可申请；页面写 AHRC 生活补助加全额学费减免（2026/27 费率）。<br>官网原句：“Wednesday 20 January 2027, 5pm GMT” |
 | 2027-01-21 | [萨格勒布大学电气工程与计算学院（FER）博士招生](https://www.fer.unizg.hr/en/studies/doctoral/admissions) | 克罗地亚 | 博士 | 不提供资助 | ❔ 官网未写明 | 2026/27 学年夏季学期入学申请截止 2027-01-21（冬季 2026-08-24 已过）；需面试，外国学位须先获认可。<br>官网原句：“24 August 2026 for the winter semester, and 21 January 2027 for the summer semester.” |
+| 2027-01-22 | [EMBO Postdoctoral Fellowships](https://www.embo.org/funding/fellowships-grants-and-career-support/postdoctoral-fellowships/) | 欧盟/欧洲、全球 | 博后 | 官网未写明 | ✅ 可申 | EMBO 博士后奖学金全年接受申请，下一截止为 2027-01-22 14:00 CET（硬截止）。<br>官网原句：“Applications accepted throughout the year (next cutoff date – hard deadline: Friday 22 January 2027, 14:00 CET)” |
 
 ## 之后截止
 
 | 截止 | 机会 | 地区 | 层次 | 资助 | 中国学生 | 说明 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2027-01-22 | [EMBO Postdoctoral Fellowships](https://www.embo.org/funding/fellowships-grants-and-career-support/postdoctoral-fellowships/) | 欧盟/欧洲、全球 | 博后 | 官网未写明 | ✅ 可申 | EMBO 博士后奖学金全年接受申请，下一截止为 2027-01-22 14:00 CET（硬截止）。<br>官网原句：“Applications accepted throughout the year (next cutoff date – hard deadline: Friday 22 January 2027, 14:00 CET)” |
 | 2027-01-27 | [牛津 AIMS CDT 产业资助博士岗（含 MathWorks 2027 入学）](https://aims.robots.ox.ac.uk/study/industry-studentships) | 英国 | 博士 | 全奖（学费＋生活费） | ❔ 官网未写明 | AIGI 岗位（AIMS-AIGI-2027）截止 2027 年 1 月 27 日，2027 年 10 月入学，全额资助；MathWorks 岗位的截止日期未在正文中出现。<br>官网原句：“The deadline for applying is Wednesday 27 th January 2027.” |
 | 2027-01-27 | [伦敦玛丽女王大学（QMUL）CSC 联合奖学金 2027/28](https://www.qmul.ac.uk/scholarships/items/china-scholarship-council-scholarships-1.html) | 英国 | 博士 | 全奖（学费＋生活费） | ✅ 可申 | 2027/28 学年入学；校内截止 2027-01-27 16:00 GMT，CSC 申请截止 2027-03-31；需为中国籍。<br>官网原句：“The deadline for applications to Queen Mary is 27th January 2027 16:00 GMT.” |
 | 2027-01-27 | [伦敦玛丽女王大学 CSC 奖学金](https://www.qmul.ac.uk/scholarships/items/china-scholarship-council-scholarships.html) | 英国 | 博士 | 全奖（学费＋生活费） | ✅ 可申 | QMUL 校内申请截止 2027 年 1 月 27 日 16:00（GMT），CSC 申请截止 2027 年 3 月 31 日；须先获 QMUL 录取再申请 CSC。<br>官网原句：“27 January 2027, 16:00 GMT: Queen Mary deadline for CSC applications” |
