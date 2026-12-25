@@ -456,6 +456,7 @@ def test_until_date_is_deadline():
     t = "Review of applications will start as soon as possible and continue until January 13, 2027, or until the post is filled."
     assert cp.refine_deadline("2026-12-01", "q", t, TODAY) == ("2027-01-13", "continue until January 13, 2027")
     assert cp.refine_deadline("2026-12-01", "q", "Applications will be considered until the position is filled.", TODAY)[0] == "rolling"
+    assert cp.refine_deadline("2026-12-01", "q", "Applications will be accepted until all positions are filled.", TODAY)[0] == "rolling"
 
 
 def test_infn_and_pasteur_detail():

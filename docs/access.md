@@ -1,6 +1,6 @@
 # 信源可访问性报告
 
-更新于 2026-12-24 07:14 UTC，由 `scripts/access_report.py` 实际访问生成：从两个网络位置各访问一次（我们的服务器，以及 GitHub Actions，2026-12-23 07:46 UTC），任一处能打开即算能打开。
+更新于 2026-12-25 17:33 UTC，由 `scripts/access_report.py` 实际访问生成：从两个网络位置各访问一次（我们的服务器，以及 GitHub Actions，2026-12-25 08:01 UTC），任一处能打开即算能打开。
 
 ## 招聘平台：能否被程序接入
 
@@ -8,35 +8,35 @@
 
 | 平台 | 状态 | 接入方式 | 当前收录岗位 | robots.txt | 访问（本服务器 / Actions） | 说明 |
 |---|---|---|---:|---|---|---|
-| [jobs.ac.uk](https://www.jobs.ac.uk/) | ✅ 已接入 | 搜索列表 + 岗位页 | 792 | 允许 | HTTP 200 / HTTP 200 | — |
-| [Nature Careers](https://www.nature.com/naturecareers/) | ✅ 已接入 | 站点地图 + 岗位页 | 307 | 允许 | HTTP 200 / HTTP 200 | — |
-| [Varbi（瑞典高校）](https://lu.varbi.com/en/) | ✅ 已接入 | 各校列表页 + 岗位页 | 271 | 允许 | HTTP 200 / HTTP 200 | — |
-| [AcademicTransfer（荷兰）](https://www.academictransfer.com/en/) | ✅ 已接入 | 站点地图 + 岗位页 | 270 | 允许，要求每 10 秒一次 | HTTP 200 / HTTP 200 | — |
-| [学校自建招聘页（理大、剑桥、ANU、哥本哈根、RWTH、TUM、苏黎世大学等）](https://employment.ku.dk/all-vacancies/) | ✅ 已接入 | 各校列表页 / 站点地图 + 岗位页 | 244 | 无 robots.txt（HTTP 404） | HTTP 200 / HTTP 200 | — |
+| [jobs.ac.uk](https://www.jobs.ac.uk/) | ✅ 已接入 | 搜索列表 + 岗位页 | 788 | 允许 | HTTP 200 / HTTP 200 | — |
+| [Nature Careers](https://www.nature.com/naturecareers/) | ✅ 已接入 | 站点地图 + 岗位页 | 305 | 无 robots.txt（HTTP 503） | HTTP 200 / HTTP 200 | — |
+| [AcademicTransfer（荷兰）](https://www.academictransfer.com/en/) | ✅ 已接入 | 站点地图 + 岗位页 | 269 | 允许，要求每 10 秒一次 | HTTP 200 / HTTP 200 | — |
+| [Varbi（瑞典高校）](https://lu.varbi.com/en/) | ✅ 已接入 | 各校列表页 + 岗位页 | 263 | 允许 | HTTP 200 / HTTP 200 | — |
+| [学校自建招聘页（理大、剑桥、ANU、哥本哈根、RWTH、TUM、苏黎世大学等）](https://employment.ku.dk/all-vacancies/) | ✅ 已接入 | 各校列表页 / 站点地图 + 岗位页 | 243 | 无 robots.txt（HTTP 404） | HTTP 200 / HTTP 200 | — |
 | [INSPIRE-HEP Jobs](https://inspirehep.net/jobs) | ✅ 已接入 | 官方公开接口 | 236 | 允许 | HTTP 200 / HTTP 200 | — |
-| [CNRS Emploi（法国国家科研中心）](https://emploi.cnrs.fr/) | ✅ 已接入 | 站点地图 + 岗位页（博士合同与研究员 CDD） | 198 | 允许 | HTTP 200 / HTTP 200 | — |
 | [Jobbnorge（挪威）](https://www.jobbnorge.no/) | ✅ 已接入 | 官方公开接口 | 197 | 无 robots.txt（HTTP 404） | HTTP 200 / HTTP 200 | — |
-| [德国联邦劳动局职位搜索（Jobsuche）](https://jobsuche.api.bund.dev/) | ✅ 已接入 | 劳动局自己的搜索接口（文档公开的通用 clientId，无需申请密钥） | 169 | 无 robots.txt（HTTP 403） | HTTP 200 / HTTP 200 | 旧版 /pc/v4/jobs 已返回 403，改用文档里的 /pc/v6/jobs；截止日期从岗位描述原文取，取不到不收 |
-| [THE Unijobs](https://www.timeshighereducation.com/unijobs/) | ✅ 已接入 | — | 123 | 允许 | HTTP 200 / HTTP 200 | 2026-12-17 起整站（包括 robots.txt 与 RSS）改成要运行 JavaScript 的人机验证页，按规则不绕过；原先经它收到最多的学校改读学校自己的招聘页（已接马萨里克大学） |
-| [Academic Jobs Online](https://academicjobsonline.org/ajo/jobs) | ✅ 已接入 | RSS + 岗位页（每 5 秒一次） | 123 | 允许，要求每 5 秒一次 | HTTP 200 / HTTP 200 | — |
+| [CNRS Emploi（法国国家科研中心）](https://emploi.cnrs.fr/) | ✅ 已接入 | 站点地图 + 岗位页（博士合同与研究员 CDD） | 186 | 允许 | HTTP 200 / HTTP 200 | — |
+| [德国联邦劳动局职位搜索（Jobsuche）](https://jobsuche.api.bund.dev/) | ✅ 已接入 | 劳动局自己的搜索接口（文档公开的通用 clientId，无需申请密钥） | 166 | 无 robots.txt（HTTP 403） | HTTP 200 / HTTP 200 | 旧版 /pc/v4/jobs 已返回 403，改用文档里的 /pc/v6/jobs；截止日期从岗位描述原文取，取不到不收 |
 | [FindAPhD](https://www.findaphd.com/) | ✅ 已接入 | 站点地图 + 岗位页（在 GitHub Actions 上采集） | 122 | 无 robots.txt（HTTP 403） | HTTP 403 / HTTP 403 | 本报告所在服务器被拦截（403），采集改在 GitHub Actions 上运行 |
-| [SAP SuccessFactors（大学招聘系统：EPFL、TU Delft、维也纳、赫尔辛基、根特等）](https://careers.epfl.ch/) | ✅ 已接入 | 各校站点地图 + 岗位页 | 122 | 允许 | HTTP 200 / HTTP 200 | — |
-| [Oracle Recruiting（大学招聘系统：DTU、南丹麦大学）](https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions) | ✅ 已接入 | 候选人站点的公开接口 | 95 | 无 robots.txt（HTTP 404） | HTTP 200 / HTTP 200 | — |
-| [Science Careers](https://jobs.sciencecareers.org/) | ✅ 已接入 | 站点地图 + 岗位页 | 69 | 允许 | HTTP 200 / HTTP 200 | — |
+| [THE Unijobs](https://www.timeshighereducation.com/unijobs/) | ✅ 已接入 | — | 121 | 允许 | HTTP 200 / HTTP 200 | 2026-12-17 起整站（包括 robots.txt 与 RSS）改成要运行 JavaScript 的人机验证页，按规则不绕过；原先经它收到最多的学校改读学校自己的招聘页（已接马萨里克大学） |
+| [Academic Jobs Online](https://academicjobsonline.org/ajo/jobs) | ✅ 已接入 | RSS + 岗位页（每 5 秒一次） | 121 | 允许，要求每 5 秒一次 | HTTP 200 / HTTP 200 | — |
+| [SAP SuccessFactors（大学招聘系统：EPFL、TU Delft、维也纳、赫尔辛基、根特等）](https://careers.epfl.ch/) | ✅ 已接入 | 各校站点地图 + 岗位页 | 119 | 允许 | HTTP 200 / HTTP 200 | — |
+| [Oracle Recruiting（大学招聘系统：DTU、南丹麦大学）](https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions) | ✅ 已接入 | 候选人站点的公开接口 | 90 | 无 robots.txt（HTTP 404） | HTTP 200 / HTTP 200 | — |
 | [MathJobs（美国数学会）](https://www.mathjobs.org/jobs) | ✅ 已接入 | RSS + 岗位页（每 5 秒一次） | 68 | 允许，要求每 5 秒一次 | HTTP 200 / HTTP 200 | — |
+| [Science Careers](https://jobs.sciencecareers.org/) | ✅ 已接入 | 站点地图 + 岗位页 | 67 | 允许 | HTTP 200 / HTTP 200 | — |
 | [TAMU 自然资源招聘板（生态/林学）](https://jobs.rwfm.tamu.edu/) | ✅ 已接入 | 列表页 + 岗位页 | 65 | 无 robots.txt（HTTP 404） | HTTP 200 / HTTP 200 | — |
-| [FAPESP Oportunidades（巴西圣保罗州研究基金会）](https://oportunidades.fapesp.br/) | ✅ 已接入 | 列表页 + 公告页（博士 / 博后奖学金） | 65 | 无 robots.txt（HTTP 404） | HTTP 200 / HTTP 200 | — |
+| [FAPESP Oportunidades（巴西圣保罗州研究基金会）](https://oportunidades.fapesp.br/) | ✅ 已接入 | 列表页 + 公告页（博士 / 博后奖学金） | 62 | 无 robots.txt（HTTP 404） | HTTP 200 / HTTP 200 | — |
 | [EGU Jobs（欧洲地球科学联合会）](https://www.egu.eu/jobs/) | ✅ 已接入 | 列表页 + 岗位页（结构化截止字段） | 62 | 允许 | HTTP 200 / HTTP 200 | — |
-| [Workday（大学招聘系统：Aalto、NTU、悉尼、墨尔本、UQ、UBC 等）](https://aalto.wd3.myworkdayjobs.com/aalto) | ✅ 已接入 | 各校站点地图 + 公开岗位接口 | 59 | 无 robots.txt（HTTP 429） | HTTP 429 / HTTP 429 | — |
+| [Workday（大学招聘系统：Aalto、NTU、悉尼、墨尔本、UQ、UBC 等）](https://aalto.wd3.myworkdayjobs.com/aalto) | ✅ 已接入 | 各校站点地图 + 公开岗位接口 | 58 | 无 robots.txt（HTTP 429） | HTTP 429 / HTTP 429 | — |
 | [EconJobMarket（经济学）](https://econjobmarket.org/) | ✅ 已接入 | 列表页 + 岗位页（只收博后） | 54 | 允许 | HTTP 200 / HTTP 200 | — |
 | [ReachMee（大学招聘系统：Chalmers）](https://www.chalmers.se/en/about-chalmers/work-with-us/vacancies/) | ✅ 已接入 | 外部招聘站列表页 + 岗位页 | 54 | 无 robots.txt（HTTP 404） | HTTP 200 / HTTP 200 | — |
-| [DAAD PhDGermany](https://www.daad.de/en/studying-in-germany/phd-studies-research/phd-germany/) | ✅ 已接入 | 列表页 + 岗位页（链接需带 phd-id） | 46 | 允许 | HTTP 200 / HTTP 200 | — |
-| [Inria Jobs](https://jobs.inria.fr/public/classic/en/offres) | ✅ 已接入 | 列表页 + 岗位页 | 44 | 允许 | HTTP 200 / HTTP 200 | — |
-| [KU Leuven 招聘站（比利时）](https://www.kuleuven.be/personeel/jobsite/jobs/phd) | ✅ 已接入 | 学校搜索组件的公开列表 + 岗位页 | 42 | 允许 | ConnectionError / HTTP 200 | — |
+| [DAAD PhDGermany](https://www.daad.de/en/studying-in-germany/phd-studies-research/phd-germany/) | ✅ 已接入 | 列表页 + 岗位页（链接需带 phd-id） | 46 | 允许 | HTTP 200 / HTTP 403 | — |
+| [Inria Jobs](https://jobs.inria.fr/public/classic/en/offres) | ✅ 已接入 | 列表页 + 岗位页 | 42 | 允许 | HTTP 200 / HTTP 200 | — |
+| [KU Leuven 招聘站（比利时）](https://www.kuleuven.be/personeel/jobsite/jobs/phd) | ✅ 已接入 | 学校搜索组件的公开列表 + 岗位页 | 42 | robots.txt 取不到（ConnectionError） | HTTP 200 / HTTP 200 | — |
 | [ETH Zurich Jobs](https://jobs.ethz.ch/) | ✅ 已接入 | 列表页 + 岗位页 | 36 | 允许 | HTTP 200 / HTTP 200 | — |
 | [FENS Job Market（神经科学）](https://www.fens.org/careers/job-market) | ✅ 已接入 | 列表页 + 岗位页 | 36 | 允许 | HTTP 200 / HTTP 200 | — |
+| [H-Net Job Guide（人文社科）](https://networks.h-net.org/jobs) | ✅ 已接入 | 列表页 + 岗位页（每 5 秒一次） | 33 | 允许，要求每 5 秒一次 | HTTP 404 / HTTP 429 | — |
 | [Aarhus University（丹麦）](https://international.au.dk/about/profile/vacant-positions/) | ✅ 已接入 | 列表页内嵌数据 + 岗位页 | 31 | 无 robots.txt（HTTP 404） | HTTP 200 / HTTP 200 | — |
-| [H-Net Job Guide（人文社科）](https://networks.h-net.org/jobs) | ✅ 已接入 | 列表页 + 岗位页（每 5 秒一次） | 28 | 允许，要求每 5 秒一次 | HTTP 404 / HTTP 404 | — |
 | [Masaryk University 招聘页（捷克）](https://www.muni.cz/en/about-us/careers/find-the-right-job-for-you) | ✅ 已接入 | 列表页 + 岗位页（THE Unijobs 被拦后改读原始出处） | 18 | 允许 | HTTP 200 / HTTP 200 | — |
 | [马普学会（Max Planck）](https://www.mpg.de/stellenboerse) | ✅ 已接入 | RSS + 岗位页 | 15 | 允许 | HTTP 200 / HTTP 200 | — |
 | [LINGUIST List（语言学）](https://linguistlist.org/) | ✅ 已接入 | RSS + 公告页 | 14 | 允许 | HTTP 200 / HTTP 200 | — |
@@ -44,16 +44,16 @@
 | [PSI（瑞士保罗谢勒研究所）](https://www.psi.ch/en/hr/job-opportunities) | ✅ 已接入 | 列表页 + 岗位页 | 10 | 允许 | HTTP 200 / HTTP 200 | — |
 | [Institut Pasteur](https://research.pasteur.fr/en/jobs/) | ✅ 已接入 | 列表页 + 岗位页 | 8 | 允许 | HTTP 200 / HTTP 200 | — |
 | [ELLIS Jobs（欧洲 AI 研究网络）](https://ellis.eu/research/jobs) | ✅ 已接入 | 列表页 + 岗位页 | 7 | 允许 | HTTP 200 / HTTP 200 | — |
-| [Universität Innsbruck 招聘门户](https://lfuonline.uibk.ac.at/public/karriereportal.home?rubrik_in=PSP) | ✅ 已接入 | 列表页 + 岗位页 | 6 | 允许 | HTTP 200 / HTTP 200 | — |
-| [PageUp（大学招聘系统：港大、La Trobe）](https://jobs.hku.hk/en/listing/) | ✅ 已接入 | 列表页 + 岗位页（每 4 秒一次） | 5 | 允许，要求每 5 秒一次 | HTTP 202 / HTTP 200 | 列表页能读，但岗位页对程序访问一律弹 AWS WAF 人机验证（HTTP 202）；不绕过，遇到就停 |
-| [INFN（意大利国家核物理研究院）](https://jobs.dsi.infn.it/) | ✅ 已接入 | 列表页 + 公告页（博后合同） | 5 | 无 robots.txt（HTTP 404） | HTTP 200 / HTTP 200 | — |
+| [PageUp（大学招聘系统：港大、La Trobe）](https://jobs.hku.hk/en/listing/) | ✅ 已接入 | 列表页 + 岗位页（每 4 秒一次） | 5 | 允许，要求每 5 秒一次 | HTTP 200 / HTTP 200 | 列表页能读，但岗位页对程序访问一律弹 AWS WAF 人机验证（HTTP 202）；不绕过，遇到就停 |
+| [Universität Innsbruck 招聘门户](https://lfuonline.uibk.ac.at/public/karriereportal.home?rubrik_in=PSP) | ✅ 已接入 | 列表页 + 岗位页 | 5 | 允许 | HTTP 200 / HTTP 200 | — |
+| [INFN（意大利国家核物理研究院）](https://jobs.dsi.infn.it/) | ✅ 已接入 | 列表页 + 公告页（博后合同） | 4 | 无 robots.txt（HTTP 404） | HTTP 200 / HTTP 200 | — |
 | [IBS（韩国基础科学研究院）](https://www.ibs.re.kr/prog/recruit/eng/sub04_01/list.do) | ✅ 已接入 | 列表页 + 岗位页（不下载附件，robots.txt 禁止） | 2 | 允许 | HTTP 200 / HTTP 200 | — |
 | [ESO（欧洲南方天文台）](https://recruitment.eso.org/) | ✅ 已接入 | 列表页 + 岗位页 | 1 | 允许 | HTTP 200 / HTTP 200 | — |
 | [EURAXESS](https://euraxess.ec.europa.eu/jobs/search) | ⏸ 未接入 | — | — | 允许 | HTTP 200 / HTTP 200 | robots.txt 禁止程序读取岗位页（Disallow: /jobs/*）；已起草数据合作申请 |
 | [academics.de（德国）](https://www.academics.de/) | ⏸ 未接入 | — | — | 允许 | HTTP 200 / HTTP 200 | robots.txt 写明自动采集需书面许可；已起草数据合作申请 |
 | [FindAPostdoc](https://www.findapostdoc.com/) | ⏸ 未接入 | — | — | 允许 | HTTP 200 / HTTP 200 | 所有程序访问返回 403 |
 | [Academic Positions](https://academicpositions.com/) | ⛔ 不允许 | — | — | 允许 | HTTP 403 / HTTP 403 | 所有程序访问返回 403 |
-| [ADUM（法国博士论文岗位）](https://adum.fr/) | ⛔ 不允许 | — | — | 禁止 | HTTP 429 / HTTP 200 | robots.txt 对所有程序 Disallow: / |
+| [ADUM（法国博士论文岗位）](https://adum.fr/) | ⛔ 不允许 | — | — | 禁止 | HTTP 200 / HTTP 200 | robots.txt 对所有程序 Disallow: / |
 | [JREC-IN Portal（日本）](https://jrecin.jst.go.jp/) | ⏸ 未接入 | — | — | 允许 | HTTP 200 / HTTP 200 | robots.txt 允许，但使用条款第 3 条规定转载岗位信息需事先向 JST 申请许可；未申请前不收 |
 | [PhilJobs（哲学）](https://philjobs.org/) | ⏸ 未接入 | — | — | 允许 | HTTP 200 / HTTP 200 | 使用条款禁止把内容录入数据库（个人使用除外） |
 | [AEA JOE（经济学）](https://www.aeaweb.org/joe/) | ⏸ 未接入 | — | — | 允许 | HTTP 200 / HTTP 200 | 页面写明未经美国经济学会书面许可不得抓取 |
@@ -64,11 +64,11 @@
 
 ## 核对过的高质量信源：能否打开
 
-对 3966 条逐页核对过官网的信源实际访问一次：✅ 能打开 3720（93%）· ⚠️ 服务器拦截脚本或需登录 148 · ❌ 失效 98。
+对 3966 条逐页核对过官网的信源实际访问一次：✅ 能打开 3678（92%）· ⚠️ 服务器拦截脚本或需登录 192 · ❌ 失效 96。
 
 “拦截”多数是网站拒绝脚本访问（403、Cloudflare 验证、限制境外访问），用浏览器通常能正常打开；“失效”是 404/410 或域名解析失败，已排进核实队列优先处理。
 
-### ❌ 失效（98）
+### ❌ 失效（96）
 
 <details><summary>展开清单</summary>
 
@@ -89,8 +89,8 @@
 | [Fondazione Telethon 全球科学人才征集](https://www.fondazionetelethon.it/en/what-we-do/research/research-calls/global-call-for-scientific-talent-at-the-fondazione-telethon-institutes/) | HTTP 404 |
 | [HITEC 亥姆霍兹能源与气候博士培训项目（Jülich）](https://www.hitec-graduate-school.de/call2025) | HTTP 404 |
 | [Helmholtz Munich 计算健康中心博后项目](https://www.helmholtz-munich.de/en/chc-postdoc) | HTTP 404 |
-| [IGBMC 博士课题与实习页](https://www.igbmc.fr/en/training/internships-and-thesis) | HTTP 404 |
 | [IMPRS 量子科学与技术（慕尼黑）博士招生](https://www.quantum-munich.de/304819/research-positions) | HTTP 404 |
+| [IMPRS-QD 海德堡量子动力学与凝聚态国际研究生院（申请页）](https://www.mpi-hd.mpg.de/imprs-qd/appladmiss1.html?&L=458) | HTTP 404 |
 | [ISAE-SUPAERO 博士研究团队（含 ONERA 联合团队）](https://www.isae-supaero.fr/en/research/doctoral-programs/the-doctoral-research-teams/doctoral-research-teams) | HTTP 404 |
 | [IST Austria 全额资助博士项目（OeAD 公告）](https://oead.at/en/news/article/2025/12/new-fully-funded-phd-positions-at-ista) | HTTP 404 |
 | [ISTA 全额资助博士岗（奥地利留学门户）](https://studyinaustria.at/en/news/article/2025/12/new-fully-funded-phd-positions-at-ista) | HTTP 404 |
@@ -112,7 +112,7 @@
 | [Queen's University Belfast / CSC 博士奖学金（2026 版）](https://www.qub.ac.uk/Study/international-students/international-scholarships/china/queens-university-china-scholarship-council-phd-scholarships-2026/) | HTTP 404 |
 | [RIKEN AIP 博士后（26-548，可解释 AI 团队）](https://www.riken.jp/en/careers/researchers/20260609_2/index.html) | HTTP 404 |
 | [RMIT Data61 博士奖学金](https://www.rmit.edu.au/students/careers-opportunities/scholarships/research/phd-data61) | HTTP 404 |
-| [Strathclyde Diamond Jubilee 博士奖学金（人文与社会科学学院，国际生）](https://www.strath.ac.uk/studywithus/scholarships/diamondjubileeresearchscholarshipinternationalfacultyofhumanitiessocialsciences/) | HTTP 404 |
+| [Stipendium Hungaricum 2026/27 申请公告（匈牙利政府奖学金，含博士）](https://stipendiumhungaricum.hu/news/application-is-on-for-the-2026-2027-stipendium-hungaricum-scholarship/) | HTTP 404 |
 | [Swinburne 博士研究津贴奖学金](https://www.swinburne.edu.au/study/options/scholarships/510/swinburne-research-stipend-scholarships/) | HTTP 404 |
 | [Technion 研究生卓越奖学金与奖项](https://graduate.technion.ac.il/en/excellence-scholarships-and-awards/) | HTTP 404 |
 | [UKRI 博士 studentship 申请指南（含 MRC DTP）](https://www.ukri.org/what-we-do/developing-people-and-skills/find-studentships-and-doctoral-training/get-a-studentship-to-fund-your-doctorate/) | HTTP 404 |
@@ -125,6 +125,7 @@
 | [佛罗里达大西洋大学数学系博士助教](https://www.math.fau.edu/ta.php) | HTTP 404 |
 | [剑桥 Kavli 宇宙学研究所研究员（Kavli Institute Fellowship）](https://www.kicc.cam.ac.uk/jobs/kavli-institute-fellowship) | HTTP 404 |
 | [加州理工地震实验室主任博士后学者](https://www.gps.caltech.edu/about/positions-available/postdoctoral-positions/seismological-laboratory-directors-postdoctoral-scholar) | HTTP 404 |
+| [匈牙利 Stipendium Hungaricum 官方项目检索入口（Study Finder）](https://stipendiumhungaricum.hu/study) | HTTP 404 |
 | [北爱尔兰 DfE 博士奖学金（女王大学贝尔法斯特分校）](https://www.qub.ac.uk/Study/AHSS/phd/dfe/) | HTTP 404 |
 | [卑尔根大学空缺岗位总页（指向 Jobbnorge）](https://www.uib.no/positions) | HTTP 404 |
 | [南挪威大学（USN）CELECT 中心职位公告](https://www.usn.no/celect/stillingsutlysninger) | HTTP 404 |
@@ -136,8 +137,6 @@
 | [奥胡斯大学文学院 4+4 博士奖学金公开征集（含人类学）](https://phd.arts.au.dk/applicants/open-and-specific-calls/deadline/phd-open-call-e2026-uk) | HTTP 404 |
 | [巴塞尔历史研究生院（BGSH）Starter Scholarship（2027 年 4 月开始）](https://jobs.unibas.ch/offene-stellen/starter-scholarships-of-the-basel-graduate-school-of-history/43646da9-a53a-4dba-86dc-b823a312cefb) | HTTP 404 |
 | [布里斯托大学 CSC 联合奖学金（化学学院）](https://www.bristol.ac.uk/chemistry/postgraduate/pg-vacancies/phd-scholarships-and-overseas-applicants/china-scholarship-council-phd-scholarships/) | HTTP 404 |
-| [延世大学 Yonsei Frontier Lab 博士后研究员（非韩国籍）](https://yfl.yonsei.ac.kr/yfl/programs/programs02.do) | HTTP 404 |
-| [成均馆大学研究生国际生奖学金](https://admission-global.skku.edu/eng/grad/scholarship_grad.html) | HTTP 404 |
 | [拉瓦尔大学 Goodman 药物研发博士奖学金](https://pha.ulaval.ca/en/research/translate-to-english-bourses-detudes-doctorales-goodman) | HTTP 404 |
 | [斯威本科技大学研究生研究奖（SUPRA）](https://www.swinburne.edu.au/study/options/scholarships/221/swinburne-university-postgraduate-research-award/) | HTTP 404 |
 | [斯洛伐克教育部双边奖学金（含中国名额）](https://www.minedu.sk/data/att/b40/34776.b2a337.pdf) | HTTP 404 |
@@ -168,28 +167,34 @@
 | [芝加哥大学社会科学部博士资助（Fellowship Support）](https://socialsciences.uchicago.edu/node/23458) | HTTP 404 |
 | [英国国家档案馆 · 合作博士（Collaborative Doctoral Partnerships）指南](https://www.nationalarchives.gov.uk/professional-guidance-and-services/our-research-and-academic-collaboration/research-education-and-training/collaborative-phds/guidance-notes-collaborative-doctoral-partnerships) | HTTP 410 |
 | [贝尔法斯特女王大学 DfE 全额博士奖学金（媒体与广播）](https://www.qub.ac.uk/home/courses/postgraduate-research/phd-opportunities/dfe-fully-funded-phd-studentships--media-and-broadcast.html) | HTTP 404 |
-| [里尔大学 ENGSYS 博士资助征集汇总（2026）](https://edengsys.univ-lille.fr/en/welcome/news/news-detail/campagnes-de-financements-de-these-2026) | HTTP 404 |
 | [香港中文大学 · 研究生助学金（PGS）与 HKPFS 说明](https://www.cuhk.edu.hk/english/admissions/postgraduate-studentship.html) | HTTP 404 |
 | [马普社会研究所（MPIfG）博士后项目 2027](https://career.mpifg.de/jobposting/f1a23704941b57f4027f3ade1c690267f800ee0b0) | HTTP 410 |
 | [魏玛包豪斯大学艺术与设计博士](https://uni-weimar.de/en/university/research-and-art/academic-careers/doctorate/doctoral-programmes) | HTTP 404 |
 
 </details>
 
-### ⚠️ 拦截脚本 / 需登录（148）
+### ⚠️ 拦截脚本 / 需登录（192）
 
 <details><summary>展开清单</summary>
 
 | 信源 | 结果 |
 |---|---|
+| [ALMOA 博士网络（Klagenfurt 协调，13 个博士岗）](https://almoa.aau.at/?page_id=48) | ConnectionError |
 | [ANU Taiyang and Loong 计算生物博士奖学金（JCSMR）](https://jcsmr.anu.edu.au/study/talo-program/taiyang-and-loong-phd-scholarships) | HTTP 403 |
 | [Aalto 大学 MSCA 博士网络岗：电推进太阳风帆任务设计](https://www.aalto.fi/en/open-positions/doctoral-researcher-msca-doctoral-network-position-electric-solar-wind-sail-mission-design) | HTTP 403 |
 | [Alliance Paris Lumières 博士后合同（2027 批次）](https://www.univ-paris8.fr/Contrats-Post-doctoraux-2026-Paris-Lumieres-Alliance) | ProxyError |
 | [Berlin Mathematical School（MATH+）](https://math-berlin.de/application) | ConnectionError |
+| [Biozentrum 博士生常见问题（FAQ）](https://phdstudents.biozentrum.unibas.ch/?p=152) | ConnectionError |
 | [CEA DAM 2026 博士后岗位手册](https://www-dam.cea.fr/dam/wp-content/uploads/2026/02/Livret-postdoctorats2026-DAM.pdf) | HTTP 503 |
 | [CEA DAM 2026 博士课题手册](https://www-dam.cea.fr/dam/wp-content/uploads/2025/12/livret-theses-2026-CEA-DAM.pdf) | HTTP 503 |
+| [CEMFI 经济学博士项目 · 招生与奖学金（马德里）](https://www.cemfi.es/programs/phd/admissions.asp) | ConnectionError |
 | [CIFRE（法国企业联合培养博士）说明](https://static.psl.eu/sites/default/files/2026-07/Webinaire%20CIFRE%20COFRA%2007.04.26.pdf) | ConnectionError |
 | [CISPA CRISTAL 实验室 可信 AI 博士与博后招聘](https://career.cispa.de/jobs/cristal-lab-26-146) | HTTP 403 |
+| [CNRS 加拿大–法国数学国际研究所（IRL）博士合同](https://canadafrance.pages.math.cnrs.fr/posts/2026_03_20_theses_irl/) | HTTP 502 |
+| [CREST / GENES 博士合同（ENSAE 经济与统计）](https://crest.science/?p=11510) | ConnectionError |
+| [CSC 与希伯来大学（HUJI）博士奖学金项目](https://international.huji.ac.il/sites/default/files/internationalnew/files/csc-huji_scholarship_program_2024-2025_final_3.pdf) | ConnectionError |
 | [CSIRO AI for Missions 博士奖学金（澳大利亚）](https://www.csiro.au/en/careers/Scholarships-student-opportunities/Postgraduate-programs-and-Scholarships/AI-for-Missions-PhD-Program) | HTTP 403 |
+| [CSIRO Data61 PhD 奖学金（Study Australia 官方检索页）](https://search.studyaustralia.gov.au/scholarship/data61-phd-scholarship/e18d26a8362937016e062999ef29aa34) | HTTP 500 |
 | [CSIRO Postdoctoral Fellowships（含 CERC 研究员岗位）](https://www.csiro.au/en/careers/career-opportunities/postdoctoral-fellowships) | HTTP 403 |
 | [CSIRO iPhD 工业博士项目（研究机会列表）](https://www.csiro.au/en/careers/scholarships-student-opportunities/postgraduate-programs-and-scholarships/industry-phd/iphd-news/iphd-program-research-opportunities) | HTTP 403 |
 | [CSIRO 工业博士（iPhD）项目机会](https://research.csiro.au/iphd-opportunities) | HTTP 403 |
@@ -199,10 +204,14 @@
 | [DAAD 北京代表处](https://www.daad.org.cn/) | HTTP 503 |
 | [DAAD-王宽诚博士后奖学金（中文页）](https://www.daad.org.cn/zh/find-funding/funding-programmes-in-germany/daad-kc-wong-postdoc-fellowships/) | HTTP 503 |
 | [Dartmouth Leslie Center 梅隆博士后（Mellon Postdoctoral Fellowships）](https://leslie.dartmouth.edu/postdocs/mellon-postdoctoral-fellowships) | HTTP 403 |
+| [ED3C 大脑·认知·行为博士学校 博士合同（PAC 竞争分配）条款](https://ed3c.sorbonne-universite.fr/en/financements/doctoral-contract-allocation-process-su-psl-upc/terms-and-conditions-doctoral-contract) | ConnectionError |
+| [ELLIS Freiburg 新闻与职位公告](https://ellis.uni-freiburg.de/news) | ReadTimeout |
+| [ELLIS PhD & Postdoc Program（弗赖堡单元页）](https://ellis-d.cs.uni-freiburg.de/programs/ellis-phd-postdoc-program) | ReadTimeout |
 | [ENS Paris-Saclay · CSC 博士资助通知](https://ens-paris-saclay.fr/en/node/9926) | HTTP 503 |
 | [ENS Paris-Saclay 特定博士合同（CDSN）](https://ens-paris-saclay.fr/en/node/447) | HTTP 503 |
 | [ENS de Lyon CSC 博士资助](https://www.ens-lyon.fr/en/node/367640) | HTTP 403 |
 | [ESRC SENSS 博士奖学金（埃塞克斯大学牵头的社会科学 DTP）](https://www.essex.ac.uk/postgraduate/research/doctoral-training-partnerships/senss) | SSLError |
+| [ESRF 欧洲同步辐射装置博士项目（PhD Programme）](https://www.esrf.fr/home/UsersAndScience/the-phd-programme-at-the-esrf.html) | HTTP 503 |
 | [EUROfusion 工程资助（Engineering Grants）](https://euro-fusion.org/eurofusion-news/applications-open-for-the-2027-eurofusion-engineering-grants/) | SSLError |
 | [EUTOPIA 联合培养（co-tutelle）博士项目总页](https://eutopia-university.eu/opportunities/eutopia-phd-co-tutelle-programme/) | HTTP 503 |
 | [FWO 博士研究员奖学金（基础研究，佛兰德）](https://fwo.be/en/support-programmes/all-calls/phd/phd-fellowship-fundamental-research) | SSLError |
@@ -210,46 +219,50 @@
 | [FWO 比利时高级博士后奖学金（Senior Postdoctoral）](https://www.fwo.be/en/fellowships-funding/postdoctoral-fellowships/senior-postdoctoral-fellowship/) | SSLError |
 | [FWO（Research Foundation – Flanders）](https://www.fwo.be/en/support-programmes/phd-fellowships/) | SSLError |
 | [Federation University 研究生（HDR）奖学金总页](https://federation.edu.au/research/graduate-research-school/hdr-scholarships) | HTTP 403 |
+| [ForHistIur 法律史职位公告](https://forhistiur.net/news/stellenanzeige/) | ConnectionError |
 | [Ford Foundation Predoctoral Fellowship（经高校页面介绍）](https://fellowships.sfsu.edu/ford-foundation-predoctoral-fellowships) | HTTP 403 |
-| [Fred Hutch 与华盛顿大学联合分子与细胞生物学博士项目](https://fredhutch.org/en/education-training/graduate-program.html) | SSLError |
-| [Fred Hutch 博士后项目总览](https://fredhutch.org/en/education-training/postdoctoral-fellows-programs.html) | SSLError |
 | [G-Evol 开放博士岗位列表（明斯特大学）](https://g-evol.uni-muenster.de/?p=14) | ConnectionError |
 | [G-Research 研究生奖学金（牛津数学所）](https://www.maths.ox.ac.uk/node/70633) | HTTP 403 |
 | [GSI 亥姆霍兹重离子研究中心 HGS-HIRe for FAIR 研究生院](https://gsi.de/work/wissenschaftliche_netzwerke/hgs_hire.htm) | HTTP 503 |
+| [Georg H. Endress 博士后奖学金（巴塞尔–弗赖堡量子集群）](https://bqc.unibas.ch/en/network/georg-h-endress-postdoc-cluster/open-calls/) | ConnectionError |
 | [HKU 计算与数据科学学院 PhD/MPhil 招生页](https://cs.hku.hk/programmes/research-based/mphil-phd-admission) | ConnectionError |
 | [HKU 计算机科学系 2027 年研究型博士申请指南](https://cs.hku.hk/programmes/research-based/how-to-apply-2027) | ConnectionError |
 | [Harvard GSAS 博士资助扩展公告](https://gsas.harvard.edu/news/harvard-griffin-gsas-expands-phd-financial-support) | HTTP 403 |
 | [Harvard GSAS 博士资助页](https://gsas.harvard.edu/financial-support/funding-and-aid/financial-support-phd-students) | HTTP 403 |
 | [Henri Lebesgue 数学中心博士资助（雷恩、南特、布雷斯特等实验室）](https://www.lebesgue.fr/phdgrants) | ConnectionError |
-| [ICMAT Severo Ochoa 博士研究奖学金（FPI，马德里）](https://www.icmat.es/severo-ochoa/fpi/) | ConnectionError |
 | [IEEE VIS Open Positions 邮件列表](https://listserv.uni-tuebingen.de/pipermail/ieee_vis_open_positions/) | ConnectionError |
 | [IFOM 癌症生物学博士项目（米兰）](https://ifom.eu/en/training/phd-cancer-biology.php) | SSLError |
+| [IGBMC 博士课题与实习页](https://www.igbmc.fr/en/training/internships-and-thesis) | HTTP 403 |
+| [IGBMC（斯特拉斯堡）招聘与职位页](https://www.igbmc.fr/en/igbmc/life-at-igbmc/job-offers) | HTTP 403 |
+| [IIUM Postgraduate Ummatic 博士奖学金（2026）](https://centre.iium.edu.my/cps/wp-content/uploads/sites/2/2026/05/PG-Ummatic-Scholarship-Poster.pdf) | ConnectionError |
 | [IMCBio 国际博士项目（斯特拉斯堡大学研究生院，IGBMC 等实验室）](https://imcbio-phdprogram.unistra.fr/) | HTTP 403 |
 | [IMPRS Astrophysics（加兴，马普天体物理国际研究生院）](https://www.imprs-astro.mpg.de/) | ConnectionError |
 | [IMPRS Mathematics in the Sciences（莱比锡）](https://application-mis.opencampus.net/) | HTTP 503 |
 | [IMPRS on Astrophysics（LMU 慕尼黑 / MPE、MPA、ESO 联合国际研究生院）](https://www.imprs-astro.mpg.de/content/application.html) | ConnectionError |
 | [IMPRS-KIR「Knowledge and Its Resources: Historical Reciprocities」博士项目（MPIWG 与柏林三所大学）](https://imprs.mpiwg-berlin.mpg.de/sites/default/files/inline-files/Call_IMPRS-KIR_2026.pdf) | ConnectionError |
-| [IMPRS-QD 海德堡量子动力学与凝聚态国际研究生院（申请页）](https://www.mpi-hd.mpg.de/imprs-qd/appladmiss1.html?&L=458) | ConnectionError（连接失败，可能限制境外访问） |
 | [INSA Lyon × UTT CSC 全额博士项目](https://fedora.insa-lyon.fr/en/page/ut-insacsc-program) | HTTP 503 |
 | [IP Paris 与 CSC 联合博士资助项目](https://www.ip-paris.fr/en/education/international/cooperation-china) | HTTP 403 |
 | [IZA 劳动经济研究所招聘平台](https://jobs.iza.org/) | ProxyError |
 | [Inria AVIZ 可视化与人机交互团队招聘页](https://www.aviz.fr/Research/Jobs) | SSLError |
 | [Institut Curie 国际博士项目（IC-PhD，巴黎）](https://training.institut-curie.org/landing/2) | ConnectionError |
+| [Jobindex 科研岗位搜索（丹麦）](https://www.jobindex.dk/jobsoegning/undervisning/forskning?q=thesis) | HTTP 502 |
 | [KSU 沙特国王大学全职博士后](https://dsrs.ksu.edu.sa/en/Postdoc) | HTTP 403 |
 | [Kavli IPMU 博士后研究员（PD 计划）](https://www.ipmu.jp/en/node/9303) | HTTP 403 |
 | [Kempner Research Fellowship（哈佛 Kempner 研究所）](https://kempnerinstitute.harvard.edu/kempner-institute-research-fellowship) | HTTP 403 |
 | [L'Institut Agro 博士学院与博士项目（法国）](https://en.institut-agro-montpellier.fr/programs/degree-programs/phd/phd-schools) | ConnectionError |
 | [LBNL ALS 合作博士后奖学金（Advanced Light Source）](https://als.lbl.gov/about/career-opportunities/als-collaborative-postdoctoral-fellowship-program/) | HTTP 403 |
+| [Life Science Zurich Graduate School](https://www.lifescience-graduateschool.uzh.ch) | ConnectionError |
 | [Los Alamos National Laboratory 博士后项目 · 资格与聘任说明](https://lanl.gov/engage/collaboration/postdoctoral-research/becoming-a-postdoc/eligibility-and-appointments) | HTTP 403（GitHub Actions 上可访问；本服务器：HTTP 404） |
-| [Luiss Guido Carli 博士项目招生入口（Data Science / Economics / Law & Business / Management / Politics）](https://phd.luiss.it/ammissione/) | HTTP 500 |
 | [MIT 微生物学博士](https://oge.mit.edu/programs/microbiology/) | HTTP 403 |
 | [MIT 斯隆管理学院博士项目（研究生教育办公室入口）](https://oge.mit.edu/programs/mit-sloan-phd-program/) | HTTP 403 |
 | [MIT 生物工程博士](https://oge.mit.edu/programs/biological-engineering-2/) | HTTP 403 |
 | [MIT 研究生 Fellowship 标准月薪（AY2027，2026-27 学年）](https://gue.mit.edu/?p=8344) | HTTP 403 |
 | [MRC AIM 博士培训项目（伯明翰/莱斯特/诺丁汉）](https://more.bham.ac.uk/mrc-aim/) | ConnectionError |
+| [Monash VL4AI · 分布式 AI / 自主机器人（Monash–NVIDIA）全奖博士岗位](https://vl4ai.erc.monash.edu/positions/distrobot-phd/) | ConnectionError |
+| [Monash VL4AI 视觉-语言 AI 研究组博士岗位](https://vl4ai.erc.monash.edu/positions/general-phd/) | ConnectionError |
 | [NASA Postdoctoral Program（NPP，可派驻 JPL）](https://postdocs.jpl.nasa.gov/prospective-postdocs/postdoc-programs/) | ProxyError |
 | [NBER 财富与收入不平等博士后](https://www.nber.org/calls-papers-and-proposals/post-doctoral-fellowship-wealth-and-income-inequality) | HTTP 403 |
-| [NDSEG Fellowship（美国国防部）](https://ndseg.org/eligibility) | ConnectionError |
+| [NEXTSTEP 博士项目（ESRF 与 ILL，MSCA COFUND）](https://esrf.fr/home/UsersAndScience/the-phd-programme-at-the-esrf/nextstep.html) | HTTP 503 |
 | [NYU Hauser/Remarque 全球研究员（国际法与欧洲法）](https://www.law.nyu.edu/global/globalvisitorsprogram/hauserremarquefellows) | HTTP 403 |
 | [NYU 法与经济中心博士后（Post-Graduate）研究员](https://www.law.nyu.edu/centers/laweconomics/post-graduate-fellowship) | HTTP 403 |
 | [NYU 法学院 Hauser Global Fellows](https://www.law.nyu.edu/global/globalvisitorsprogram/programoverview) | HTTP 403 |
@@ -257,13 +270,15 @@
 | [Nord 大学商学院博士项目（挪威）](https://www.nord.no/en/studies/phd-in-business-phd-programme) | HTTP 403 |
 | [Ohio State ECE 博士资助](https://ece.osu.edu/funding-your-graduate-education) | HTTP 403 |
 | [PSL 数学与应用研究生项目博士合同（2026 批次）](https://static.psl.eu/sites/default/files/2026-03/Contrats_doctoraux_PG-Mathematiques-et-applications-PSL%20%28FR%29%20Campagne%202026.pdf) | ConnectionError |
-| [Paris Region PhD 大巴黎地区产学合作博士资助](https://www.iledefrance.fr/aides-et-appels-a-projets/paris-region-phd-2026) | HTTP 403（GitHub Actions 上可访问；本服务器：HTTP 404） |
+| [Paris Region PhD 大巴黎地区产学合作博士资助](https://www.iledefrance.fr/aides-et-appels-a-projets/paris-region-phd-2026) | HTTP 403 |
 | [Penn State 哲学系博士资助与支持](https://philosophy.la.psu.edu/graduate/prospectivegrads/funding-and-support/) | HTTP 403 |
 | [PolyU 张毅课题组 · 博士、MPhil 与博后招生](https://research.polyu.edu.hk/en/persons/yi-zhang-2/) | HTTP 403 |
 | [RIKEN 化学动力学研究组招聘页](https://www2.riken.jp/chromdyna/en/recruitment/index.html) | ConnectionError |
 | [SOAS 教学奖学金（博士）](https://www.soas.ac.uk/study/student-life/finance/scholarships/soas-teaching-scholarships) | HTTP 403 |
 | [Schlumberger Foundation Faculty for the Future（女性 STEM 博士奖学金）](https://www.facultyforthefuture.net/applications/) | ConnectionError |
 | [Scripps Research 研究生院博士资助](https://education.scripps.edu/graduate/financial-support/) | SSLError |
+| [Strathclyde Diamond Jubilee 博士奖学金（人文与社会科学学院，国际生）](https://www.strath.ac.uk/studywithus/scholarships/diamondjubileeresearchscholarshipinternationalfacultyofhumanitiessocialsciences/) | ConnectionError |
+| [UBC 力学实验室（Mechanics Lab）· 纤维网络孔弹性力学 博士招生](https://blogs.ubc.ca/mechanicslab/joinus/) | HTTP 403 |
 | [UIUC 政治学博士招生 FAQ（五年资助）](https://pol.illinois.edu/admissions/graduate-admissions/graduate-admissions-faq) | HTTP 403 |
 | [UNAM 研究生奖学金 PBEP 招生条款（硕博）](https://www.gaceta.unam.mx/wp-content/uploads/2026/08/260810-convocatorias.pdf) | SSLError |
 | [ÖAW APART-GSK（奥地利科学院·人文社科博后）](https://stipendien.oeaw.ac.at/en/fellowships/apart-gsk) | HTTP 403 |
@@ -273,6 +288,7 @@
 | [伊利诺伊大学厄巴纳-香槟分校 地理与GIS系研究生资助页](https://ggis.illinois.edu/academics/graduate/funding) | HTTP 403 |
 | [伯明翰大学空间研究与引力波博士招生页](https://www.sr.bham.ac.uk/phd/index.php) | ConnectionError |
 | [俄亥俄州立大学 CSE 博士研究/教学助理资助](https://cse.osu.edu/graduate) | HTTP 403 |
+| [克兰菲尔德大学净零航空博士培训中心（Net Zero Aviation CDT）](https://www.cranfield.ac.uk/campaigns/cdt-net-zero-aviation) | HTTP 502 |
 | [利摩日大学 M2 阶段博士合同招募（2026）](https://www.unilim.fr/ced/wp-content/uploads/sites/35/2026/04/Appel-a-candidatures-contrats-doc-M2-2026.pdf) | SSLError |
 | [利摩日大学博士合同征集](https://www.unilim.fr/ced/wp-content/uploads/sites/35/2026/03/Appel-a-candidature-contrats-doctoraux.pdf) | SSLError |
 | [加拿大国家研究理事会（NRC）Luise and Gerhard Herzberg 博士后奖学金](https://cnrc.canada.ca/en/corporate/careers/postdoctoral-fellowship-program) | HTTP 403 |
@@ -286,7 +302,6 @@
 | [埃塞克斯大学 Leverhulme 可持续转型博士中心奖学金](https://www.essex.ac.uk/-/media/documents/directories/fees-and-funding/pgr-terms/sustainable-transitions---leverhulme-doctoral-centre-phd-scholarship-26-27.pdf) | SSLError |
 | [埃塞克斯大学政府系博士奖学金页](https://essex.ac.uk/departments/government/scholarships-and-funding) | SSLError |
 | [埃塞克斯大学研究生奖学金总入口](https://www.essex.ac.uk/postgraduate/research/fees-and-funding/scholarships-and-funding) | SSLError |
-| [塞尔维亚政府奖学金 World in Serbia](https://welcometoserbia.gov.rs/scholarships) | HTTP 503 |
 | [多伦多大学 Daniels 学院 · 博士后资助机会列表](https://www.daniels.utoronto.ca/research-excellence-postdoctoral-fellowship-program) | HTTP 403 |
 | [多伦多大学 EPIC 传染病与大流行博士奖](https://epic.utoronto.ca/?p=2538) | HTTP 403 |
 | [奥地利科学院 Post-DocTrack](https://stipendien.oeaw.ac.at/en/fellowships/post-doctrack) | HTTP 403 |
@@ -298,6 +313,8 @@
 | [宾州州立大学政治学系资助](https://polisci.la.psu.edu/?p=373) | HTTP 403 |
 | [密歇根大学总统博士后项目](https://presidentspostdoc.umich.edu/appointment.php) | HTTP 403 |
 | [居里研究所国际博士项目 IC-PhD（巴黎）](https://enseignement.curie.fr/article/ic-phd) | ConnectionError |
+| [巴塞尔大学 Biozentrum PhD Fellowship](https://www.biozentrum.unibas.ch/news/detail/ready-for-the-next-step-apply-now-for-a-biozentrum-phd-fellowship) | ConnectionError |
+| [巴塞尔大学 Biozentrum PhD 奖学金](https://www.biozentrum.unibas.ch/phd/international-phd-program/phd-fellowships/fellowship-application/) | ConnectionError |
 | [巴塞罗那大学 CSC 博士项目](https://www.ub.edu/beques/3rcicle/altresajuts/CSC.html) | HTTP 403 |
 | [巴塞罗那大学 PREDOCS-UB 预博士合同与研究停留](https://www.ub.edu/beques/3rcicle/PREDOCSUB/estades_conv.html) | HTTP 403 |
 | [巴黎第八大学 ARTE 博士合同（2026–2029）](https://edesta.univ-paris8.fr/IMG/pdf/arte-contrats_doctoraux_2026-2029.pdf) | ProxyError |
@@ -305,26 +322,51 @@
 | [布法罗大学工学院带薪助理（Paid Assistantships）](https://engineering.buffalo.edu/home/academics/grad/new-students/paid-assistantships.html) | HTTP 403 |
 | [布法罗大学经济系研究生资助与助理](https://arts-sciences.buffalo.edu/economics/graduate/financial-aid.html) | HTTP 403 |
 | [布鲁诺·凯斯勒基金会（FBK）国际博士项目](https://phd.fbk.eu/calls/) | HTTP 403 |
-| [希伯来大学 Mandel 学院奖学金与资助页](https://en.mandelschool.huji.ac.il/book/export/html/9411) | HTTP 403 |
+| [希伯来大学 CSC–HUJI 联合奖学金（中国籍博士/博后）](https://thewall.huji.ac.il/cfa-china-scholarship-council-csc-%E2%80%93-hebrew-university-jerusalem-scholarship-program) | ConnectionError |
+| [希伯来大学 Leonard Davis 国际关系研究所博士后（安全、国际政治经济、外交）](https://en.davis.huji.ac.il/node/3185924) | ConnectionError |
+| [希伯来大学 Louis Frieberg 东亚研究博士后（中国、日本、韩国、蒙古）](https://eacenter.huji.ac.il/node/3220309) | ConnectionError |
+| [希伯来大学 Mandel 学院奖学金与资助页](https://en.mandelschool.huji.ac.il/book/export/html/9411) | ConnectionError |
+| [希伯来大学 Racah 物理研究所国际学生与博士资助说明](https://phys.huji.ac.il/international-students) | ConnectionError |
+| [希伯来大学医学研究所（IMRIC）职位页](https://imric.huji.ac.il/node/3207305) | ConnectionError |
+| [希伯来大学博士后奖学金（2027–28 学年，Scholarship Portal 申请）](https://international.huji.ac.il/news/cta-postdoctoral-fellowships-huji) | ConnectionError |
+| [希伯来大学国际办公室学者奖学金与博士后征集总页](https://international.huji.ac.il/news/open-calls) | ConnectionError |
+| [希伯来大学国际办公室：博士研究](https://international.huji.ac.il/doctoral-research) | ConnectionError |
+| [希伯来大学国际生资助机会汇总](https://international.huji.ac.il/funding-opportunities/) | ConnectionError |
 | [康奈尔 Kavli 研究所（KIC）纳米科学实验博士后奖学金](https://www.applykite.com/positions/kic-experimental-postdoctoral-fellowships-in-nanoscale-science-at-cornell-university-8hvcc4df0z) | HTTP 403 |
+| [延世大学 Yonsei Frontier Lab 博士后研究员（非韩国籍）](https://yfl.yonsei.ac.kr/yfl/programs/programs02.do) | ConnectionError |
 | [惠灵顿维多利亚大学 · 国家留学基金委（CSC）联合奖学金](https://www.wgtn.ac.nz/scholarships/current/china-scholarships-council-csc-victoria-university-scholarship-scheme) | HTTP 403 |
 | [惠灵顿维多利亚大学博士奖学金](https://www.wgtn.ac.nz/scholarships/current/wellington-doctoral-scholarship) | HTTP 403 |
 | [成功大学（NCKU）国际博士生奖学金（Study in Taiwan 页）](https://old.studyintaiwan.org/university/scholarship/434) | HTTP 525 |
+| [成均馆大学研究生国际生奖学金](https://admission-global.skku.edu/eng/grad/scholarship_grad.html) | ConnectionError |
 | [日内瓦大学 生命科学博士学院岗位页](https://lifesciencesphd.unige.ch/jobs) | ConnectionError |
+| [明尼苏达大学教育心理学（学习方向）博士奖学金](https://edpsych.umn.edu/academics/psychological-foundations/phd) | SSLError |
 | [柏林卫生研究院 BIH 英文博士项目（Translate to English PhD Programme）](https://bihealth.org/en/translation/innovation-enabler/academy/promotion-of-young-talents/translate-to-englisch-bih-phd-programm) | HTTP 403 |
+| [欧洲同步辐射装置（ESRF）· 博士生项目与招聘条件](https://www.esrf.fr/Jobs/Conditions/PhDStudents) | HTTP 503 |
+| [波兰 Doktorat wdrożeniowy 2026 产业博士计划（MNiSW）](https://www.gov.pl/attachment/9254200b-1fca-4c39-b2d1-f7e35b8685c3) | ConnectionError |
 | [波恩大学数学系 · 博士后岗位](https://www.mathematics.uni-bonn.de/hcm/opportunities/jobs/postdoc-positions) | HTTP 403 |
 | [波茨坦大学计算语言学实验室（CLP）岗位页](https://clp.ling.uni-potsdam.de/positions/) | ConnectionError |
 | [海洋生物实验室（MBL）Whitman 中心研究员计划](https://www.mbl.edu/research/funding-opportunities/whitman-center-fellowships) | HTTP 403 |
 | [爱尔兰 HCI 邮件列表（TCD SIGCHI 分部）](https://sigchi.scss.tcd.ie/mailing-list/) | ConnectionError |
+| [爱尔兰海洋研究所 Cullen 博士奖学金](https://www.marine.ie/site-area/research-funding/research-funding/cullen-scholarship-2025-call) | ConnectionError |
 | [爱荷华州立大学研究生院助教与研究助理](https://www.grad-college.iastate.edu/resources/finance/assistantships) | HTTP 503 |
 | [理研（RIKEN）量子计算中心招聘页（含 IPA 国际项目）](https://rqc.riken.jp/en/recruit.html) | ConnectionError |
+| [生命科学苏黎世研究生院（LSZGS，ETH 与苏黎世大学）博士申请入口](https://www.mls-phd.uzh.ch/en/Admisson-and-Application/PhD-application-Track-1.html) | ConnectionError |
+| [的里雅斯特大学（UNITS）XLII 周期博士公告](https://df.units.it/it/avvisi-dipartimento/80026) | HTTP 403 |
+| [索邦大学 ED 515（复杂生命系统）博士合同](https://ed515.sorbonne-universite.fr/en/financements/doctoral-contract) | ConnectionError |
 | [纽约州立大学布法罗分校运动与营养科学助教/助研岗位](https://publichealth.buffalo.edu/exercise-and-nutrition-sciences/education/financial-assistance/assistantships.html) | HTTP 403 |
+| [苏黎世大学 CEES 东欧与欧亚研究员计划](https://www.cees.uzh.ch/en/Fellowship-Program/Current-Call.html) | ConnectionError |
+| [苏黎世大学 DAST 组职位页](https://www.ifi.uzh.ch/en/dast/jobs.html) | ConnectionError |
+| [苏黎世大学 SPiNS 组 Prospective PhDs and PostDocs](https://www.ifi.uzh.ch/en/spins/Prospective-PhDs-and-PostDocs.html) | ConnectionError |
+| [苏黎世大学博后资助页：ERC Consolidator Grant](https://www.research.uzh.ch/en/funding/postdoc/ERC-Consolidator-Grant.html) | ConnectionError |
+| [苏黎世大学博士项目总览](https://www.grc.uzh.ch/en/counseling/orientation-phd/doctoralprograms.html) | ConnectionError |
 | [莱比锡大学数学研究所博士招生页](https://www.math.uni-leipzig.de/cms2/en/phd/) | ConnectionError |
 | [西班牙 FPU 预博士合同（国家公告）](https://www.ciencia.gob.es/Noticias/2026/junio/novedades-convocatoria.fpu-2026.html) | ConnectionError |
 | [西班牙 Juan de la Cierva 2026](https://www.ciencia.gob.es/Convocatorias/2026/JDC2026.html) | ConnectionError |
 | [西班牙 Ramón y Cajal 2026](https://www.ciencia.gob.es/Convocatorias/2026/RYC26.html) | ConnectionError |
 | [达特茅斯学院研究生院津贴与福利](https://graduate.dartmouth.edu/node/16771) | HTTP 403 |
+| [里尔大学 ENGSYS 博士资助征集汇总（2026）](https://edengsys.univ-lille.fr/en/welcome/news/news-detail/campagnes-de-financements-de-these-2026) | ConnectionError（连接失败，可能限制境外访问） |
 | [长庚大学博士奖学金（Study in Taiwan 页）](https://old.studyintaiwan.org/university/scholarship/339) | HTTP 525 |
+| [阿利坎特神经科学研究所（IN, CSIC-UMH）岗位页](https://in.umh-csic.es/en/the-institute/job-offers/) | ConnectionError |
 | [阿斯顿大学博士项目（健康与生命科学，含资助岗位）](https://www.aston.ac.uk/study/courses/phd-health-and-life-sciences) | HTTP 403 |
 | [马尔凯理工大学（UNIVPM）XLII 周期博士公告](https://www.univpm.it/Entra/Universita_Politecnica_delle_Marche_Home/Bando_Corsi_di_Dottorato_Di_Ricerca_XLII) | ConnectionError |
 | [马普可持续材料研究所（MPI-SusMat）博士招生页](https://www.mpie.de/2928204/admission) | SSLError |

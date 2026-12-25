@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-24T07:14:33+00:00",
- "remote_generated_at": "2026-12-23T07:46:38+00:00",
+ "generated_at": "2026-12-25T17:33:34+00:00",
+ "remote_generated_at": "2026-12-25T08:01:56+00:00",
  "platforms": [
   {
    "name": "FindAPhD",
@@ -19,7 +19,7 @@
    "url": "https://www.jobs.ac.uk/",
    "method": "搜索列表 + 岗位页",
    "connected": true,
-   "postings": 792,
+   "postings": 788,
    "robots": "允许",
    "robots_ok": true,
    "page": "HTTP 200",
@@ -31,7 +31,7 @@
    "url": "https://www.academictransfer.com/en/",
    "method": "站点地图 + 岗位页",
    "connected": true,
-   "postings": 270,
+   "postings": 269,
    "robots": "允许，要求每 10 秒一次",
    "robots_ok": true,
    "page": "HTTP 200",
@@ -43,8 +43,8 @@
    "url": "https://www.nature.com/naturecareers/",
    "method": "站点地图 + 岗位页",
    "connected": true,
-   "postings": 307,
-   "robots": "允许",
+   "postings": 305,
+   "robots": "无 robots.txt（HTTP 503）",
    "robots_ok": true,
    "page": "HTTP 200",
    "why": "",
@@ -55,7 +55,7 @@
    "url": "https://jobs.sciencecareers.org/",
    "method": "站点地图 + 岗位页",
    "connected": true,
-   "postings": 69,
+   "postings": 67,
    "robots": "允许",
    "robots_ok": true,
    "page": "HTTP 200",
@@ -79,7 +79,7 @@
    "url": "https://www.timeshighereducation.com/unijobs/",
    "method": "",
    "connected": true,
-   "postings": 123,
+   "postings": 121,
    "robots": "允许",
    "robots_ok": true,
    "page": "HTTP 200",
@@ -103,7 +103,7 @@
    "url": "https://lu.varbi.com/en/",
    "method": "各校列表页 + 岗位页",
    "connected": true,
-   "postings": 271,
+   "postings": 263,
    "robots": "允许",
    "robots_ok": true,
    "page": "HTTP 200",
@@ -127,7 +127,7 @@
    "url": "https://jobs.inria.fr/public/classic/en/offres",
    "method": "列表页 + 岗位页",
    "connected": true,
-   "postings": 44,
+   "postings": 42,
    "robots": "允许",
    "robots_ok": true,
    "page": "HTTP 200",
@@ -163,7 +163,7 @@
    "url": "https://academicjobsonline.org/ajo/jobs",
    "method": "RSS + 岗位页（每 5 秒一次）",
    "connected": true,
-   "postings": 123,
+   "postings": 121,
    "robots": "允许，要求每 5 秒一次",
    "robots_ok": true,
    "page": "HTTP 200",
@@ -228,14 +228,14 @@
    "robots_ok": true,
    "page": "HTTP 200",
    "why": "",
-   "page_actions": "HTTP 200"
+   "page_actions": "HTTP 403"
   },
   {
    "name": "德国联邦劳动局职位搜索（Jobsuche）",
    "url": "https://jobsuche.api.bund.dev/",
    "method": "劳动局自己的搜索接口（文档公开的通用 clientId，无需申请密钥）",
    "connected": true,
-   "postings": 169,
+   "postings": 166,
    "robots": "无 robots.txt（HTTP 403）",
    "robots_ok": true,
    "page": "HTTP 200",
@@ -247,7 +247,7 @@
    "url": "https://emploi.cnrs.fr/",
    "method": "站点地图 + 岗位页（博士合同与研究员 CDD）",
    "connected": true,
-   "postings": 198,
+   "postings": 186,
    "robots": "允许",
    "robots_ok": true,
    "page": "HTTP 200",
@@ -283,12 +283,12 @@
    "url": "https://networks.h-net.org/jobs",
    "method": "列表页 + 岗位页（每 5 秒一次）",
    "connected": true,
-   "postings": 28,
+   "postings": 33,
    "robots": "允许，要求每 5 秒一次",
    "robots_ok": true,
    "page": "HTTP 404",
    "why": "",
-   "page_actions": "HTTP 404"
+   "page_actions": "HTTP 429"
   },
   {
    "name": "EconJobMarket（经济学）",
@@ -355,7 +355,7 @@
    "url": "https://aalto.wd3.myworkdayjobs.com/aalto",
    "method": "各校站点地图 + 公开岗位接口",
    "connected": true,
-   "postings": 59,
+   "postings": 58,
    "robots": "无 robots.txt（HTTP 429）",
    "robots_ok": true,
    "page": "HTTP 429",
@@ -367,7 +367,7 @@
    "url": "https://careers.epfl.ch/",
    "method": "各校站点地图 + 岗位页",
    "connected": true,
-   "postings": 122,
+   "postings": 119,
    "robots": "允许",
    "robots_ok": true,
    "page": "HTTP 200",
@@ -391,7 +391,7 @@
    "url": "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions",
    "method": "候选人站点的公开接口",
    "connected": true,
-   "postings": 95,
+   "postings": 90,
    "robots": "无 robots.txt（HTTP 404）",
    "robots_ok": true,
    "page": "HTTP 200",
@@ -406,7 +406,7 @@
    "postings": 5,
    "robots": "允许，要求每 5 秒一次",
    "robots_ok": true,
-   "page": "HTTP 202",
+   "page": "HTTP 200",
    "why": "列表页能读，但岗位页对程序访问一律弹 AWS WAF 人机验证（HTTP 202）；不绕过，遇到就停",
    "page_actions": "HTTP 200"
   },
@@ -415,7 +415,7 @@
    "url": "https://employment.ku.dk/all-vacancies/",
    "method": "各校列表页 / 站点地图 + 岗位页",
    "connected": true,
-   "postings": 244,
+   "postings": 243,
    "robots": "无 robots.txt（HTTP 404）",
    "robots_ok": true,
    "page": "HTTP 200",
@@ -427,7 +427,7 @@
    "url": "https://jobs.dsi.infn.it/",
    "method": "列表页 + 公告页（博后合同）",
    "connected": true,
-   "postings": 5,
+   "postings": 4,
    "robots": "无 robots.txt（HTTP 404）",
    "robots_ok": true,
    "page": "HTTP 200",
@@ -451,7 +451,7 @@
    "url": "https://oportunidades.fapesp.br/",
    "method": "列表页 + 公告页（博士 / 博后奖学金）",
    "connected": true,
-   "postings": 65,
+   "postings": 62,
    "robots": "无 robots.txt（HTTP 404）",
    "robots_ok": true,
    "page": "HTTP 200",
@@ -511,7 +511,7 @@
    "url": "https://lfuonline.uibk.ac.at/public/karriereportal.home?rubrik_in=PSP",
    "method": "列表页 + 岗位页",
    "connected": true,
-   "postings": 6,
+   "postings": 5,
    "robots": "允许",
    "robots_ok": true,
    "page": "HTTP 200",
@@ -536,9 +536,9 @@
    "method": "学校搜索组件的公开列表 + 岗位页",
    "connected": true,
    "postings": 42,
-   "robots": "允许",
-   "robots_ok": true,
-   "page": "ConnectionError",
+   "robots": "robots.txt 取不到（ConnectionError）",
+   "robots_ok": null,
+   "page": "HTTP 200",
    "why": "",
    "page_actions": "HTTP 200"
   },
@@ -550,7 +550,7 @@
    "postings": 0,
    "robots": "禁止",
    "robots_ok": false,
-   "page": "HTTP 429",
+   "page": "HTTP 200",
    "why": "robots.txt 对所有程序 Disallow: /",
    "page_actions": "HTTP 200"
   },
@@ -710,7 +710,7 @@
    "status": "ok",
    "detail": "HTTP 200",
    "here": "ok",
-   "actions": "ok"
+   "actions": "warn"
   },
   "daad-scholarship-db": {
    "name": "DAAD 奖学金数据库",
@@ -718,7 +718,7 @@
    "status": "ok",
    "detail": "HTTP 200",
    "here": "ok",
-   "actions": "ok"
+   "actions": "warn"
   },
   "academics-de": {
    "name": "academics.de",
@@ -1292,8 +1292,8 @@
    "name": "Exeter 资助型博士中心列表（GW4 等）",
    "url": "https://www.exeter.ac.uk/study/pg-research/funding/phdfunding/fundedcentres/gw4/",
    "status": "ok",
-   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：HTTP 504）",
-   "here": "warn",
+   "detail": "HTTP 200",
+   "here": "ok",
    "actions": "ok"
   },
   "science-tokyo-csc-phd": {
@@ -1332,8 +1332,8 @@
    "name": "HKU 理学院研究型研究生申请指南",
    "url": "https://www.scifac.hku.hk/f/page/7141/15200/HKU_Science_RPG_Admissions.pdf",
    "status": "ok",
-   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：ConnectionError）",
-   "here": "warn",
+   "detail": "HTTP 200",
+   "here": "ok",
    "actions": "ok"
   },
   "hkust-pgs": {
@@ -1651,18 +1651,18 @@
   "uzh-doctoral-programs": {
    "name": "苏黎世大学博士项目总览",
    "url": "https://www.grc.uzh.ch/en/counseling/orientation-phd/doctoralprograms.html",
-   "status": "ok",
-   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：ConnectionError）",
+   "status": "warn",
+   "detail": "ConnectionError",
    "here": "warn",
-   "actions": "ok"
+   "actions": "warn"
   },
   "lsz-graduate-school": {
    "name": "Life Science Zurich Graduate School",
    "url": "https://www.lifescience-graduateschool.uzh.ch",
-   "status": "ok",
-   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：ConnectionError）",
+   "status": "warn",
+   "detail": "ConnectionError",
    "here": "warn",
-   "actions": "ok"
+   "actions": "warn"
   },
   "tuwien-jobs": {
    "name": "TU Wien 招聘门户（含 Doctoral College）",
@@ -2803,10 +2803,10 @@
   "monash-vl4ai-phd": {
    "name": "Monash VL4AI 视觉-语言 AI 研究组博士岗位",
    "url": "https://vl4ai.erc.monash.edu/positions/general-phd/",
-   "status": "ok",
-   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：ConnectionError）",
+   "status": "warn",
+   "detail": "ConnectionError",
    "here": "warn",
-   "actions": "ok"
+   "actions": "warn"
   },
   "ellis-research-jobs": {
    "name": "ELLIS 研究岗位列表",
@@ -2843,10 +2843,10 @@
   "ellis-freiburg-news": {
    "name": "ELLIS Freiburg 新闻与职位公告",
    "url": "https://ellis.uni-freiburg.de/news",
-   "status": "ok",
-   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：ReadTimeout）",
+   "status": "warn",
+   "detail": "ReadTimeout",
    "here": "warn",
-   "actions": "ok"
+   "actions": "warn"
   },
   "ntu-eee-phd-ptas": {
    "name": "NTU EEE 博士奖学金与助教计划（PTAS）",
@@ -3035,10 +3035,10 @@
   "forhistiur-stellenanzeigen": {
    "name": "ForHistIur 法律史职位公告",
    "url": "https://forhistiur.net/news/stellenanzeige/",
-   "status": "ok",
-   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：ConnectionError）",
+   "status": "warn",
+   "detail": "ConnectionError",
    "here": "warn",
-   "actions": "ok"
+   "actions": "warn"
   },
   "ash-democracy-postdoctoral-fellowships": {
    "name": "Harvard Ash Center 民主博士后奖学金",
@@ -3284,16 +3284,16 @@
    "name": "埃克塞特大学 CSC 联合奖学金",
    "url": "https://www.exeter.ac.uk/study/pg-research/csc-scholarships/",
    "status": "ok",
-   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：HTTP 504）",
-   "here": "warn",
+   "detail": "HTTP 200",
+   "here": "ok",
    "actions": "ok"
   },
   "exeter-swdtp": {
    "name": "埃克塞特 ESRC 西南 DTP",
    "url": "https://www.exeter.ac.uk/study/pg-research/funding/phdfunding/fundedcentres/swdtp/",
    "status": "ok",
-   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：HTTP 504）",
-   "here": "warn",
+   "detail": "HTTP 200",
+   "here": "ok",
    "actions": "ok"
   },
   "kcl-kcsc-phd": {
@@ -3540,8 +3540,8 @@
    "name": "UCLouvain FSR 国际博士后接收资助",
    "url": "https://www.uclouvain.be/en/news/appel-fsr-bourses-accueil-de-post-doctorants-en-mobilite-internationale",
    "status": "ok",
-   "detail": "HTTP 200 → https://uclouvain.be/en/news/appel-fsr-bourses-accueil-de-post-doctorants-en-mobilite-internationale",
-   "here": "ok",
+   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：ConnectionError）",
+   "here": "warn",
    "actions": "ok"
   },
   "simons-society-of-fellows-junior": {
@@ -3622,7 +3622,7 @@
    "status": "ok",
    "detail": "HTTP 200",
    "here": "ok",
-   "actions": "warn"
+   "actions": "ok"
   },
   "northwestern-tgs-funding-guarantee": {
    "name": "Northwestern 研究生院博士资助保障",
@@ -3636,7 +3636,7 @@
    "name": "Northwestern 政治学系博士资助",
    "url": "https://www.polisci.northwestern.edu/graduate/prospective/financial-support.html",
    "status": "ok",
-   "detail": "HTTP 200 → https://polisci.northwestern.edu/graduate/prospective/financial-support.html",
+   "detail": "HTTP 200",
    "here": "ok",
    "actions": "ok"
   },
@@ -3644,8 +3644,8 @@
    "name": "Northwestern 宗教研究系博士资助",
    "url": "https://www.religious-studies.northwestern.edu/graduate/funding-grants/index.html",
    "status": "ok",
-   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：ConnectionError）",
-   "here": "warn",
+   "detail": "HTTP 200",
+   "here": "ok",
    "actions": "ok"
   },
   "rice-jones-phd-financial-assistance": {
@@ -4238,7 +4238,7 @@
    "status": "ok",
    "detail": "HTTP 200",
    "here": "ok",
-   "actions": "warn"
+   "actions": "ok"
   },
   "iapetus2-nerc-dtp": {
    "name": "IAPETUS2 NERC 博士培训伙伴",
@@ -4516,8 +4516,8 @@
    "name": "CiM-IMPRS（明斯特）",
    "url": "https://uni-muenster.de/CiM-IMPRS/about/introduction.html",
    "status": "ok",
-   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：ConnectionError）",
-   "here": "warn",
+   "detail": "HTTP 200",
+   "here": "ok",
    "actions": "ok"
   },
   "imprs-genome-science-goettingen": {
@@ -4542,7 +4542,7 @@
    "status": "ok",
    "detail": "HTTP 200",
    "here": "ok",
-   "actions": "ok"
+   "actions": "warn"
   },
   "leibniz-hki-ilrs": {
    "name": "莱布尼茨 HKI 国际研究生项目（ILRS，耶拿）",
@@ -4558,7 +4558,7 @@
    "status": "ok",
    "detail": "HTTP 200",
    "here": "ok",
-   "actions": "ok"
+   "actions": "warn"
   },
   "uniroma3-phd-roma-tre": {
    "name": "罗马第三大学第 42 周期博士招生（英文）",
@@ -4612,8 +4612,8 @@
    "name": "IMT 卢卡高等研究院博士招生",
    "url": "https://imtlucca.it/it/node/6088",
    "status": "ok",
-   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：HTTP 403）",
-   "here": "warn",
+   "detail": "HTTP 200",
+   "here": "ok",
    "actions": "ok"
   },
   "ssm-phd-napoli": {
@@ -4883,10 +4883,10 @@
   "sorbonne-ed515-contrat-doctoral": {
    "name": "索邦大学 ED 515（复杂生命系统）博士合同",
    "url": "https://ed515.sorbonne-universite.fr/en/financements/doctoral-contract",
-   "status": "ok",
-   "detail": "HTTP 200",
-   "here": "ok",
-   "actions": "ok"
+   "status": "warn",
+   "detail": "ConnectionError",
+   "here": "warn",
+   "actions": "warn"
   },
   "sorbonne-universite-financement-doctorat": {
    "name": "索邦大学博士资助总览",
@@ -5156,8 +5156,8 @@
    "name": "港大法学院博士研究生奖学金",
    "url": "https://www.law.hku.hk/?p=9275",
    "status": "ok",
-   "detail": "HTTP 200",
-   "here": "ok",
+   "detail": "HTTP 200 → https://www.law.hku.hk/prospective-students/research-programmes-introduction/（GitHub Actions 上可访问；本服务器：ReadTimeout）",
+   "here": "warn",
    "actions": "ok"
   },
   "uu-law-doctoral-positions": {
@@ -5196,8 +5196,8 @@
    "name": "澳大利亚国立大学研究学位奖学金",
    "url": "https://research.anu.edu.au/postgraduate-research-candidates/research-degree-scholarships",
    "status": "ok",
-   "detail": "HTTP 200",
-   "here": "ok",
+   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：ConnectionError）",
+   "here": "warn",
    "actions": "ok"
   },
   "gii-geneva-financing-phd": {
@@ -5579,9 +5579,9 @@
   "uk-strathclyde-diamond-jubilee-hass": {
    "name": "Strathclyde Diamond Jubilee 博士奖学金（人文与社会科学学院，国际生）",
    "url": "https://www.strath.ac.uk/studywithus/scholarships/diamondjubileeresearchscholarshipinternationalfacultyofhumanitiessocialsciences/",
-   "status": "dead",
-   "detail": "HTTP 404",
-   "here": "dead",
+   "status": "warn",
+   "detail": "ConnectionError",
+   "here": "warn",
    "actions": "dead"
   },
   "uk-qmul-phd-studentships": {
@@ -5702,7 +5702,7 @@
    "status": "ok",
    "detail": "HTTP 200",
    "here": "ok",
-   "actions": "ok"
+   "actions": "warn"
   },
   "dfg-graduiertenkollegs": {
    "name": "DFG 研究生院 Graduiertenkollegs（招生需直接联系各校）",
@@ -5878,7 +5878,7 @@
    "status": "ok",
    "detail": "HTTP 200",
    "here": "ok",
-   "actions": "warn"
+   "actions": "ok"
   },
   "oxford-physics-magnetism-join-group": {
    "name": "牛津大学物理系 磁性与智能器件课题组 · 招生",
@@ -5940,24 +5940,24 @@
    "name": "HKU 自适应机器人控制实验室（ArcLab，Peng Lu）· 博士与博后",
    "url": "https://arclab.hku.hk/OpenPositions.html",
    "status": "ok",
-   "detail": "HTTP 200",
-   "here": "ok",
+   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：ConnectionError）",
+   "here": "warn",
    "actions": "ok"
   },
   "hku-dong-keun-ki-jobs": {
    "name": "HKU Dong-Keun Ki 实验室（物理）· 博后与研究生招生",
    "url": "https://www.physics.hku.hk/~dkkilab/jobs.html",
    "status": "ok",
-   "detail": "HTTP 200",
-   "here": "ok",
+   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：ConnectionError）",
+   "here": "warn",
    "actions": "ok"
   },
   "hku-shenzhen-hospital-joint-phd": {
    "name": "HKU 深圳医院联合培养博士项目（HKU-SZH）",
    "url": "https://www.med.hku.hk/en/teaching-and-learning/postgraduate/rpg/joint-phd/szh",
    "status": "ok",
-   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：ConnectionError）",
-   "here": "warn",
+   "detail": "HTTP 200",
+   "here": "ok",
    "actions": "ok"
   },
   "hku-chi-yin-choy-vacancies": {
@@ -6307,10 +6307,10 @@
   "esrf-phd-conditions": {
    "name": "欧洲同步辐射装置（ESRF）· 博士生项目与招聘条件",
    "url": "https://www.esrf.fr/Jobs/Conditions/PhDStudents",
-   "status": "ok",
-   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：HTTP 503）",
+   "status": "warn",
+   "detail": "HTTP 503",
    "here": "warn",
-   "actions": "ok"
+   "actions": "warn"
   },
   "grenoble-quang2-quantum-phd-call": {
    "name": "格勒诺布尔量子博士项目（QuanG2 / QuanTEdu）· 2026 秋季博士招生",
@@ -6500,8 +6500,8 @@
    "name": "ANU 博士奖学金（面向国际生）",
    "url": "https://study.anu.edu.au/scholarships/find-scholarship/anu-phd-scholarship",
    "status": "ok",
-   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：ConnectionError）",
-   "here": "warn",
+   "detail": "HTTP 200",
+   "here": "ok",
    "actions": "ok"
   },
   "usher-funded-projects": {
@@ -6764,8 +6764,8 @@
    "name": "斯特拉斯克莱德大学药学与生物医学科学博士项目（SIPBS）",
    "url": "https://www.strath.ac.uk/courses/research/pharmacybiomedicalsciences/",
    "status": "ok",
-   "detail": "HTTP 200",
-   "here": "ok",
+   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：ConnectionError）",
+   "here": "warn",
    "actions": "ok"
   },
   "strath-gsk-opportunities": {
@@ -6843,10 +6843,10 @@
   "lszgs-track1": {
    "name": "生命科学苏黎世研究生院（LSZGS，ETH 与苏黎世大学）博士申请入口",
    "url": "https://www.mls-phd.uzh.ch/en/Admisson-and-Application/PhD-application-Track-1.html",
-   "status": "ok",
-   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：ConnectionError）",
+   "status": "warn",
+   "detail": "ConnectionError",
    "here": "warn",
-   "actions": "ok"
+   "actions": "warn"
   },
   "epfl-edbb-open-positions": {
    "name": "EPFL EDBB 生物技术与生物工程博士项目实验室岗位",
@@ -7398,7 +7398,7 @@
    "status": "ok",
    "detail": "HTTP 200",
    "here": "ok",
-   "actions": "warn"
+   "actions": "ok"
   },
   "utoronto-kpe-phd": {
    "name": "多伦多大学 运动与体育教育学系（KPE）博士页",
@@ -7667,9 +7667,9 @@
   "fr-lille-engsys-thesis-funding-2026": {
    "name": "里尔大学 ENGSYS 博士资助征集汇总（2026）",
    "url": "https://edengsys.univ-lille.fr/en/welcome/news/news-detail/campagnes-de-financements-de-these-2026",
-   "status": "dead",
-   "detail": "HTTP 404",
-   "here": "dead",
+   "status": "warn",
+   "detail": "ConnectionError（连接失败，可能限制境外访问）",
+   "here": "warn",
    "actions": "dead"
   },
   "fr-aid-defence-theses": {
@@ -7708,7 +7708,7 @@
    "name": "马德里理工大学 UPM 自有计划：全职博士合同（Talento 2026）",
    "url": "https://www.upm.es/Investigacion/Programa_Propio_UPM/2026/Talento",
    "status": "ok",
-   "detail": "HTTP 200",
+   "detail": "HTTP 200 → https://www.upm.es/investigacion/el-programa-propio-de-financiacion-como-estrategia-cientifica",
    "here": "ok",
    "actions": "ok"
   },
@@ -8219,10 +8219,10 @@
   "units-phd-xlii-notice": {
    "name": "的里雅斯特大学（UNITS）XLII 周期博士公告",
    "url": "https://df.units.it/it/avvisi-dipartimento/80026",
-   "status": "ok",
-   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：HTTP 403）",
+   "status": "warn",
+   "detail": "HTTP 403",
    "here": "warn",
-   "actions": "ok"
+   "actions": "warn"
   },
   "unical-phd-portal": {
    "name": "卡拉布里亚大学（UNICAL）博士课程门户",
@@ -8308,7 +8308,7 @@
    "name": "KAIST 数理科学系英文招聘页（教授与博后）",
    "url": "https://mathsci.kaist.ac.kr/home/en/employment/",
    "status": "ok",
-   "detail": "HTTP 200 → https://mathsci.kaist.ac.kr/en/employment/",
+   "detail": "HTTP 200",
    "here": "ok",
    "actions": "ok"
   },
@@ -8366,7 +8366,7 @@
    "status": "ok",
    "detail": "HTTP 200",
    "here": "ok",
-   "actions": "ok"
+   "actions": "warn"
   },
   "ohio-state-bsgp-intl-mentor": {
    "name": "俄亥俄州立大学生物医学科学博士项目（国际生需先找导师）",
@@ -8604,8 +8604,8 @@
    "name": "巴黎北大学 ED Galilée 博士合同 2026 第二轮",
    "url": "https://ed-galilee.univ-spn.fr/PDF/Actualite/2026/Appel_offres_contrats_doctoraux_CED_2026_session%202.pdf",
    "status": "ok",
-   "detail": "HTTP 200",
-   "here": "ok",
+   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：HTTP 503）",
+   "here": "warn",
    "actions": "ok"
   },
   "paris-nanterre-ed141-cd-2026": {
@@ -8643,9 +8643,9 @@
   "cnrs-irl-canada-france-math-theses": {
    "name": "CNRS 加拿大–法国数学国际研究所（IRL）博士合同",
    "url": "https://canadafrance.pages.math.cnrs.fr/posts/2026_03_20_theses_irl/",
-   "status": "ok",
-   "detail": "HTTP 200",
-   "here": "ok",
+   "status": "warn",
+   "detail": "HTTP 502",
+   "here": "warn",
    "actions": "warn"
   },
   "amu-inter-ed-doctoral-contracts": {
@@ -8915,16 +8915,16 @@
   "huji-csc-phd-scholarship-pdf": {
    "name": "CSC 与希伯来大学（HUJI）博士奖学金项目",
    "url": "https://international.huji.ac.il/sites/default/files/internationalnew/files/csc-huji_scholarship_program_2024-2025_final_3.pdf",
-   "status": "ok",
-   "detail": "HTTP 200",
-   "here": "ok",
-   "actions": "ok"
+   "status": "warn",
+   "detail": "ConnectionError",
+   "here": "warn",
+   "actions": "warn"
   },
   "huji-mandel-scholarships-page": {
    "name": "希伯来大学 Mandel 学院奖学金与资助页",
    "url": "https://en.mandelschool.huji.ac.il/book/export/html/9411",
    "status": "warn",
-   "detail": "HTTP 403",
+   "detail": "ConnectionError",
    "here": "warn",
    "actions": "warn"
   },
@@ -9131,10 +9131,10 @@
   "poland-doktorat-wdrozeniowy": {
    "name": "波兰 Doktorat wdrożeniowy 2026 产业博士计划（MNiSW）",
    "url": "https://www.gov.pl/attachment/9254200b-1fca-4c39-b2d1-f7e35b8685c3",
-   "status": "ok",
-   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：ConnectionError）",
+   "status": "warn",
+   "detail": "ConnectionError",
    "here": "warn",
-   "actions": "ok"
+   "actions": "warn"
   },
   "afd-cifre": {
    "name": "法国 CIFRE 企业联合培养博士说明",
@@ -9331,10 +9331,10 @@
   "cees-uzh-fellowship": {
    "name": "苏黎世大学 CEES 东欧与欧亚研究员计划",
    "url": "https://www.cees.uzh.ch/en/Fellowship-Program/Current-Call.html",
-   "status": "ok",
-   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：ConnectionError）",
+   "status": "warn",
+   "detail": "ConnectionError",
    "here": "warn",
-   "actions": "ok"
+   "actions": "warn"
   },
   "odi-ethz-openings": {
    "name": "ETH 计算机系 ODI 实验室招聘页（博士岗位）",
@@ -9414,14 +9414,14 @@
    "status": "ok",
    "detail": "HTTP 200",
    "here": "ok",
-   "actions": "ok"
+   "actions": "warn"
   },
   "hku-education-phd-scholarships": {
    "name": "香港大学教育学院 MPhil/PhD 奖学金",
    "url": "https://web.edu.hku.hk/programme/mphil-phd/scholarships",
    "status": "ok",
-   "detail": "HTTP 200",
-   "here": "ok",
+   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：ConnectionError）",
+   "here": "warn",
    "actions": "ok"
   },
   "hku-ihss-phd-funding": {
@@ -9684,8 +9684,8 @@
    "name": "香港大学合成化学国家重点实验室 × 广东省实验室联合博士培养",
    "url": "https://sklchem.hku.hk/en/collaborations/exchange_programs/1/",
    "status": "ok",
-   "detail": "HTTP 200",
-   "here": "ok",
+   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：ConnectionError）",
+   "here": "warn",
    "actions": "ok"
   },
   "utoronto-utm-university-fellowship": {
@@ -9740,8 +9740,8 @@
    "name": "GCplus 研究生院博后资助征集页（杜伊斯堡-埃森大学）",
    "url": "https://www.uni-due.de/gcplus/en/postdoc_index.php",
    "status": "ok",
-   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：ConnectionError）",
-   "here": "warn",
+   "detail": "HTTP 200",
+   "here": "ok",
    "actions": "ok"
   },
   "nyu-shanghai-doctoral-fellowship": {
@@ -10011,10 +10011,10 @@
   "huji-frieberg-postdoc-s42": {
    "name": "希伯来大学 Louis Frieberg 东亚研究博士后（中国、日本、韩国、蒙古）",
    "url": "https://eacenter.huji.ac.il/node/3220309",
-   "status": "ok",
-   "detail": "HTTP 200",
-   "here": "ok",
-   "actions": "ok"
+   "status": "warn",
+   "detail": "ConnectionError",
+   "here": "warn",
+   "actions": "warn"
   },
   "ulpgc-contratos-predoctorales-info": {
    "name": "ULPGC 预博士合同信息与公告汇总（拉斯帕尔马斯大学）",
@@ -10036,9 +10036,9 @@
    "name": "Paris Region PhD 大巴黎地区产学合作博士资助",
    "url": "https://www.iledefrance.fr/aides-et-appels-a-projets/paris-region-phd-2026",
    "status": "warn",
-   "detail": "HTTP 403（GitHub Actions 上可访问；本服务器：HTTP 404）",
-   "here": "dead",
-   "actions": "warn"
+   "detail": "HTTP 403",
+   "here": "warn",
+   "actions": "dead"
   },
   "ip-paris-phd-track-scholarships": {
    "name": "巴黎综合理工 PhD Track 卓越奖学金",
@@ -10164,8 +10164,8 @@
    "name": "西北大学 Trienens 能源与可持续发展研究员",
    "url": "https://trienens-institute.northwestern.edu/research/sustainability-and-energy-fellows-program/",
    "status": "ok",
-   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：ConnectionError）",
-   "here": "warn",
+   "detail": "HTTP 200",
+   "here": "ok",
    "actions": "ok"
   },
   "academia-sinica-iis-research-fellow": {
@@ -10179,10 +10179,10 @@
   "fredhutch-postdoc-programs": {
    "name": "Fred Hutch 博士后项目总览",
    "url": "https://fredhutch.org/en/education-training/postdoctoral-fellows-programs.html",
-   "status": "warn",
-   "detail": "SSLError",
-   "here": "warn",
-   "actions": "warn"
+   "status": "ok",
+   "detail": "HTTP 200",
+   "here": "ok",
+   "actions": "ok"
   },
   "dartmouth-mdphd-international": {
    "name": "达特茅斯 Geisel MD-PhD 国际生申请页",
@@ -10372,8 +10372,8 @@
    "name": "HKU 理学院研究型研究生（RPg）常见问题与导师选择指引",
    "url": "https://www.scifac.hku.hk/rpg/faq",
    "status": "ok",
-   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：ConnectionError）",
-   "here": "warn",
+   "detail": "HTTP 200",
+   "here": "ok",
    "actions": "ok"
   },
   "polyu-hti-rpg-programme": {
@@ -10430,7 +10430,7 @@
    "status": "ok",
    "detail": "HTTP 200",
    "here": "ok",
-   "actions": "warn"
+   "actions": "ok"
   },
   "iic-cas-careers": {
    "name": "捷克科学院无机化学研究所 工作机会页",
@@ -10790,7 +10790,7 @@
    "status": "ok",
    "detail": "HTTP 200",
    "here": "ok",
-   "actions": "ok"
+   "actions": "warn"
   },
   "cambridge-bhf-cre-3yr-phd": {
    "name": "剑桥 BHF 心血管研究中心（CRE）3 年跨学科博士",
@@ -11116,8 +11116,8 @@
    "name": "KIST 学院（UST KIST School）学位课程招生页",
    "url": "https://kist.re.kr/kist_school_eng/admissionDegree.do",
    "status": "ok",
-   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：ConnectionError）",
-   "here": "warn",
+   "detail": "HTTP 200",
+   "here": "ok",
    "actions": "ok"
   },
   "owlf-oberwolfach-leibniz-fellows": {
@@ -11163,10 +11163,10 @@
   "monash-vl4ai-distrobot-phd": {
    "name": "Monash VL4AI · 分布式 AI / 自主机器人（Monash–NVIDIA）全奖博士岗位",
    "url": "https://vl4ai.erc.monash.edu/positions/distrobot-phd/",
-   "status": "ok",
-   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：ConnectionError）",
+   "status": "warn",
+   "detail": "ConnectionError",
    "here": "warn",
-   "actions": "ok"
+   "actions": "warn"
   },
   "perry-world-house-postdoc": {
    "name": "宾夕法尼亚大学 Perry World House 博士后研究员（国际事务）",
@@ -11324,8 +11324,8 @@
    "name": "ICFO 光子科学研究所国际博士奖学金（巴塞罗那）",
    "url": "https://jobs.icfo.eu/?detail=634",
    "status": "ok",
-   "detail": "HTTP 200",
-   "here": "ok",
+   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：ConnectionError）",
+   "here": "warn",
    "actions": "ok"
   },
   "iqc-lazaridis-fellowships": {
@@ -11350,7 +11350,7 @@
    "status": "ok",
    "detail": "HTTP 200",
    "here": "ok",
-   "actions": "ok"
+   "actions": "warn"
   },
   "manchester-topological-photonics-phd": {
    "name": "曼彻斯特大学 EPSRC 拓扑光子器件博士项目",
@@ -11702,7 +11702,7 @@
    "status": "ok",
    "detail": "HTTP 200",
    "here": "ok",
-   "actions": "warn"
+   "actions": "ok"
   },
   "imdea-networks-jobs": {
    "name": "IMDEA Networks 博士职位列表",
@@ -11900,7 +11900,7 @@
    "name": "香港博士研究生奖学金计划（HKPFS，HKU 页面）",
    "url": "https://gradsch.hku.hk/hkpfs",
    "status": "ok",
-   "detail": "HTTP 200",
+   "detail": "HTTP 200 → https://gradsch.hku.hk/prospective_students/fees_scholarships_and_financial_support/hong_kong_phd_fellowship_scheme",
    "here": "ok",
    "actions": "ok"
   },
@@ -12158,7 +12158,7 @@
    "status": "ok",
    "detail": "HTTP 200",
    "here": "ok",
-   "actions": "ok"
+   "actions": "warn"
   },
   "hamburg-quantum-universe-jobs": {
    "name": "汉堡大学 Quantum Universe 集群岗位页",
@@ -12644,8 +12644,8 @@
    "name": "ISCE 化学生态学职位板",
    "url": "https://chemecol.org/employment/",
    "status": "ok",
-   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：ConnectionError）",
-   "here": "warn",
+   "detail": "HTTP 200",
+   "here": "ok",
    "actions": "ok"
   },
   "imechanica-postdoc-ads": {
@@ -12972,8 +12972,8 @@
    "name": "西班牙理工大学（UPM）CSC 合作博士项目",
    "url": "https://www.upm.es/Estudiantes/Movilidad/Programas_Internacionales/CSC-UPM",
    "status": "ok",
-   "detail": "HTTP 200",
-   "here": "ok",
+   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：ConnectionError）",
+   "here": "warn",
    "actions": "ok"
   },
   "bristol-csc-joint-scholarship": {
@@ -13214,7 +13214,7 @@
    "status": "ok",
    "detail": "HTTP 200",
    "here": "ok",
-   "actions": "warn"
+   "actions": "ok"
   },
   "glasgow-terrier-jobs": {
    "name": "格拉斯哥大学 Terrier 信息检索团队招聘页",
@@ -13444,8 +13444,8 @@
    "name": "ANU 生物学院国际博士奖学金",
    "url": "https://study.anu.edu.au/scholarships/find-scholarship/research-school-biology-international-phd-scholarship",
    "status": "ok",
-   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：ConnectionError）",
-   "here": "warn",
+   "detail": "HTTP 200",
+   "here": "ok",
    "actions": "ok"
   },
   "qimr-international-phd": {
@@ -13780,8 +13780,8 @@
    "name": "Eawag 博士后奖学金",
    "url": "https://www.eawag.ch/en/about-us/working/eawag-postdoctoral-fellowship/",
    "status": "ok",
-   "detail": "HTTP 200",
-   "here": "ok",
+   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：ConnectionError）",
+   "here": "warn",
    "actions": "ok"
   },
   "oeaw-doc-fellowship": {
@@ -14083,25 +14083,25 @@
   "huji-doctoral-research": {
    "name": "希伯来大学国际办公室：博士研究",
    "url": "https://international.huji.ac.il/doctoral-research",
-   "status": "ok",
-   "detail": "HTTP 200",
-   "here": "ok",
+   "status": "warn",
+   "detail": "ConnectionError",
+   "here": "warn",
    "actions": "warn"
   },
   "huji-funding-opportunities": {
    "name": "希伯来大学国际生资助机会汇总",
    "url": "https://international.huji.ac.il/funding-opportunities/",
-   "status": "ok",
-   "detail": "HTTP 200",
-   "here": "ok",
-   "actions": "ok"
+   "status": "warn",
+   "detail": "ConnectionError",
+   "here": "warn",
+   "actions": "warn"
   },
   "tau-international-postdoc-scholarships": {
    "name": "特拉维夫大学国际办公室博后奖学金",
    "url": "https://international.tau.ac.il/post_docs_main",
    "status": "ok",
-   "detail": "HTTP 200",
-   "here": "ok",
+   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：HTTP 403）",
+   "here": "warn",
    "actions": "ok"
   },
   "technion-excellence-scholarships": {
@@ -14284,8 +14284,8 @@
    "name": "巴塞罗那自治大学 UAB 博士机会与 CSC 联合资助",
    "url": "https://uab.cat/web/mobility-international-exchange/international-support-service/phd-opportunities-at-the-uab-1345830338586.html",
    "status": "ok",
-   "detail": "HTTP 200",
-   "here": "ok",
+   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：ConnectionError）",
+   "here": "warn",
    "actions": "ok"
   },
   "kcl-mrc-dtp-biomedical-mres-phd": {
@@ -14342,14 +14342,14 @@
    "status": "ok",
    "detail": "HTTP 200",
    "here": "ok",
-   "actions": "ok"
+   "actions": "warn"
   },
   "imprs-cim-muenster": {
    "name": "IMPRS Cells in Motion（明斯特 CiM-IMPRS）",
    "url": "https://uni-muenster.de/CiM-IMPRS/application",
    "status": "ok",
-   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：ConnectionError）",
-   "here": "warn",
+   "detail": "HTTP 200",
+   "here": "ok",
    "actions": "ok"
   },
   "mpi-cbg-phd-program": {
@@ -14398,7 +14398,7 @@
    "status": "ok",
    "detail": "HTTP 200",
    "here": "ok",
-   "actions": "warn"
+   "actions": "ok"
   },
   "sfu-csc-phd": {
    "name": "Simon Fraser University CSC 博士奖学金页",
@@ -14990,7 +14990,7 @@
    "status": "ok",
    "detail": "HTTP 200",
    "here": "ok",
-   "actions": "ok"
+   "actions": "warn"
   },
   "aggregator-academicjobsonline-qc": {
    "name": "AcademicJobsOnline 量子计算职位板",
@@ -15203,18 +15203,18 @@
   "uzh-dast-jobs": {
    "name": "苏黎世大学 DAST 组职位页",
    "url": "https://www.ifi.uzh.ch/en/dast/jobs.html",
-   "status": "ok",
-   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：ConnectionError）",
+   "status": "warn",
+   "detail": "ConnectionError",
    "here": "warn",
-   "actions": "ok"
+   "actions": "warn"
   },
   "uzh-prospective-phds-postdocs": {
    "name": "苏黎世大学 SPiNS 组 Prospective PhDs and PostDocs",
    "url": "https://www.ifi.uzh.ch/en/spins/Prospective-PhDs-and-PostDocs.html",
-   "status": "ok",
-   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：ConnectionError）",
+   "status": "warn",
+   "detail": "ConnectionError",
    "here": "warn",
-   "actions": "ok"
+   "actions": "warn"
   },
   "bristol-cdt-cyber-secure-everywhere": {
    "name": "Bristol/Bath Cyber Secure Everywhere CDT（EPSRC 网络安全博士中心）",
@@ -15484,8 +15484,8 @@
    "name": "班贝格大学社会学系 Stellenangebote（含 Promotionsstellen）",
    "url": "https://www.uni-bamberg.de/soziologie/studium/stellenangebote/",
    "status": "ok",
-   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：ConnectionError）",
-   "here": "warn",
+   "detail": "HTTP 200",
+   "here": "ok",
    "actions": "ok"
   },
   "edsd-eaps-demography": {
@@ -15556,7 +15556,7 @@
    "name": "莱顿大学考古学院 NWO「人文学博士」名额",
    "url": "https://universiteitleiden.nl/en/archaeology/graduate-school-archaeology/prospective-phd-candidates/nwo-call-phds-in-the-humanities",
    "status": "ok",
-   "detail": "HTTP 200 → https://www.universiteitleiden.nl/en/archaeology/graduate-school-archaeology/prospective-phd-candidates/nwo-call-phds-in-the-humanities",
+   "detail": "HTTP 200",
    "here": "ok",
    "actions": "ok"
   },
@@ -15572,8 +15572,8 @@
    "name": "Classics-L 古典学邮件列表（Kentucky MCL 列表页）",
    "url": "https://mcl.as.uky.edu/mcl-listservs",
    "status": "ok",
-   "detail": "HTTP 200",
-   "here": "ok",
+   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：ConnectionError）",
+   "here": "warn",
    "actions": "ok"
   },
   "cambridge-philosophy-fees-funding": {
@@ -15774,7 +15774,7 @@
    "status": "ok",
    "detail": "HTTP 200",
    "here": "ok",
-   "actions": "warn"
+   "actions": "ok"
   },
   "potsdam-job-advertisements": {
    "name": "波茨坦大学职位公告总页",
@@ -15987,10 +15987,10 @@
   "ed3c-doctoral-contract-terms": {
    "name": "ED3C 大脑·认知·行为博士学校 博士合同（PAC 竞争分配）条款",
    "url": "https://ed3c.sorbonne-universite.fr/en/financements/doctoral-contract-allocation-process-su-psl-upc/terms-and-conditions-doctoral-contract",
-   "status": "ok",
-   "detail": "HTTP 200",
-   "here": "ok",
-   "actions": "ok"
+   "status": "warn",
+   "detail": "ConnectionError",
+   "here": "warn",
+   "actions": "warn"
   },
   "naed-spencer-dissertation-fellowship": {
    "name": "NAEd/Spencer 教育研究博士论文奖学金",
@@ -16371,10 +16371,10 @@
   "jobindex-research-search": {
    "name": "Jobindex 科研岗位搜索（丹麦）",
    "url": "https://www.jobindex.dk/jobsoegning/undervisning/forskning?q=thesis",
-   "status": "ok",
-   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：HTTP 502）",
+   "status": "warn",
+   "detail": "HTTP 502",
    "here": "warn",
-   "actions": "ok"
+   "actions": "warn"
   },
   "icelandic-research-fund-doctoral": {
    "name": "冰岛研究基金（Icelandic Research Fund）",
@@ -16403,10 +16403,10 @@
   "au-csiro-data61-studyaustralia-portal": {
    "name": "CSIRO Data61 PhD 奖学金（Study Australia 官方检索页）",
    "url": "https://search.studyaustralia.gov.au/scholarship/data61-phd-scholarship/e18d26a8362937016e062999ef29aa34",
-   "status": "ok",
-   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：HTTP 500）",
+   "status": "warn",
+   "detail": "HTTP 500",
    "here": "warn",
-   "actions": "ok"
+   "actions": "warn"
   },
   "au-csiro-topup-uow": {
    "name": "卧龙岗大学 CSIRO 补充奖学金（Top-up）",
@@ -16518,15 +16518,15 @@
    "status": "ok",
    "detail": "HTTP 200",
    "here": "ok",
-   "actions": "ok"
+   "actions": "warn"
   },
   "almoa-dn-positions": {
    "name": "ALMOA 博士网络（Klagenfurt 协调，13 个博士岗）",
    "url": "https://almoa.aau.at/?page_id=48",
-   "status": "ok",
-   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：ConnectionError）",
+   "status": "warn",
+   "detail": "ConnectionError",
    "here": "warn",
-   "actions": "ok"
+   "actions": "warn"
   },
   "print4life-dn-network": {
    "name": "Print4Life 博士网络（生物医学增材制造）",
@@ -16812,8 +16812,8 @@
    "name": "CiTIUS 兴趣表达与职位存档",
    "url": "https://citius.gal/en/talent/job-offers/expressions-of-interest/archive/",
    "status": "ok",
-   "detail": "HTTP 200",
-   "here": "ok",
+   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：ConnectionError）",
+   "here": "warn",
    "actions": "ok"
   },
   "harvard-bwh-brain-positions": {
@@ -16955,9 +16955,9 @@
   "skku-intl-grad-merit-scholarship": {
    "name": "成均馆大学研究生国际生奖学金",
    "url": "https://admission-global.skku.edu/eng/grad/scholarship_grad.html",
-   "status": "dead",
-   "detail": "HTTP 404",
-   "here": "dead",
+   "status": "warn",
+   "detail": "ConnectionError",
+   "here": "warn",
    "actions": "dead"
   },
   "nthu-intl-student-scholarship-phd": {
@@ -17102,7 +17102,7 @@
    "status": "ok",
    "detail": "HTTP 200",
    "here": "ok",
-   "actions": "ok"
+   "actions": "warn"
   },
   "dfe-qub-phd-funding": {
    "name": "北爱尔兰 DfE 博士奖学金（女王大学贝尔法斯特分校）",
@@ -17118,7 +17118,7 @@
    "status": "ok",
    "detail": "HTTP 200",
    "here": "ok",
-   "actions": "ok"
+   "actions": "warn"
   },
   "imprs-bac-berlin": {
    "name": "IMPRS-BAC 柏林分子生命与计算博士项目",
@@ -17187,10 +17187,10 @@
   "nextstep-esrf-ill-cofund": {
    "name": "NEXTSTEP 博士项目（ESRF 与 ILL，MSCA COFUND）",
    "url": "https://esrf.fr/home/UsersAndScience/the-phd-programme-at-the-esrf/nextstep.html",
-   "status": "ok",
-   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：HTTP 503）",
+   "status": "warn",
+   "detail": "HTTP 503",
    "here": "warn",
-   "actions": "ok"
+   "actions": "warn"
   },
   "desy-theory-phd-positions": {
    "name": "DESY 理论物理组博士岗位（汉堡）",
@@ -17203,9 +17203,9 @@
   "imprs-qd-heidelberg-application": {
    "name": "IMPRS-QD 海德堡量子动力学与凝聚态国际研究生院（申请页）",
    "url": "https://www.mpi-hd.mpg.de/imprs-qd/appladmiss1.html?&L=458",
-   "status": "warn",
-   "detail": "ConnectionError（连接失败，可能限制境外访问）",
-   "here": "warn",
+   "status": "dead",
+   "detail": "HTTP 404",
+   "here": "dead",
    "actions": "dead"
   },
   "mpipz-imprs-open-projects": {
@@ -17222,7 +17222,7 @@
    "status": "ok",
    "detail": "HTTP 200",
    "here": "ok",
-   "actions": "warn"
+   "actions": "ok"
   },
   "oead-shanghai-office": {
    "name": "OeAD 上海科学合作处（奥地利学术交流处）",
@@ -17275,9 +17275,9 @@
   "ndseg-fellowship": {
    "name": "NDSEG Fellowship（美国国防部）",
    "url": "https://ndseg.org/eligibility",
-   "status": "warn",
-   "detail": "ConnectionError",
-   "here": "warn",
+   "status": "ok",
+   "detail": "HTTP 200",
+   "here": "ok",
    "actions": "warn"
   },
   "ford-predoctoral-fellowship-sfsu": {
@@ -18196,8 +18196,8 @@
    "name": "女王大学 IRIS 机器人实验室 Join us（博士）",
    "url": "https://iris.smithengineering.queensu.ca/join-us",
    "status": "ok",
-   "detail": "HTTP 200",
-   "here": "ok",
+   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：HTTP 403）",
+   "here": "warn",
    "actions": "ok"
   },
   "imprs-trust-admissions": {
@@ -18699,10 +18699,10 @@
   "ubc-mechanics-lab-fiber-network-phd": {
    "name": "UBC 力学实验室（Mechanics Lab）· 纤维网络孔弹性力学 博士招生",
    "url": "https://blogs.ubc.ca/mechanicslab/joinus/",
-   "status": "ok",
-   "detail": "HTTP 200",
-   "here": "ok",
-   "actions": "ok"
+   "status": "warn",
+   "detail": "HTTP 403",
+   "here": "warn",
+   "actions": "warn"
   },
   "anu-jcsmr-taiyang-loong-phd": {
    "name": "ANU JCSMR · Taiyang and Loong PhD 奖学金（计算生物方向）",
@@ -18734,7 +18734,7 @@
    "status": "warn",
    "detail": "ConnectionError",
    "here": "warn",
-   "actions": "warn"
+   "actions": "dead"
   },
   "econ-princeton-phd-admissions": {
    "name": "普林斯顿大学经济系博士项目（学费 + 生活津贴）",
@@ -19092,8 +19092,8 @@
    "name": "IMT 卢卡高等研究院 · 博士项目招生总页（Systems Science / Cultural Systems）",
    "url": "https://www.imtlucca.it/en/phd-programmes-admissions",
    "status": "ok",
-   "detail": "HTTP 200",
-   "here": "ok",
+   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：ConnectionError）",
+   "here": "warn",
    "actions": "ok"
   },
   "immunosensation2-bonn-phd-program": {
@@ -19374,7 +19374,7 @@
    "status": "ok",
    "detail": "HTTP 200",
    "here": "ok",
-   "actions": "warn"
+   "actions": "ok"
   },
   "eso-studentship": {
    "name": "ESO Studentship Programme（欧洲南方天文台博士研究学生计划）",
@@ -19428,8 +19428,8 @@
    "name": "Exeter 天体物理博士奖学金",
    "url": "https://www.exeter.ac.uk/research/groups/physics/astrophysics/phd-opportunities/scholarships/",
    "status": "ok",
-   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：HTTP 504）",
-   "here": "warn",
+   "detail": "HTTP 200",
+   "here": "ok",
    "actions": "ok"
   },
   "liverpool-particle-physics-phd": {
@@ -19502,7 +19502,7 @@
    "status": "ok",
    "detail": "HTTP 200",
    "here": "ok",
-   "actions": "warn"
+   "actions": "ok"
   },
   "cpaess-cgc-postdoc": {
    "name": "NOAA 气候与全球变化博士后奖学金（C&GC，UCAR CPAESS）",
@@ -19670,7 +19670,7 @@
    "status": "ok",
    "detail": "HTTP 200",
    "here": "ok",
-   "actions": "ok"
+   "actions": "warn"
   },
   "imprs-mfo-tuebingen": {
    "name": "IMPRS「From Molecules to Organisms」（图宾根）",
@@ -20515,9 +20515,9 @@
   "huji-csc-scholarship": {
    "name": "希伯来大学 CSC–HUJI 联合奖学金（中国籍博士/博后）",
    "url": "https://thewall.huji.ac.il/cfa-china-scholarship-council-csc-%E2%80%93-hebrew-university-jerusalem-scholarship-program",
-   "status": "ok",
-   "detail": "HTTP 200",
-   "here": "ok",
+   "status": "warn",
+   "detail": "ConnectionError",
+   "here": "warn",
    "actions": "warn"
   },
   "turkiye-burslari-phd": {
@@ -21076,16 +21076,16 @@
    "name": "ED Galilée（巴黎北大学）博士合同招生",
    "url": "https://ed-galilee.univ-spn.fr/PDF/Contrats%20doctoraux/2026/Appel_offre_contrats_doctoraux_campagne%202026.pdf",
    "status": "ok",
-   "detail": "HTTP 200",
-   "here": "ok",
+   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：HTTP 503）",
+   "here": "warn",
    "actions": "ok"
   },
   "ed-erasme-contrats-2026": {
    "name": "ED Érasme（巴黎北大学）博士合同招生",
    "url": "https://erasme.univ-spn.fr/wp-content/PDF/Financement%20doctorat/Appel_offre_campagne_contrat_doctoraux_ED%20Erasme_2026.pdf",
    "status": "ok",
-   "detail": "HTTP 200",
-   "here": "ok",
+   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：HTTP 503）",
+   "here": "warn",
    "actions": "ok"
   },
   "lille-institutional-funding": {
@@ -21278,7 +21278,7 @@
    "status": "ok",
    "detail": "HTTP 200",
    "here": "ok",
-   "actions": "ok"
+   "actions": "warn"
   },
   "us-caltech-cms-grad": {
    "name": "Caltech 计算与数学科学系（CMS）研究生申请",
@@ -21363,10 +21363,10 @@
   "erc-uzh-postdoc-erc-cog": {
    "name": "苏黎世大学博后资助页：ERC Consolidator Grant",
    "url": "https://www.research.uzh.ch/en/funding/postdoc/ERC-Consolidator-Grant.html",
-   "status": "ok",
-   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：ConnectionError）",
+   "status": "warn",
+   "detail": "ConnectionError",
    "here": "warn",
-   "actions": "ok"
+   "actions": "warn"
   },
   "erc-avcr-selection-procedures": {
    "name": "捷克科学院招聘公告总入口（含 ERC 项目岗位）",
@@ -21382,7 +21382,7 @@
    "status": "ok",
    "detail": "HTTP 200",
    "here": "ok",
-   "actions": "ok"
+   "actions": "warn"
   },
   "iisc-ipdf-postdoc": {
    "name": "IISc 博士后研究员（IPDF）",
@@ -21446,7 +21446,7 @@
    "status": "ok",
    "detail": "HTTP 200",
    "here": "ok",
-   "actions": "ok"
+   "actions": "warn"
   },
   "iitg-foreign-national-admission": {
    "name": "IIT Guwahati 外国籍学生入学门户",
@@ -21508,8 +21508,8 @@
    "name": "香港大学博士后研究员 / 研究助理教授（PDF/RAP）岗位页",
    "url": "https://www.hr.hku.hk/career_opportunities/pdf-rap.html",
    "status": "ok",
-   "detail": "HTTP 200",
-   "here": "ok",
+   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：ConnectionError）",
+   "here": "warn",
    "actions": "ok"
   },
   "xjtlu-doctoral-prospectus-2026": {
@@ -21619,18 +21619,18 @@
   "biozentrum-phd-fellowships": {
    "name": "巴塞尔大学 Biozentrum PhD 奖学金",
    "url": "https://www.biozentrum.unibas.ch/phd/international-phd-program/phd-fellowships/fellowship-application/",
-   "status": "ok",
-   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：ConnectionError）",
+   "status": "warn",
+   "detail": "ConnectionError",
    "here": "warn",
-   "actions": "ok"
+   "actions": "warn"
   },
   "biozentrum-phd-faq": {
    "name": "Biozentrum 博士生常见问题（FAQ）",
    "url": "https://phdstudents.biozentrum.unibas.ch/?p=152",
-   "status": "ok",
-   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：ConnectionError）",
+   "status": "warn",
+   "detail": "ConnectionError",
    "here": "warn",
-   "actions": "ok"
+   "actions": "warn"
   },
   "riken-bdr-graduate": {
    "name": "理研生物系统动力学研究中心（BDR）研究生入口",
@@ -21691,10 +21691,10 @@
   "in-alicante-job-offers": {
    "name": "阿利坎特神经科学研究所（IN, CSIC-UMH）岗位页",
    "url": "https://in.umh-csic.es/en/the-institute/job-offers/",
-   "status": "ok",
-   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：ConnectionError）",
+   "status": "warn",
+   "detail": "ConnectionError",
    "here": "warn",
-   "actions": "ok"
+   "actions": "warn"
   },
   "janelia-jhu-joint-phd": {
    "name": "Janelia 与约翰霍普金斯大学联合神经科学博士项目",
@@ -21796,8 +21796,8 @@
    "name": "AMOLF 博士职位（阿姆斯特丹原子与分子物理研究所，NWO 研究所）",
    "url": "https://amolf.nl/jobs-amolf-phd",
    "status": "ok",
-   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：ConnectionError）",
-   "here": "warn",
+   "detail": "HTTP 200",
+   "here": "ok",
    "actions": "ok"
   },
   "4tu-sai-engd-vacancies": {
@@ -22022,7 +22022,7 @@
    "status": "ok",
    "detail": "HTTP 200",
    "here": "ok",
-   "actions": "ok"
+   "actions": "warn"
   },
   "gsi-hgs-hire-graduate-school": {
    "name": "GSI 亥姆霍兹重离子研究中心 HGS-HIRe for FAIR 研究生院",
@@ -22046,7 +22046,7 @@
    "status": "ok",
    "detail": "HTTP 200",
    "here": "ok",
-   "actions": "warn"
+   "actions": "ok"
   },
   "fraunhofer-individual-doctoral-projects": {
    "name": "Fraunhofer 个人博士项目（Individual Doctoral Projects）",
@@ -22054,7 +22054,7 @@
    "status": "ok",
    "detail": "HTTP 200",
    "here": "ok",
-   "actions": "ok"
+   "actions": "warn"
   },
   "leibniz-phds-career-page": {
    "name": "Leibniz 联合会博士（PhDs）招聘入口",
@@ -22070,7 +22070,7 @@
    "status": "ok",
    "detail": "HTTP 200",
    "here": "ok",
-   "actions": "ok"
+   "actions": "warn"
   },
   "leibniz-individual-doctoral-projects": {
    "name": "Leibniz 个人博士项目（Individual Doctoral Projects）",
@@ -22078,7 +22078,7 @@
    "status": "ok",
    "detail": "HTTP 200",
    "here": "ok",
-   "actions": "ok"
+   "actions": "warn"
   },
   "dlgs-dresden-leibniz-graduate-school": {
    "name": "Dresden Leibniz Graduate School（DLGS）奖学金",
@@ -22227,10 +22227,10 @@
   "fred-hutch-graduate-program": {
    "name": "Fred Hutch 与华盛顿大学联合分子与细胞生物学博士项目",
    "url": "https://fredhutch.org/en/education-training/graduate-program.html",
-   "status": "warn",
-   "detail": "SSLError",
-   "here": "warn",
-   "actions": "warn"
+   "status": "ok",
+   "detail": "HTTP 200",
+   "here": "ok",
+   "actions": "ok"
   },
   "penn-gse-phd-funding": {
    "name": "宾夕法尼亚大学教育学院博士资助",
@@ -22254,7 +22254,7 @@
    "status": "ok",
    "detail": "HTTP 200",
    "here": "ok",
-   "actions": "ok"
+   "actions": "warn"
   },
   "dartmouth-graduate-stipends": {
    "name": "达特茅斯学院研究生院津贴与福利",
@@ -22396,7 +22396,7 @@
    "name": "巴黎大学 ED562 博士资助说明",
    "url": "https://ed562.u-paris.fr/en/funding",
    "status": "ok",
-   "detail": "HTTP 200 → https://ed562.u-paris.fr/en/pages-anglais/funding/",
+   "detail": "HTTP 200",
    "here": "ok",
    "actions": "ok"
   },
@@ -23116,8 +23116,8 @@
    "name": "IFT 马德里（UAM-CSIC）预博士合同与奖学金页",
    "url": "https://www.ift.uam-csic.es/categoria-oferta/predoctorales",
    "status": "ok",
-   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：ConnectionError）",
-   "here": "warn",
+   "detail": "HTTP 200",
+   "here": "ok",
    "actions": "ok"
   },
   "ift-madrid-cosmo-job-offers": {
@@ -23214,7 +23214,7 @@
    "status": "ok",
    "detail": "HTTP 200",
    "here": "ok",
-   "actions": "warn"
+   "actions": "ok"
   },
   "leiden-observatory-phd-apply": {
    "name": "莱顿天文台博士申请与岗位说明",
@@ -23252,8 +23252,8 @@
    "name": "NERC GW4+ 博士培训伙伴（Exeter 页面，含 Bristol、Bath、Cardiff 等）",
    "url": "https://www.exeter.ac.uk/pg-research/money/phdfunding/fundedcentres/gw4/",
    "status": "ok",
-   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：HTTP 504）",
-   "here": "warn",
+   "detail": "HTTP 200",
+   "here": "ok",
    "actions": "ok"
   },
   "imprs-esm-register": {
@@ -23356,7 +23356,7 @@
    "name": "TUM 生命科学学院博士研究入口（慕尼黑工业大学）",
    "url": "https://ls.tum.de/en/ls/research/doctorate",
    "status": "ok",
-   "detail": "HTTP 200",
+   "detail": "HTTP 200 → https://www.ls.tum.de/en/ls/research/doctorate/",
    "here": "ok",
    "actions": "ok"
   },
@@ -23372,8 +23372,8 @@
    "name": "GW4 BioMed3 MRC 博士培训伙伴（英国西南与威尔士多校联合）",
    "url": "https://www.exeter.ac.uk/study/pg-research/funding/phdfunding/fundedcentres/mrcgw4/",
    "status": "ok",
-   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：HTTP 504）",
-   "here": "warn",
+   "detail": "HTTP 200",
+   "here": "ok",
    "actions": "ok"
   },
   "mitegen-structural-job-board": {
@@ -23404,8 +23404,8 @@
    "name": "巴塞罗那自治大学（UAB）数字人文组 · 招募与资助征集页",
    "url": "https://www.uab.cat/en/digital-humanities/adds-calls",
    "status": "ok",
-   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：ConnectionError）",
-   "here": "warn",
+   "detail": "HTTP 200",
+   "here": "ok",
    "actions": "ok"
   },
   "ihub-iitmandi-postdoc-call": {
@@ -23414,7 +23414,7 @@
    "status": "ok",
    "detail": "HTTP 200",
    "here": "ok",
-   "actions": "warn"
+   "actions": "ok"
   },
   "nationalarchives-cdp-guidance": {
    "name": "英国国家档案馆 · 合作博士（Collaborative Doctoral Partnerships）指南",
@@ -23507,10 +23507,10 @@
   "mlai-ellis-phd-freiburg-programme": {
    "name": "ELLIS PhD & Postdoc Program（弗赖堡单元页）",
    "url": "https://ellis-d.cs.uni-freiburg.de/programs/ellis-phd-postdoc-program",
-   "status": "ok",
-   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：ReadTimeout）",
+   "status": "warn",
+   "detail": "ReadTimeout",
    "here": "warn",
-   "actions": "ok"
+   "actions": "warn"
   },
   "mlai-ellis-phd-admission-guidelines": {
    "name": "ELLIS 博士录取指南",
@@ -23659,10 +23659,10 @@
   "psyedu-umn-educational-psychology-fellowships": {
    "name": "明尼苏达大学教育心理学（学习方向）博士奖学金",
    "url": "https://edpsych.umn.edu/academics/psychological-foundations/phd",
-   "status": "ok",
-   "detail": "HTTP 200",
-   "here": "ok",
-   "actions": "ok"
+   "status": "warn",
+   "detail": "SSLError",
+   "here": "warn",
+   "actions": "warn"
   },
   "psyedu-uky-educational-psychology-apply": {
    "name": "肯塔基大学教育心理学博士申请页",
@@ -23732,8 +23732,8 @@
    "name": "香港大学经管学院（FBE）博士项目课程与招生页",
    "url": "https://phd.hkubs.hku.hk/course/",
    "status": "ok",
-   "detail": "HTTP 200",
-   "here": "ok",
+   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：ConnectionError）",
+   "here": "warn",
    "actions": "ok"
   },
   "hkbu-mmis-phd": {
@@ -23988,8 +23988,8 @@
    "name": "鲁汶大学生物医学博士学院：如何开始博士学习",
    "url": "https://gbiomed.kuleuven.be/english/phd/Future_PhD_researchers/starting-a-phd/startingphd.html",
    "status": "ok",
-   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：ConnectionError）",
-   "here": "warn",
+   "detail": "HTTP 200",
+   "here": "ok",
    "actions": "ok"
   },
   "uoft-tfom-harmonized-funding-2025-26": {
@@ -24284,8 +24284,8 @@
    "name": "港大研究型研究生资助总览",
    "url": "https://english.hku.hk/Postgraduate/MPhil_and_PhD/Funding_Opportunities_for_RPG_Students",
    "status": "ok",
-   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：ConnectionError）",
-   "here": "warn",
+   "detail": "HTTP 200",
+   "here": "ok",
    "actions": "ok"
   },
   "hku-gradsch-hkpfs-detail": {
@@ -24452,8 +24452,8 @@
    "name": "西北大学 TGS 博士资助常见问题（五年保障）",
    "url": "https://tgs.northwestern.edu/funding/phd-student-funding-faqs.html",
    "status": "ok",
-   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：ConnectionError）",
-   "here": "warn",
+   "detail": "HTTP 200 → https://www.tgs.northwestern.edu/funding/about-graduate-funding/funding-faqs.html",
+   "here": "ok",
    "actions": "ok"
   },
   "hhwf-research-fellowship": {
@@ -24988,8 +24988,8 @@
    "name": "巴黎-萨克雷 ISN 研究生院博士课题征集",
    "url": "https://www.universite-paris-saclay.fr/appels-projets-de-these-de-la-graduate-school-isn",
    "status": "ok",
-   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：ReadTimeout）",
-   "here": "warn",
+   "detail": "HTTP 200",
+   "here": "ok",
    "actions": "ok"
   },
   "us-mit-eecs-funding": {
@@ -25180,8 +25180,8 @@
    "name": "HKU 理学院研究型博士项目介绍",
    "url": "https://www.scifac.hku.hk/f/page/7141/23978/Science_Poster_RPG%202026-27.pdf",
    "status": "ok",
-   "detail": "HTTP 200",
-   "here": "ok",
+   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：ConnectionError）",
+   "here": "warn",
    "actions": "ok"
   },
   "hk-sg-hku-science-rpg-important-dates": {
@@ -25366,7 +25366,7 @@
    "status": "ok",
    "detail": "HTTP 200",
    "here": "ok",
-   "actions": "ok"
+   "actions": "warn"
   },
   "fraunhofer-ipm-phd-program": {
    "name": "弗劳恩霍夫物理测量技术研究所（IPM）博士项目",
@@ -25390,7 +25390,7 @@
    "status": "ok",
    "detail": "HTTP 200",
    "here": "ok",
-   "actions": "ok"
+   "actions": "warn"
   },
   "mpi-marburg-open-positions": {
    "name": "马普陆地微生物研究所（MPI Marburg）招聘总页",
@@ -25515,9 +25515,9 @@
   "serbia-world-in-serbia-scholarship": {
    "name": "塞尔维亚政府奖学金 World in Serbia",
    "url": "https://welcometoserbia.gov.rs/scholarships",
-   "status": "warn",
-   "detail": "HTTP 503",
-   "here": "warn",
+   "status": "ok",
+   "detail": "HTTP 200",
+   "here": "ok",
    "actions": "warn"
   },
   "imi-bas-rashkov-openpositions": {
@@ -25532,7 +25532,7 @@
    "name": "拉脱维亚科学委员会（LZP）1.1.1.9 博士后研究活动",
    "url": "https://lzp.gov.lv/lv/call-research-applications-under-1119-activity-post-doctoral-research",
    "status": "ok",
-   "detail": "HTTP 200 → https://www.lzp.gov.lv/lv/1st-call-research-applications-under-1119-activity-post-doctoral-research",
+   "detail": "HTTP 200",
    "here": "ok",
    "actions": "ok"
   },
@@ -25564,8 +25564,8 @@
    "name": "医科大学博士学校项目与竞赛页（umed.pl）",
    "url": "https://doctoralschool.umed.pl/offer/programmes-and-contests/",
    "status": "ok",
-   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：ConnectionError）",
-   "here": "warn",
+   "detail": "HTTP 200",
+   "here": "ok",
    "actions": "ok"
   },
   "lille-doctoral-funding-2026": {
@@ -25580,7 +25580,7 @@
    "name": "ADUM 博士课题发布说明（巴黎萨克雷大学）",
    "url": "https://www.universite-paris-saclay.fr/recherche/doctorat/proposer-un-sujet-de-these",
    "status": "ok",
-   "detail": "HTTP 200 → https://www.universite-paris-saclay.fr/recherche/doctorat-et-hdr/proposer-un-sujet-de-these",
+   "detail": "HTTP 200",
    "here": "ok",
    "actions": "ok"
   },
@@ -25614,7 +25614,7 @@
    "status": "ok",
    "detail": "HTTP 200",
    "here": "ok",
-   "actions": "ok"
+   "actions": "warn"
   },
   "ull-convocatorias-investigacion": {
    "name": "拉古纳大学研究类公告（含 INITIUM 预博士合同）",
@@ -25684,8 +25684,8 @@
    "name": "IBMP 斯特拉斯堡植物生物学研究所（CNRS）招聘",
    "url": "https://www.ibmp.cnrs.fr/offres-demploi/?lang=en",
    "status": "ok",
-   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：ConnectionError）",
-   "here": "warn",
+   "detail": "HTTP 200",
+   "here": "ok",
    "actions": "ok"
   },
   "ltar-jobs": {
@@ -25854,7 +25854,7 @@
    "status": "ok",
    "detail": "HTTP 200",
    "here": "ok",
-   "actions": "warn"
+   "actions": "ok"
   },
   "unc-kenan-flagler-phd-funding": {
    "name": "北卡大学 Kenan-Flagler 商学院博士资助",
@@ -25995,10 +25995,10 @@
   "biozentrum-phd-fellowship": {
    "name": "巴塞尔大学 Biozentrum PhD Fellowship",
    "url": "https://www.biozentrum.unibas.ch/news/detail/ready-for-the-next-step-apply-now-for-a-biozentrum-phd-fellowship",
-   "status": "ok",
-   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：ConnectionError）",
+   "status": "warn",
+   "detail": "ConnectionError",
    "here": "warn",
-   "actions": "ok"
+   "actions": "warn"
   },
   "curie-ic-phd": {
    "name": "Institut Curie 国际博士项目（IC-PhD，巴黎）",
@@ -26100,16 +26100,16 @@
    "name": "澳国立大学地球科学研究院（RSES）博士奖学金页",
    "url": "https://earthsciences.anu.edu.au/study/scholarships-prizes/scholarships",
    "status": "ok",
-   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：ConnectionError）",
-   "here": "warn",
+   "detail": "HTTP 200",
+   "here": "ok",
    "actions": "ok"
   },
   "anu-shen-su-sun-supplementary": {
    "name": "澳国立大学 Shen-su Sun 博士补充奖学金（CSC 获得者）",
    "url": "https://study.anu.edu.au/scholarships/find-scholarship/shen-su-sun-phd-supplementary-scholarship",
    "status": "ok",
-   "detail": "HTTP 200",
-   "here": "ok",
+   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：ConnectionError）",
+   "here": "warn",
    "actions": "ok"
   },
   "oxford-earth-sciences-dphil-admissions": {
@@ -26220,8 +26220,8 @@
    "name": "香港大学公共卫生学院研究生（博士）项目",
    "url": "https://sph.hku.hk/en/prospective-student/research-postgraduate",
    "status": "ok",
-   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：ConnectionError）",
-   "here": "warn",
+   "detail": "HTTP 200 → https://sph.hku.hk/en/Teaching-and-Learning/Research-Postgraduate",
+   "here": "ok",
    "actions": "ok"
   },
   "toronto-epic-doctoral-awards": {
@@ -26867,10 +26867,10 @@
   "esrf-phd-programme": {
    "name": "ESRF 欧洲同步辐射装置博士项目（PhD Programme）",
    "url": "https://www.esrf.fr/home/UsersAndScience/the-phd-programme-at-the-esrf.html",
-   "status": "ok",
-   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：HTTP 503）",
+   "status": "warn",
+   "detail": "HTTP 503",
    "here": "warn",
-   "actions": "ok"
+   "actions": "warn"
   },
   "pasteur-roux-cantarini-postdoc-2026": {
    "name": "巴斯德研究所 Roux-Cantarini 博士后奖学金（2026 版征集）",
@@ -26956,8 +26956,8 @@
    "name": "KAIST InnoCORE 全球博士后计划（AI+S&T）",
    "url": "https://ksi.kaist.ac.kr/m03_01/16",
    "status": "ok",
-   "detail": "HTTP 200",
-   "here": "ok",
+   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：ConnectionError）",
+   "here": "warn",
    "actions": "ok"
   },
   "nhm-london-phd-opportunities": {
@@ -27302,7 +27302,7 @@
    "status": "ok",
    "detail": "HTTP 200",
    "here": "ok",
-   "actions": "warn"
+   "actions": "ok"
   },
   "fraunhofer-emft-phd": {
    "name": "Fraunhofer EMFT 博士入口（微系统与传感器方向）",
@@ -27372,7 +27372,7 @@
    "name": "冰岛大学博士研究资助基金（University of Iceland doctoral grants fund）",
    "url": "https://english.hi.is/node/10020/",
    "status": "ok",
-   "detail": "HTTP 200 → https://english.hi.is/research/funds-and-grants/internal-grants/phd-grants-fund",
+   "detail": "HTTP 200",
    "here": "ok",
    "actions": "ok"
   },
@@ -27836,8 +27836,8 @@
    "name": "APCTP Young Scientist Training (YST) 理论物理博士后（韩国浦项）",
    "url": "https://www.apctp.org/bbs/board.php?bo_table=recruit&wr_id=81",
    "status": "ok",
-   "detail": "HTTP 200",
-   "here": "ok",
+   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：ConnectionError）",
+   "here": "warn",
    "actions": "ok"
   },
   "berkeley-biostat-phd": {
@@ -27955,9 +27955,9 @@
   "icmat-severo-ochoa-fpi-past": {
    "name": "ICMAT Severo Ochoa 博士研究奖学金（FPI，马德里）",
    "url": "https://www.icmat.es/severo-ochoa/fpi/",
-   "status": "warn",
-   "detail": "ConnectionError",
-   "here": "warn",
+   "status": "ok",
+   "detail": "HTTP 200",
+   "here": "ok",
    "actions": "warn"
   },
   "ajo-condensed-matter-physics": {
@@ -28043,10 +28043,10 @@
   "cullen-scholarship-marine-institute": {
    "name": "爱尔兰海洋研究所 Cullen 博士奖学金",
    "url": "https://www.marine.ie/site-area/research-funding/research-funding/cullen-scholarship-2025-call",
-   "status": "ok",
-   "detail": "HTTP 200",
-   "here": "ok",
-   "actions": "ok"
+   "status": "warn",
+   "detail": "ConnectionError",
+   "here": "warn",
+   "actions": "warn"
   },
   "ntnu-ocean-coast-phd-postdoc": {
    "name": "NTNU 海洋与海岸研究平台博士与博后页",
@@ -28132,8 +28132,8 @@
    "name": "Pasiphae 欧洲博士网络（6G 与 AI）",
    "url": "https://pasiphae.eu/phd/",
    "status": "ok",
-   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：HTTP 503）",
-   "here": "warn",
+   "detail": "HTTP 200",
+   "here": "ok",
    "actions": "ok"
   },
   "phrma-foundation-drug-discovery-fellowship": {
@@ -28723,10 +28723,10 @@
   "huji-racah-international-students": {
    "name": "希伯来大学 Racah 物理研究所国际学生与博士资助说明",
    "url": "https://phys.huji.ac.il/international-students",
-   "status": "ok",
-   "detail": "HTTP 200",
-   "here": "ok",
-   "actions": "ok"
+   "status": "warn",
+   "detail": "ConnectionError",
+   "here": "warn",
+   "actions": "warn"
   },
   "tau-irwin-cotler-fellowship": {
    "name": "特拉维夫大学 Irwin Cotler 研究员计划（2026–27）",
@@ -28739,10 +28739,10 @@
   "iium-ummatic-phd": {
    "name": "IIUM Postgraduate Ummatic 博士奖学金（2026）",
    "url": "https://centre.iium.edu.my/cps/wp-content/uploads/sites/2/2026/05/PG-Ummatic-Scholarship-Poster.pdf",
-   "status": "ok",
-   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：ConnectionError）",
+   "status": "warn",
+   "detail": "ConnectionError",
    "here": "warn",
-   "actions": "ok"
+   "actions": "warn"
   },
   "psu-graduate-scholarship": {
    "name": "宋卡王子大学（PSU）硕博研究生奖学金（部分资助）",
@@ -28835,10 +28835,10 @@
   "cemfi-phd-admissions": {
    "name": "CEMFI 经济学博士项目 · 招生与奖学金（马德里）",
    "url": "https://www.cemfi.es/programs/phd/admissions.asp",
-   "status": "ok",
-   "detail": "HTTP 200",
-   "here": "ok",
-   "actions": "ok"
+   "status": "warn",
+   "detail": "ConnectionError",
+   "here": "warn",
+   "actions": "warn"
   },
   "unsw-canberra-csc-phd": {
    "name": "UNSW Canberra · China Scholarship Council 联合资助 PhD",
@@ -28859,17 +28859,17 @@
   "luiss-phd-admissions": {
    "name": "Luiss Guido Carli 博士项目招生入口（Data Science / Economics / Law & Business / Management / Politics）",
    "url": "https://phd.luiss.it/ammissione/",
-   "status": "warn",
-   "detail": "HTTP 500",
-   "here": "warn",
-   "actions": "warn"
+   "status": "ok",
+   "detail": "HTTP 200",
+   "here": "ok",
+   "actions": "ok"
   },
   "imt-lucca-phd-admissions": {
    "name": "IMT 高等研究院（Lucca）博士招生页（Systems Science / MBHT / Cultural Systems / CySec 等）",
    "url": "https://www.imtlucca.it/en/phd/information-for-students",
    "status": "ok",
-   "detail": "HTTP 200",
-   "here": "ok",
+   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：HTTP 403）",
+   "here": "warn",
    "actions": "ok"
   },
   "cornell-vet-bbs-phd-funding": {
@@ -28915,10 +28915,10 @@
   "huji-leonard-davis-postdoc": {
    "name": "希伯来大学 Leonard Davis 国际关系研究所博士后（安全、国际政治经济、外交）",
    "url": "https://en.davis.huji.ac.il/node/3185924",
-   "status": "ok",
-   "detail": "HTTP 200",
-   "here": "ok",
-   "actions": "ok"
+   "status": "warn",
+   "detail": "ConnectionError",
+   "here": "warn",
+   "actions": "warn"
   },
   "stanford-gap-12-month-phd-funding": {
    "name": "Stanford GAP 7.1.1 · 博士生 12 个月资助政策（最多前 5 年）",
@@ -29078,7 +29078,7 @@
    "status": "ok",
    "detail": "HTTP 200",
    "here": "ok",
-   "actions": "warn"
+   "actions": "ok"
   },
   "cuni-physics-phd-quantum-optics": {
    "name": "查尔斯大学物理学博士项目（量子光学与光电子学方向）",
@@ -29316,8 +29316,8 @@
    "name": "香港大学土木工程系交通方向教授招生页",
    "url": "https://www.civil.hku.hk/kejintao/opportunies.html",
    "status": "ok",
-   "detail": "HTTP 200",
-   "here": "ok",
+   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：ConnectionError）",
+   "here": "warn",
    "actions": "ok"
   },
   "utsa-aerospace-phd": {
@@ -29342,7 +29342,7 @@
    "status": "ok",
    "detail": "HTTP 200",
    "here": "ok",
-   "actions": "ok"
+   "actions": "warn"
   },
   "g-evol-muenster-open-phd": {
    "name": "G-Evol 开放博士岗位列表（明斯特大学）",
@@ -29452,8 +29452,8 @@
    "name": "GKS 2027 年度公告列表（NIIED / Study in Korea）",
    "url": "https://www.studyinkorea.go.kr/ko/notice/scholarshipsList.do?boardSort=3",
    "status": "ok",
-   "detail": "HTTP 200",
-   "here": "ok",
+   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：ConnectionError）",
+   "here": "warn",
    "actions": "ok"
   },
   "kdi-school-phd": {
@@ -29494,7 +29494,7 @@
    "status": "ok",
    "detail": "HTTP 200",
    "here": "ok",
-   "actions": "ok"
+   "actions": "warn"
   },
   "beatriz-galindo-2026": {
    "name": "Beatriz Galindo 高层次人才合同（西班牙，2026）",
@@ -29636,8 +29636,8 @@
    "name": "柏林全球卫生博士项目（RKI，英文授课，每年约 15 人）",
    "url": "https://rki.de/EN/Institute/The-RKI/Career/Training-programmes/PhD-Global-Health/phd-global-health-node.html",
    "status": "ok",
-   "detail": "HTTP 200",
-   "here": "ok",
+   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：ConnectionError）",
+   "here": "warn",
    "actions": "ok"
   },
   "isglobal-phd-programme": {
@@ -29771,10 +29771,10 @@
   "stipendium-hungaricum-study-finder": {
    "name": "匈牙利 Stipendium Hungaricum 官方项目检索入口（Study Finder）",
    "url": "https://stipendiumhungaricum.hu/study",
-   "status": "ok",
-   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：HTTP 404）",
+   "status": "dead",
+   "detail": "HTTP 404",
    "here": "dead",
-   "actions": "ok"
+   "actions": "dead"
   },
   "hea-goi-ies": {
    "name": "爱尔兰政府国际教育奖学金（GOI-IES，HEA 主办）",
@@ -30011,10 +30011,10 @@
   "stipendium-hungaricum-2026-27-news": {
    "name": "Stipendium Hungaricum 2026/27 申请公告（匈牙利政府奖学金，含博士）",
    "url": "https://stipendiumhungaricum.hu/news/application-is-on-for-the-2026-2027-stipendium-hungaricum-scholarship/",
-   "status": "ok",
-   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：HTTP 404）",
+   "status": "dead",
+   "detail": "HTTP 404",
    "here": "dead",
-   "actions": "ok"
+   "actions": "dead"
   },
   "masaryk-med-doctoral-income": {
    "name": "马萨里克大学医学院 博士研究收入（全日制国际博士）",
@@ -30094,7 +30094,7 @@
    "status": "ok",
    "detail": "HTTP 200",
    "here": "ok",
-   "actions": "warn"
+   "actions": "ok"
   },
   "dfg-grk-new-colleges-2026": {
    "name": "DFG 2026 年新设研究训练组（GRK）公告",
@@ -30292,16 +30292,16 @@
    "name": "香港大学 × 马普人口研究所（MPIDR）联合博士培养项目",
    "url": "https://web.socsc.hku.hk/hku-max-planck-joint-educational-placement-programme/",
    "status": "ok",
-   "detail": "HTTP 200",
-   "here": "ok",
+   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：ConnectionError）",
+   "here": "warn",
    "actions": "ok"
   },
   "passau-dfg-rtg-2720-dpe": {
    "name": "帕绍大学 DFG 研究训练组 2720「数字平台生态系统」(DPE) 博士研究员岗位",
    "url": "https://wiwi.uni-passau.de/en/strategy-innovation/research/dfg-research-training-group-digital-platform-ecosystems-dpe",
    "status": "ok",
-   "detail": "HTTP 200",
-   "here": "ok",
+   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：ReadTimeout）",
+   "here": "warn",
    "actions": "ok"
   },
   "imperial-schmidt-ai-in-science-postdoc": {
@@ -30318,7 +30318,7 @@
    "status": "ok",
    "detail": "HTTP 200",
    "here": "ok",
-   "actions": "ok"
+   "actions": "warn"
   },
   "hanken-doctoral-funding-routes": {
    "name": "Hanken 商学院博士资助方式说明（Financing doctoral studies）",
@@ -30419,10 +30419,10 @@
   "basel-endress-postdoc-cluster": {
    "name": "Georg H. Endress 博士后奖学金（巴塞尔–弗赖堡量子集群）",
    "url": "https://bqc.unibas.ch/en/network/georg-h-endress-postdoc-cluster/open-calls/",
-   "status": "ok",
-   "detail": "HTTP 200",
-   "here": "ok",
-   "actions": "ok"
+   "status": "warn",
+   "detail": "ConnectionError",
+   "here": "warn",
+   "actions": "warn"
   },
   "paris-saclay-isl-doctoral-school": {
    "name": "巴黎-萨克雷大学光科学研究所（ISL）博士项目 / LIGHTinPARIS MSCA 博士奖学金",
@@ -30691,10 +30691,10 @@
   "cranfield-net-zero-aviation-cdt": {
    "name": "克兰菲尔德大学净零航空博士培训中心（Net Zero Aviation CDT）",
    "url": "https://www.cranfield.ac.uk/campaigns/cdt-net-zero-aviation",
-   "status": "ok",
-   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：HTTP 502）",
+   "status": "warn",
+   "detail": "HTTP 502",
    "here": "warn",
-   "actions": "ok"
+   "actions": "warn"
   },
   "koeln-gsgs-daad-gssp": {
    "name": "科隆大学地球科学研究生院（GSGS）DAAD GSSP 奖学金入口",
@@ -30822,7 +30822,7 @@
    "status": "ok",
    "detail": "HTTP 200",
    "here": "ok",
-   "actions": "warn"
+   "actions": "ok"
   },
   "fu-berlin-csc-phd-program-2026": {
    "name": "柏林自由大学（FU Berlin）CSC 博士合作项目 2026 岗位说明",
@@ -31179,26 +31179,26 @@
   "yonsei-frontier-lab-fellowship": {
    "name": "延世大学 Yonsei Frontier Lab 博士后研究员（非韩国籍）",
    "url": "https://yfl.yonsei.ac.kr/yfl/programs/programs02.do",
-   "status": "dead",
-   "detail": "HTTP 404",
-   "here": "dead",
-   "actions": "dead"
+   "status": "warn",
+   "detail": "ConnectionError",
+   "here": "warn",
+   "actions": "warn"
   },
   "huji-open-calls": {
    "name": "希伯来大学国际办公室学者奖学金与博士后征集总页",
    "url": "https://international.huji.ac.il/news/open-calls",
-   "status": "ok",
-   "detail": "HTTP 200",
-   "here": "ok",
-   "actions": "ok"
+   "status": "warn",
+   "detail": "ConnectionError",
+   "here": "warn",
+   "actions": "warn"
   },
   "huji-postdoc-fellowships-2027": {
    "name": "希伯来大学博士后奖学金（2027–28 学年，Scholarship Portal 申请）",
    "url": "https://international.huji.ac.il/news/cta-postdoctoral-fellowships-huji",
-   "status": "ok",
-   "detail": "HTTP 200",
-   "here": "ok",
-   "actions": "ok"
+   "status": "warn",
+   "detail": "ConnectionError",
+   "here": "warn",
+   "actions": "warn"
   },
   "ntu-ccds-ipf": {
    "name": "南洋理工大学计算机学院 国际博士后奖学金（CCDS IPF）",
@@ -31476,16 +31476,16 @@
    "name": "UC Irvine 社会科学学院博士资助说明",
    "url": "https://gradstudies.socsci.uci.edu/funding/funding_within_uci.php",
    "status": "ok",
-   "detail": "HTTP 200",
-   "here": "ok",
+   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：ConnectionError）",
+   "here": "warn",
    "actions": "ok"
   },
   "uci-sociology-funding": {
    "name": "UC Irvine 社会学系博士资助",
    "url": "https://www.sociology.uci.edu/grad/funding.php",
    "status": "ok",
-   "detail": "HTTP 200",
-   "here": "ok",
+   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：ConnectionError）",
+   "here": "warn",
    "actions": "ok"
   },
   "cuhk-history-hkpfs": {
@@ -31764,8 +31764,8 @@
    "name": "慕尼黑量子谷与 IMPRS-QST 博士奖学金",
    "url": "https://www.munich-quantum-valley.de/doctoral-fellowships",
    "status": "ok",
-   "detail": "HTTP 200",
-   "here": "ok",
+   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：ConnectionError）",
+   "here": "warn",
    "actions": "ok"
   },
   "cispa-postdoc-general": {
@@ -31835,26 +31835,26 @@
   "igbmc-job-offers": {
    "name": "IGBMC（斯特拉斯堡）招聘与职位页",
    "url": "https://www.igbmc.fr/en/igbmc/life-at-igbmc/job-offers",
-   "status": "ok",
-   "detail": "HTTP 200",
-   "here": "ok",
-   "actions": "ok"
+   "status": "warn",
+   "detail": "HTTP 403",
+   "here": "warn",
+   "actions": "warn"
   },
   "igbmc-thesis-internships": {
    "name": "IGBMC 博士课题与实习页",
    "url": "https://www.igbmc.fr/en/training/internships-and-thesis",
-   "status": "dead",
-   "detail": "HTTP 404",
-   "here": "dead",
-   "actions": "dead"
+   "status": "warn",
+   "detail": "HTTP 403",
+   "here": "warn",
+   "actions": "warn"
   },
   "huji-imric-positions": {
    "name": "希伯来大学医学研究所（IMRIC）职位页",
    "url": "https://imric.huji.ac.il/node/3207305",
-   "status": "ok",
-   "detail": "HTTP 200",
-   "here": "ok",
-   "actions": "ok"
+   "status": "warn",
+   "detail": "ConnectionError",
+   "here": "warn",
+   "actions": "warn"
   },
   "scilifelab-ddls-opportunities": {
    "name": "DDLS 研究学院职位入口（SciLifeLab / KAW 资助）",
@@ -31980,8 +31980,8 @@
    "name": "Université Paris Cité · Bourse Eiffel 博士 2027-2028 批次",
    "url": "https://u-paris.fr/?p=1511672",
    "status": "ok",
-   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：ConnectionError）",
-   "here": "warn",
+   "detail": "HTTP 200",
+   "here": "ok",
    "actions": "ok"
   },
   "erasmus-mc-phd-vacancies": {
@@ -32252,8 +32252,8 @@
    "name": "SARChI 研究主席项目研究生与博后机会（Cosmopolitan Karoo）",
    "url": "https://cosmopolitankaroo.co.za/post-graduate-opportunities/",
    "status": "ok",
-   "detail": "HTTP 200",
-   "here": "ok",
+   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：ConnectionError）",
+   "here": "warn",
    "actions": "ok"
   },
   "icipe-doctorate-capacity-building": {
@@ -32268,7 +32268,7 @@
    "name": "图卢兹经济学院（TSE）博士项目",
    "url": "https://www.tse-fr.eu/doctoral-program?lang=en",
    "status": "ok",
-   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：ProxyError）",
+   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：ConnectionError）",
    "here": "warn",
    "actions": "ok"
   },
@@ -32299,10 +32299,10 @@
   "crest-genes-doctoral-contracts": {
    "name": "CREST / GENES 博士合同（ENSAE 经济与统计）",
    "url": "https://crest.science/?p=11510",
-   "status": "ok",
-   "detail": "HTTP 200（GitHub Actions 上可访问；本服务器：ConnectionError）",
+   "status": "warn",
+   "detail": "ConnectionError",
    "here": "warn",
-   "actions": "ok"
+   "actions": "warn"
   },
   "ip-paris-econ-phd-track": {
    "name": "IP Paris 经济学 PhD Track（五年整合项目）",

@@ -127,7 +127,7 @@ NOT_FUNDED = [
     r"\bmedför egen finansiering\b", r"\begen finansiering\b", r"\b(bring|secure|have) (their|your|his/her) own funding\b",
     r"\bremote contract\b", r"\bpay rate:?\s*\$\d+", r"\bmore projects than funded (opportunities|places|studentships)\b",
 ]
-ROLLING = re.compile(r"[^.]{0,120}(?:until (?:the |a )?(?:position|post|positions|vacancy|role|job)s? (?:is |are |has been |have been )?filled|"
+ROLLING = re.compile(r"[^.]{0,120}(?:until (?:the |a |all )?(?:position|post|positions|vacancy|role|job)s? (?:is |are |has been |have been )?filled|"
                      r"on a rolling basis|open until filled|no deadline for (?:the )?application|no closing dates?)[^.]{0,60}", re.I)
 
 
