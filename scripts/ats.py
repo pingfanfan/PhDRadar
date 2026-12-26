@@ -363,7 +363,6 @@ def wd_api(url: str) -> str:
     return f"{m.group(1)}/wday/cxs/{m.group(2)}/{m.group(3)}{m.group(4)}" if m else url
 
 
-WD_MAX_429 = 3
 WD_DELAY = 3.0
 
 
@@ -382,14 +381,13 @@ def wd_urls(f: Fetcher, max_pages: int) -> list[tuple[str, str]]:
             xml = htmllib.unescape(f.get(sitemap).text)
         except Exception as e:  # noqa: BLE001 某校被拦或下线：跳过该校
             print(f"[workday] {school} 站点地图失败：{type(e).__name__}")
-            # 429 是按 Workday 节点给的：11-30 核对 wd3 上的 Aalto、UQ、Macquarie、RMIT 都 429，同时 wd1 / wd105 等正常。
-            # 所以跳过这个节点上的学校、其他节点照常；WD_MAX_429 个节点都 429 才当作整体限流，今天到此为止，不硬闯
+            # 429 是按 Workday 节点给的：11-30 核对 wd3 上的 Aalto、UQ、Macquarie、RMIT 都 429，同时 wd1 / wd105 等正常；
+            # 12-24～12-26 wd1 / wd3 / wd5 每天第一次请求就 429（Cloudflare 限流页），wd10 / wd105 照常。
+            # 所以跳过这个节点上的学校、不再请求它，其他节点照常（每个被限流的节点一天最多被问一次）。
+            # 12-26 起不再“3 个节点 429 就整体停”：那条规则让 wd103（EMBL）、wd108（ACU）这些正常节点也连日被跳过
             if getattr(getattr(e, "response", None), "status_code", None) == 429:
                 blocked.add(node)
                 print(f"[workday] {node} 节点收到 429，今天跳过该节点上的学校")
-                if len(blocked) >= WD_MAX_429:
-                    print(f"[workday] {len(blocked)} 个节点收到 429，今天停止采集 Workday（已收录的岗位保留）")
-                    break
             continue
         tenant = re.search(r"//(?:([\w-]+)\.wd\d+\.myworkdayjobs\.com|wd\d+\.myworkdaysite\.com/recruiting/([\w-]+))", sitemap)
         tenant = (tenant.group(1) or tenant.group(2)) if tenant else "wd"

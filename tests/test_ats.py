@@ -331,7 +331,7 @@ def test_cardiff_eploy_sitemap():
     assert row["title"] == "Research Associate in Computational Catalysis"
 
 
-def test_workday_stops_after_consecutive_429():
+def test_workday_asks_each_throttled_node_once():
     import requests
 
     class F429:
@@ -344,7 +344,8 @@ def test_workday_stops_after_consecutive_429():
             raise requests.HTTPError("429 Client Error: Too Many Requests", response=resp)
 
     nodes = len({__import__('re').search(r'(wd\d+)\.myworkday', u).group(1) for _, u, _ in ats.WORKDAY})
-    assert ats.wd_urls(F429(), 1) == [] and F429.calls == min(ats.WD_MAX_429, nodes)
+    # 每个节点第一次 429 后就不再请求它上面的其他学校；但其他节点照常问（不因几个节点限流就整体停）
+    assert ats.wd_urls(F429(), 1) == [] and F429.calls == nodes
 
 
 def test_workday_skips_single_blocked_school():
