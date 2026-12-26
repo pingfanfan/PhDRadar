@@ -17429,6 +17429,27 @@ ajo:33744:
     value: 在线系统：华盛顿大学 Workday（不经 AcademicJobsOnline）
     quote: Please apply at https://wustl.wd1.myworkdayjobs.com/External/job/
   llm: '2026-12-24'
+ajo:33747:
+  checked: '2026-12-26'
+  degree:
+    value: 入职时须持有物理学或相关领域博士学位
+    quote: should hold a PhD in physics or a related field by the start date.
+  start:
+    value: 预计 2027 年 8 月，可适当灵活
+    quote: The expected start date is August 2027, with some flexibility.
+  duration:
+    value: 2 年，经双方同意可续第 3 年
+    quote: The appointment is for two years, with possible renewal for a third year upon mutual agreement.
+  documents:
+    value: 简历（含论文列表）、研究陈述（至多 3 页）、2 至 4 封推荐信
+    quote: 'A complete application includes: 1. A CV with a list of publications 2. A statement of research interests (up to 3 pages) 3. Two to four reference letters'
+  apply_via:
+    value: 在线系统：在 AcademicJobsOnline 网站提交
+    quote: Submit the following items online at this website to complete your application
+  supervisor:
+    value: Mengxing Ye 教授
+    quote: The research group of Professor Mengxing Ye
+  llm: '2026-12-26'
 arbeitsagentur:10000-1207869912-S:
   checked: '2026-10-19'
   degree:
@@ -68991,7 +69012,7 @@ jobbnorge:310655:
     quote: Application with attachments must be submitted via our recruitment system Jobbnorge
   llm: '2026-10-25'
 jobbnorge:310667:
-  checked: '2026-12-19'
+  checked: '2026-12-26'
   error: 读取失败 HTTPError
 jobbnorge:310679:
   checked: '2026-10-28'
@@ -95685,8 +95706,24 @@ jobs-ac-uk:DUA208:
     quote: This full-time post is available from 15 th February 2027 for up to 12 months covering maternity leave
   llm: '2026-12-19'
 jobs-ac-uk:DUA209:
-  checked: '2026-12-19'
-  error: 读取失败 HTTPError
+  checked: '2026-12-26'
+  degree:
+    value: 博士学位（或即将完成），并有相关研究经历
+    quote: Candidates should possess a PhD (or be near completion) with relevant research experience.
+  duration:
+    value: 固定期限 1 年
+    quote: The post is fixed-term for one year.
+  documents:
+    value: 求职信 / 支持陈述（含研究兴趣简述）、简历、两位推荐人信息
+    quote: You will be required to upload a covering letter/supporting statement, including a brief statement of research interests (describing how past experience and future plans fit with the advertised
+      position), CV and the details of two referees
+  apply_via:
+    value: 在线系统：仅接受在线申请
+    quote: Only online applications received before midday on Friday 8th January 2027 can be considered.
+  supervisor:
+    value: Dr Adel Bibi
+    quote: You will work with Dr Adel Bibi in the Department of Engineering Science
+  llm: '2026-12-26'
 jobs-ac-uk:DUA235:
   checked: '2026-12-19'
   degree:
@@ -95718,8 +95755,17 @@ jobs-ac-uk:DUA238:
     quote: you will be required to upload a CV and Supporting Statement as part of your online application
   llm: '2026-12-19'
 jobs-ac-uk:DUA240:
-  checked: '2026-12-19'
-  error: 读取失败 HTTPError
+  checked: '2026-12-26'
+  degree:
+    value: 生物化学、结构生物学或相关专业博士
+    quote: PhD in biochemistry, structural biology or a related discipline.
+  apply_via:
+    value: 在线系统：点击页面上的申请按钮
+    quote: To apply for this role, please click on the ' Apply ' button above.
+  supervisor:
+    value: Katrin Rittinger
+    quote: Molecular Structure of Cell Signalling Laboratory, led by Katrin Rittinger
+  llm: '2026-12-26'
 jobs-ac-uk:DUA248:
   checked: '2026-12-19'
   degree:
@@ -95852,8 +95898,18 @@ jobs-ac-uk:DUA410:
     quote: led by Prof. Kou Murayama
   llm: '2026-12-19'
 jobs-ac-uk:DUA412:
-  checked: '2026-12-19'
-  error: 读取失败 HTTPError
+  checked: '2026-12-26'
+  language:
+    value: 需流利掌握威尔士语；威尔士语和英语的书面与口头沟通能力均须出色
+    quote: The successful applicant will be a fluent Welsh speaker with an interest in language, education, digital tools and user engagement. Excellent communication skills in written and spoken Welsh
+      and English are essential.
+  start:
+    value: 2026 年 11 月 1 日起或之后尽快
+    quote: The successful applicants will be expected to take up the post from 1 November 2026 or as soon as possible thereafter.
+  duration:
+    value: 固定期限 10 个月（兼职 0.25 FTE）
+    quote: This is a part-time post (0.25 FTE - 8.75 hours per week) for a fixed-term period of 10 months
+  llm: '2026-12-26'
 jobs-ac-uk:DUA417:
   checked: '2026-12-19'
   start:
@@ -97391,6 +97447,18 @@ jobs-ac-uk:DUB821:
     value: 入职前须证明拥有在英国工作的权利
     quote: All applicants must evidence their right to work in the UK prior to commencing work with us.
   llm: '2026-12-24'
+jobs-ac-uk:DUB861:
+  checked: '2026-12-26'
+  nationality:
+    value: 资助对象：英国学生、欧盟学生、国际学生
+    quote: 'Funding for: UK Students, EU Students, International Students'
+  degree:
+    value: 机械、电气、生物医学或材料工程、应用物理或相近专业的一等 MEng 学位
+    quote: graduating with a first-class MEng degree in mechanical, electrical, biomedical, or materials engineering, applied physics, or a closely related subject
+  duration:
+    value: 资助 3.5 年
+    quote: (£21,805 per year for 2026/27), for 3.5 years
+  llm: '2026-12-26'
 kuleuven:60569534:
   checked: '2026-12-05'
   degree:
@@ -127303,6 +127371,20 @@ successfactors:fraunhofer-1462132033:
   llm: '2026-12-06'
 successfactors:fraunhofer-1462132133:
   checked: '2026-12-17'
+  degree:
+    value: 计算机科学或数学、物理等相关专业硕士（或同等学历）
+    quote: Master's degree (or equivalent) in computer science or a related discipline, such as mathematics or physics.
+  language:
+    value: 良好的英语沟通能力
+    quote: Good English communication skills
+  apply_via:
+    value: 在线系统：在线提交申请
+    quote: Nach Eingang Ihrer Online-Bewerbung erhalten Sie eine automatische Empfangsbestätigung.
+  nationality:
+    value: 招聘前 36 个月内在德国居住、工作或学习不得超过 12 个月（MSCA 流动规则）
+    quote: you must not have lived, worked, or studied in the country (Germany) of the recruiting institution (Fraunhofer IGD) for more than 12 months during the 36 months immediately before the recruitment
+      date.
+  llm: '2026-12-26'
 successfactors:fraunhofer-1465374033:
   checked: '2026-12-12'
   degree:
@@ -172488,6 +172570,18 @@ workday:ubc-JR27028:
     value: 鼓励所有合格者申请，但加拿大公民与永久居民优先
     quote: All qualified candidates are encouraged to apply; however, Canadians and permanent residents of Canada will be given priority.
   llm: '2026-12-20'
+workday:ubc-JR27056:
+  checked: '2026-12-26'
+  degree:
+    value: 近期获得的细胞生物学、分子生物学、免疫学、神经科学、生物医学、生物工程或相关专业博士
+    quote: A recent PhD in Cell Biology, Molecular Biology, Immunology, Neuroscience, Biomedical Sciences, Bioengineering, or a related discipline.
+  language:
+    value: 能用英语进行有效的口头和书面沟通
+    quote: individuals are required to communicate effectively in English, both verbally and in writing.
+  supervisor:
+    value: Dr. Neeru Gupta
+    quote: The Postdoctoral Fellow will report directly to Dr. Neeru Gupta
+  llm: '2026-12-26'
 workday:ubc-JR27090:
   checked: '2026-12-24'
   degree:
