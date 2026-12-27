@@ -768,3 +768,36 @@ def test_muni_masaryk_2026_12():
     assert cz.muni_detail("1", "u", page, "2027-01-09") == (None, "已截止")
     assert cz.muni_detail("2", "u", page.replace("Deadline 8 Jan 2027 ", ""), "2026-12-17") == (None, "页面无截止日期")
     assert cz.muni_detail("3", "u", "<h1>Head of the Department of Civil Law</h1>Deadline 3 Jan 2027", TODAY) == (None, "非博士/博后岗位")
+
+
+AALTO_LIST = ('<a href="/en/open-positions/doctoral-researcher-in-theoretical-quantum-materials-0">x</a>'
+              '<a href="/en/open-positions/project-controller-10">y</a><a href="?page=1">2</a>')
+AALTO_POS = ("<main><h1>Doctoral Researcher in Theoretical Quantum Materials</h1><p>25.11.2026 Application closes on 10.1.2027</p>"
+             "<p>Unit School of Science Job category Doctoral Researchers</p><p>What we offer The starting salary is approximately "
+             "3142 €/month (gross), and it increases as the Doctoral Researcher progresses. Travel funding for conferences.</p></main>")
+
+
+def test_aalto_urls_and_detail():
+    import platforms_fi as fi
+
+    class F:
+        def __init__(self):
+            self.asked = []
+
+        def get(self, url):
+            self.asked.append(url)
+            return type("R", (), {"text": AALTO_LIST if url.endswith("positions") else "<p>none</p>"})()
+
+    f = F()
+    urls = fi.aalto_urls(f, 5)
+    assert [u for _, u in urls][0] == "https://www.aalto.fi/en/open-positions/doctoral-researcher-in-theoretical-quantum-materials-0"
+    assert len(urls) == 2 and f.asked[-1].endswith("?page=1") and len(f.asked) == 2
+    row, why = fi.aalto_detail("q", "u", AALTO_POS, TODAY)
+    assert why == "收录" and row["level"] == "phd" and row["deadline"] == "2027-01-10" and row["country"] == "FI"
+    assert row["org"] == "Aalto University – School of Science" and row["quote"] == "Application closes on 10.1.2027"
+    assert row["amount"].startswith("The starting salary is approximately 3142 €/month (gross)")
+    assert fi.aalto_detail("p", "u", AALTO_POS.replace("Doctoral Researcher in", "Project controller in"), TODAY) == \
+        (None, "非博士/博后岗位")
+    nopay = AALTO_POS.replace("3142 €/month (gross)", "competitive").replace("Travel funding", "Travel support")
+    assert fi.aalto_detail("q", "u", nopay, TODAY) == (None, "未写资助")
+    assert fi.aalto_detail("q", "u", AALTO_POS.replace("10.1.2027", "10.1.2026"), TODAY) == (None, "已截止")
