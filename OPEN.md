@@ -1,10 +1,10 @@
 # 现在可以申请的带奖博士 / 博后
 
-> 生成日期：2026-12-29。共 **82** 条，每一条都由核实员打开官网正文、确认“今天仍可申请”（或即将开放），并摘录了官网原句作证据。截止日已过的会自动移出；滚动招生条目每 14 天复核一次。
+> 生成日期：2026-12-30。共 **82** 条，每一条都由核实员打开官网正文、确认“今天仍可申请”（或即将开放），并摘录了官网原句作证据。截止日已过的会自动移出；滚动招生条目每 14 天复核一次。
 > 截止时间以官网为准（注意时区），投递前请再打开官网确认。“中国学生”一列只反映官网是否写明国际生可申请。
 
-- [30 天内截止](#30-天内截止)（56）
-- [之后截止](#之后截止)（26）
+- [30 天内截止](#30-天内截止)（57）
+- [之后截止](#之后截止)（25）
 - [滚动招生 / 招满为止](#滚动招生--招满为止)（0）
 - [即将开放](#即将开放)（0）
 
@@ -68,12 +68,12 @@
 | 2027-01-27 | [牛津 AIMS CDT 产业资助博士岗（含 MathWorks 2027 入学）](https://aims.robots.ox.ac.uk/study/industry-studentships) | 英国 | 博士 | 全奖（学费＋生活费） | ❔ 官网未写明 | AIGI 岗位（AIMS-AIGI-2027）截止 2027 年 1 月 27 日，2027 年 10 月入学，全额资助；MathWorks 岗位的截止日期未在正文中出现。<br>官网原句：“The deadline for applying is Wednesday 27 th January 2027.” |
 | 2027-01-27 | [伦敦玛丽女王大学（QMUL）CSC 联合奖学金 2027/28](https://www.qmul.ac.uk/scholarships/items/china-scholarship-council-scholarships-1.html) | 英国 | 博士 | 全奖（学费＋生活费） | ✅ 可申 | 2027/28 学年入学；校内截止 2027-01-27 16:00 GMT，CSC 申请截止 2027-03-31；需为中国籍。<br>官网原句：“The deadline for applications to Queen Mary is 27th January 2027 16:00 GMT.” |
 | 2027-01-27 | [伦敦玛丽女王大学 CSC 奖学金](https://www.qmul.ac.uk/scholarships/items/china-scholarship-council-scholarships.html) | 英国 | 博士 | 全奖（学费＋生活费） | ✅ 可申 | QMUL 校内申请截止 2027 年 1 月 27 日 16:00（GMT），CSC 申请截止 2027 年 3 月 31 日；须先获 QMUL 录取再申请 CSC。<br>官网原句：“27 January 2027, 16:00 GMT: Queen Mary deadline for CSC applications” |
+| 2027-01-29 | [诺和诺德基金会博后奖学金（ETH Zurich / MIT / Oxford / Uppsala）](https://novonordiskfonden.dk/grant/postdoctoral-fellowships-at-eth-zurich-2026/) | 瑞士、美国、英国、瑞典 | 博后 | 官网未写明 | ❔ 官网未写明 | 本页为 ETH Zurich 2027 轮：2026-09-30 开放，2027-01-29 截止；需丹麦宿主机构并满足丹麦关联条件。页面未涵盖 MIT、Oxford、Uppsala。<br>官网原句：“29 January 2027 2:00pm (Copenhagen time)” |
 
 ## 之后截止
 
 | 截止 | 机会 | 地区 | 层次 | 资助 | 中国学生 | 说明 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2027-01-29 | [诺和诺德基金会博后奖学金（ETH Zurich / MIT / Oxford / Uppsala）](https://novonordiskfonden.dk/grant/postdoctoral-fellowships-at-eth-zurich-2026/) | 瑞士、美国、英国、瑞典 | 博后 | 官网未写明 | ❔ 官网未写明 | 本页为 ETH Zurich 2027 轮：2026-09-30 开放，2027-01-29 截止；需丹麦宿主机构并满足丹麦关联条件。页面未涵盖 MIT、Oxford、Uppsala。<br>官网原句：“29 January 2027 2:00pm (Copenhagen time)” |
 | 2027-01-31 | [格拉斯哥大学计算科学学院 PhD 奖学金信息](https://www.gla.ac.uk/schools/computing/postgraduateresearch/prospectivestudents/scholarshipsandfundingopportunities/studentshipinformation) | 英国 | 博士 | 半奖 / 部分资助 | 🟡 部分可申 | 2027 年 10 月入学的 studentship 申请截止 2027-01-31；国际生学费减免为每年 £10,000（3 年）。<br>官网原句：“31 January 2027” |
 | 2027-01-31 | [格拉斯哥大学计算机学院博士奖学金](https://www.gla.ac.uk/schools/computing/postgraduateresearch/prospectivestudents/scholarshipsandfundingopportunities/) | 英国 | 博士 | 视项目而定 | ✅ 可申 | 页面：2027 年 10 月入学的博士 studentship 申请截止 2027 年 1 月 31 日；奖学金金额页面未给出。<br>官网原句：“Apply by 31 January 2027.” |
 | 2027-01-31 | [海牙国际法学院课程与博士奖学金](https://www.hagueacademy.nl/doctoral-scholarships/) | 荷兰 | 博士 | 半奖 / 部分资助 | 🟡 部分可申 | 2027 年夏季课程（7 月 1 日至 9 月 1 日）博士奖学金申请截止 2027-01-31（海牙时间 23:59），限非 OECD 国家居住本国的在读博士生。<br>官网原句：“All doctoral scholarship applications for summer 2027 must be submitted before January 31st 2027, 23:59 hrs.” |
