@@ -397,3 +397,31 @@ def test_deadline_helsinki_basel_phrasings_2026_12():
     assert ats.deadline("Online-Bewerbung über das Bewerbungsportal der Universität Basel bis zum 8. Januar 2027 mit "
                         "folgenden Unterlagen")[0] == "2027-01-08"
     assert ats.deadline("Die Bewerbung ist bis zum Beginn des Semesters möglich. Start am 1. März 2027") == (None, "")
+
+
+def test_crg_list_and_detail():
+    entry = next(e for e in ats.LISTS if e[0] == "Centre for Genomic Regulation (CRG)")
+    base = "https://recruitment.crg.eu/content/jobs/position/"
+    listing = (f'<ul><li><a href="{base}postdoc-%E2%80%93-decoding-genetics-young-onset-diabetes" target="_blank">'
+               "Postdoc – Decoding the genetics of young-onset diabetes</a></li>"
+               f'<li><a href="{base}postdoctoral-researcher-advanced-microscopy-and-subcellular-proteomics">Postdoctoral Researcher '
+               "in Advanced Microscopy and Subcellular Proteomics</a></li>"
+               f'<li><a href="{base}grants-manager-officer">Grants Manager Officer</a></li></ul>')
+    saved = ats.LISTS[:]
+    ats.LISTS[:] = [entry]
+    try:
+        out = ats.ls_urls(_Fetch(listing), 1)
+    finally:
+        ats.LISTS[:] = saved
+    assert out == [("crg-decoding-genetics-young-onset-diabetes", base + "postdoc-%E2%80%93-decoding-genetics-young-onset-diabetes"),
+                   ("crg-postdoctoral-researcher-advanced-microscopy-and-subcellular-proteomics",
+                    base + "postdoctoral-researcher-advanced-microscopy-and-subcellular-proteomics")]
+    page = ("<h1>Postdoc – Decoding the genetics of young-onset diabetes</h1><p>You have a PhD in statistical genetics.</p>"
+            "<p>The Offer – Working Conditions · Contract duration : Technical and scientific activities contract linked to the "
+            "project (estimated 24 months) · Estimated annual gross salary: Salary is commensurate with qualifications and "
+            "consistent with our pay scales</p><p>Deadline : Please submit your application by 15/01/2027 Suggestions:</p>")
+    row, why = ats.ls_detail(out[0][0], out[0][1], page, TODAY)
+    assert why == "收录" and row["deadline"] == "2027-01-15" and row["level"] == "postdoc"
+    assert row["quote"] == "Deadline : Please submit your application by 15/01/2027"
+    assert row["org"] == "Centre for Genomic Regulation (CRG)" and row["country"] == "ES"
+    assert ats.ls_detail(out[0][0], out[0][1], page.replace("15/01/2027", "15/12/2026"), "2026-12-30")[1] == "已截止"

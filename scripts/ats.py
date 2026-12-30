@@ -131,6 +131,10 @@ LISTS = [  # (学校, 列表页或站点地图, 岗位链接正则：(路径, �
     # Teamtailor 招聘站：robots.txt 只禁 /app/ 等后台路径
     ("IRB Barcelona", "https://recruitment.irbbarcelona.org/sitemap.xml",
      r"<loc>https://recruitment\.irbbarcelona\.org(/jobs/(\d+)-[a-z0-9-]+)</loc>", "https://recruitment.irbbarcelona.org", "ES"),
+    # 巴塞罗那基因组调控中心（CRG）官网“Job opportunities”页列出全部在招岗位，岗位页在 recruitment.crg.eu（两站 robots.txt 都只禁后台，
+    # Crawl-delay 10）；岗位页写“Deadline : Please submit your application by 15/01/2027”。有的链接里带编码的破折号（%E2%80%93），编号取其后的英文短名
+    ("Centre for Genomic Regulation (CRG)", "https://www.crg.eu/en/content/careers/job-opportunities",
+     r'href="https://recruitment\.crg\.eu(/content/jobs/position/(?:[a-z0-9-]*%E2%80%93-)?([a-z0-9-]+))"', "https://recruitment.crg.eu", "ES"),
     # nCore：robots.txt 禁止 / 但允许 /jobposition/ 与 /sitemap
     ("Istituto Italiano di Tecnologia", "https://app.ncoreplat.com/sitemap.xml",
      r"<loc>https://app\.ncoreplat\.com(/jobposition/(\d+)/[a-z0-9-]+/istituto-italiano-di-tecnologia)</loc>",
