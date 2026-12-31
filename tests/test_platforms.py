@@ -801,3 +801,34 @@ def test_aalto_urls_and_detail():
     nopay = AALTO_POS.replace("3142 €/month (gross)", "competitive").replace("Travel funding", "Travel support")
     assert fi.aalto_detail("q", "u", nopay, TODAY) == (None, "未写资助")
     assert fi.aalto_detail("q", "u", AALTO_POS.replace("10.1.2027", "10.1.2026"), TODAY) == (None, "已截止")
+
+
+INL_LIST_HTML = ('<a class="jv-job-list-name" href="/inl/job/odr7Afw5">Postdoctoral Researcher - Development and application of '
+                 'diamond-based magnetometry</a><a href="/inl/job/ovfbBfwg">Doctoral Candidate – PHOTONIQC MSCA Doctoral Network'
+                 '</a><a href="/inl/job/oSo9BfwK">Research assistant – Photonic Circuit Characterization and Integration</a>')
+INL_POSTDOC = ('<h2 class="jv-header">\n  Postdoctoral Researcher - Development and application of diamond-based magnetometry\n</h2>'
+               '<p>Contract Duration: 24 months Expected Starting Date: February 2027 Salary Range: 37k – 40k annual gross '
+               'Group: Nieder Research Group</p><p><b><span>Close Date for Applications:</span></b><span> January 4, 2027, '
+               '23h59m (Lisbon Time)</span></p>')
+# 实际页面把日期拆进好几个 <span>：“January 12 th , 202 7”
+INL_DC = ('<h2>Doctoral Candidate – PHOTONIQC MSCA Doctoral Network</h2><p>Gross Annual Base Salary Range: €25 K –€28 K * '
+          'Group/Unit: Novo Research Group</p><p><span>Close Date for Applications:</span><span> </span><span>January</span>'
+          '<span> 12</span><sup> th</sup><span> , 202</span><span>7</span><span> , 23h59m (Lisbon Time)</span></p>')
+
+
+def test_inl_urls_and_detail():
+    import platforms_pt as pt
+
+    f = type("F", (), {"get": lambda self, url: type("R", (), {"text": INL_LIST_HTML})()})()
+    assert pt.inl_urls(f, 1) == [("odr7Afw5", "https://jobs.jobvite.com/inl/job/odr7Afw5"),
+                                 ("ovfbBfwg", "https://jobs.jobvite.com/inl/job/ovfbBfwg")]
+    row, why = pt.inl_detail("odr7Afw5", "u", INL_POSTDOC, "2026-12-31")
+    assert why == "收录" and row["level"] == "postdoc" and row["deadline"] == "2027-01-04"
+    assert row["quote"] == "Close Date for Applications: January 4, 2027"
+    assert row["amount"] == "Salary Range: 37k – 40k annual gross" and row["country"] == "PT" and row["via"] == "INL"
+    row, why = pt.inl_detail("ovfbBfwg", "u", INL_DC, "2026-12-31")
+    assert why == "收录" and row["level"] == "phd" and row["deadline"] == "2027-01-12"
+    assert row["amount"] == "Gross Annual Base Salary Range: €25 K –€28 K"
+    assert pt.inl_detail("x", "u", INL_POSTDOC, "2027-01-05")[1] == "已截止"
+    assert pt.inl_detail("x", "u", INL_POSTDOC.replace("Salary Range: 37k – 40k annual gross", ""), "2026-12-31")[1] == "未写资助"
+    assert pt.inl_detail("x", "u", "<h2>Research assistant – Photonic Circuits</h2>", "2026-12-31")[1] == "非博士/博后岗位"
