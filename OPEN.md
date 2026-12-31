@@ -1,9 +1,9 @@
 # 现在可以申请的带奖博士 / 博后
 
-> 生成日期：2026-12-30。共 **82** 条，每一条都由核实员打开官网正文、确认“今天仍可申请”（或即将开放），并摘录了官网原句作证据。截止日已过的会自动移出；滚动招生条目每 14 天复核一次。
+> 生成日期：2026-12-31。共 **81** 条，每一条都由核实员打开官网正文、确认“今天仍可申请”（或即将开放），并摘录了官网原句作证据。截止日已过的会自动移出；滚动招生条目每 14 天复核一次。
 > 截止时间以官网为准（注意时区），投递前请再打开官网确认。“中国学生”一列只反映官网是否写明国际生可申请。
 
-- [30 天内截止](#30-天内截止)（57）
+- [30 天内截止](#30-天内截止)（56）
 - [之后截止](#之后截止)（25）
 - [滚动招生 / 招满为止](#滚动招生--招满为止)（0）
 - [即将开放](#即将开放)（0）
@@ -12,7 +12,6 @@
 
 | 截止 | 机会 | 地区 | 层次 | 资助 | 中国学生 | 说明 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-30 | [越南科学技术大学（USTH）2026 联合培养博士（co-tutelle）岗位](https://usth.edu.vn/en/call-for-co-tutelle-partners-and-phd-subjects-2026-11462/) | VN | 博士 | 半奖 / 部分资助 | ❔ 官网未写明 | 页面写明 2026 年 12 月 30 日前滚动接受申请，名额招满即关闭；需找到法国或其他欧洲合作方导师。<br>官网原句：“Applications are accepted on a rolling basis until December 30, 2026 and will close once all positions are filled.” |
 | 2026-12-31 | [中央研究院资讯科学研究所 Research Fellow 招聘](https://web.iis.sinica.edu.tw/en/page/Recruitment/ResearchFellows.html) | 中国台湾 | 博后 | 带薪岗位 | ❔ 官网未写明 | 页面写明招聘窗口 2026-01-01 至 2026-12-31；国籍与陆生资格未确认，需向所里询问。<br>官网原句：“2026-01-01 ~ 2026-12-31” |
 | 2026-12-31 | [NTU 总统博士后研究员（PPF）](https://www.ntu.edu.sg/research/research-careers/presidential-postdoctoral-fellowship-(ppf)) | 新加坡 | 博后 | 带薪岗位 | ✅ 可申 | Wallenberg-NTU 总统博士后 2027 轮申请截止 2026-12-31 23:59（新加坡时间）；推荐人报告 2027-01-07 前提交。<br>官网原句：“(Application closes on 31 December 2026, Singapore Time UTC/GMT+8.” |
 | 2026-12-31 | [南安普顿大学 CSC 合作博士奖学金](https://www.southampton.ac.uk/study/fees-funding/scholarships/partnerships-china-scholarship-council) | 英国 | 博士 | 全奖（学费＋生活费） | ✅ 可申 | CSC 合作奖学金，学校承担学费、CSC 承担生活费；需获 Southampton 博士录取并经学院推荐，截止英国时间 2026-12-31 16:00。<br>官网原句：“31 December 2026, 4pm UK time” |
