@@ -135,6 +135,10 @@ LISTS = [  # (学校, 列表页或站点地图, 岗位链接正则：(路径, �
     # Crawl-delay 10）；岗位页写“Deadline : Please submit your application by 15/01/2027”。有的链接里带编码的破折号（%E2%80%93），编号取其后的英文短名
     ("Centre for Genomic Regulation (CRG)", "https://www.crg.eu/en/content/careers/job-opportunities",
      r'href="https://recruitment\.crg\.eu(/content/jobs/position/(?:[a-z0-9-]*%E2%80%93-)?([a-z0-9-]+))"', "https://recruitment.crg.eu", "ES"),
+    # 国家心血管研究中心（CNIC，马德里）官网“Ofertas de empleo”表格列出全部招聘（robots.txt 只禁后台），岗位页写
+    # “Fin del plazo de presentación de solicitudes: Miércoles, 30 Diciembre, 2026”；博士生岗位叫“Investigador/a Predoctoral”
+    ("Centro Nacional de Investigaciones Cardiovasculares (CNIC)", "https://www.cnic.es/es/empleo/ofertas-empleo",
+     r'href="(/es/convocatoria/([a-z0-9-]+))"', "https://www.cnic.es", "ES"),
     # nCore：robots.txt 禁止 / 但允许 /jobposition/ 与 /sitemap
     ("Istituto Italiano di Tecnologia", "https://app.ncoreplat.com/sitemap.xml",
      r"<loc>https://app\.ncoreplat\.com(/jobposition/(\d+)/[a-z0-9-]+/istituto-italiano-di-tecnologia)</loc>",
@@ -207,7 +211,9 @@ SENIOR = re.compile(r"\b(senior|principal|lead|chief)\b|part[\s-]time", re.I)  #
 # 除 _FUNDED 外，大学雇佣合同常见的薪资写法
 PAY = _FUNDED + [r"\b(full[\s-]time|temporary|fixed[\s-]term)\s+(employment|contract)\b", r"\bremuneration\b", r"\bpay\s+(scale|grade|range|band|level)\b", r"\bsalary\s+(scale|range|band|grade)\b",
                  r"\b(gehalt|vergütung|entgelt|palkka|salaire|lohn|rémunération|compenso|importo|retribuzione|salario|retribución)\b", r"\b(AUD|HKD|SGD|CHF|EUR|CAD|USD|DKK|SEK|NOK)\s?\$?\d",
-                 r"[€$£]\s?\d{1,3}(?:[,.\s]\d{3})+", r"\b\d{1,3}(?:[,.\s]\d{3})+\s?(€|EUR|CHF|DKK|SEK|NOK)\b"]
+                 r"[€$£]\s?\d{1,3}(?:[,.\s]\d{3})+", r"\b\d{1,3}(?:[,.\s]\d{3})+\s?(€|EUR|CHF|DKK|SEK|NOK)\b",
+                 # 西班牙研究机构（CNIC 等）只写“Contrato de Investigador/a Predoctoral … de duración determinada”，不写金额
+                 r"\bcontrato\b[^.]{0,60}?\b(?:pre|pos|post)doctoral\b[^.]{0,60}?\bduración determinada\b"]
 AMOUNT = re.compile(r"(?:salary|stipend|remuneration|pay)[^.]{0,100}?(?:[€$£]|AUD|HKD|SGD|CHF|EUR|CAD|USD|DKK|SEK|NOK)\s?\$?"
                     r"\d[\d,.\s]*[^.]{0,40}", re.I)
 

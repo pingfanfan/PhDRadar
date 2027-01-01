@@ -41909,6 +41909,15 @@ econjobmarket:13026:
     value: 简历、求职论文、三封推荐信
     quote: submit their c.v., job market paper, and three letters of recommendation
   llm: '2026-12-21'
+econjobmarket:13027:
+  checked: '2027-01-01'
+  documents:
+    value: 求职信、简历、求职论文
+    quote: Submission materials required Cover letter Curriculum vitae Job market paper
+  apply_via:
+    value: 在线系统：登录 EconJobMarket 以申请人身份提交
+    quote: To apply for this position, log in and choose your Applicant role
+  llm: '2027-01-01'
 econjobmarket:13029:
   checked: '2026-12-01'
   degree:
@@ -42032,6 +42041,31 @@ econjobmarket:13038:
     value: 在线系统：通过 Aalto 大学招聘系统提交（不要通过 EJM）
     quote: Applications must be submitted through Aalto University's recruitment system
   llm: '2026-12-09'
+econjobmarket:13039:
+  checked: '2027-01-01'
+  degree:
+    value: 经济学博士（已获得或入职前即将完成）
+    quote: a PhD in economics, completed or close to completion by the start date
+  language:
+    value: 需具备基础法语；法语流利者加分
+    quote: 'Basic knowledge of French Appreciated: Fluency in French is a plus'
+  start:
+    value: 最晚 2027 年 9 月（可提前）
+    quote: 'Start date: no later than September 2027 (earlier start possible).'
+  duration:
+    value: 2 年全职
+    quote: 'Duration: two years, full time.'
+  documents:
+    value: 简历、求职论文、说明对项目兴趣的短求职信、至少两封推荐信
+    quote: 'Applications must be submitted through EconJobMarket and include: a curriculum vitae; a job market paper; a short cover letter describing the candidate''s interest in the project; at least two
+      letters of recommendation.'
+  apply_via:
+    value: 在线系统：通过 EconJobMarket 提交
+    quote: Applications must be submitted through EconJobMarket
+  supervisor:
+    value: Pierre Dubois 教授
+    quote: work with Professor Pierre Dubois
+  llm: '2027-01-01'
 econjobmarket:13040:
   checked: '2026-11-25'
   degree:
@@ -56712,6 +56746,75 @@ infn:29429:
 infn:29442:
   checked: '2026-12-17'
   llm: '2026-12-17'
+inl:odr7Afw5:
+  checked: '2027-01-01'
+  apply_via:
+    value: 在线系统：点击页面“Apply”按钮，以 PDF 提交
+    quote: The application is made by clicking the “Apply” button; The candidate must submit the mandatory documents mentioned above in pdf format.
+  supervisor:
+    value: Jana Nieder
+    quote: 'Supervisor: Jana Nieder'
+  degree:
+    value: 物理、光子学或相关专业博士
+    quote: PhD degree in Physics, Photonics or related
+  start:
+    value: 2027 年 2 月
+    quote: 'Expected Starting Date: February 2027'
+  duration:
+    value: 合同 24 个月
+    quote: 'Contract Duration: 24 months'
+  documents:
+    value: 求职信、附推荐人联系方式的简历（英文）；进入面试阶段需学位证书
+    quote: 'The application must be in English and include the following mandatory documents : Cover letter Curriculum Vitae with References’ contacts The documents below are not mandatory at the moment
+      of application, but will be mandatory to move forward to the interview stage : Academic and/or Professional diplomas'
+  llm: '2027-01-01'
+inl:ovfbBfwg:
+  checked: '2027-01-01'
+  apply_via:
+    value: 在线系统：点击页面“Apply”按钮，以 PDF 提交
+    quote: The application is made by clicking the “Apply” button; The candidate must submit the mandatory documents mentioned above in pdf format.
+  supervisor:
+    value: Leonardo Novo
+    quote: 'Supervisor: Leonardo Novo'
+  degree:
+    value: 物理、物理工程、数学、计算机或相关专业硕士；录用时不得已有博士学位
+    quote: 1.1. Candidates must hold an MSc degree (or equivalent) in Physics, Physics Engineering, Mathematics, Computer Science or related subjects, qualifying them for admission to a doctoral programme.
+      1.2. Researchers must be Doctoral Candidates, i.e., not already in possession of a doctoral degree at the date of recruitment.
+  start:
+    value: 2027 年 3 月 1 日
+    quote: 'Expected Starting Date: 1 st of March 2027'
+  duration:
+    value: 36 个月全职雇佣合同
+    quote: The Doctoral Candidate will be employed under a 36-month full-time employment contract at INL.
+  documents:
+    value: 求职信、附推荐人信息的简历、学位证书（英文）
+    quote: 'The application must be in English and include the following mandatory documents : a) Cover letter b) Curriculum Vitae with References information c) Academic and/or Professional diplomas'
+  nationality:
+    value: 不限国籍
+    quote: Applications are open to researchers of any nationality.
+  llm: '2027-01-01'
+inl:owq7Afwn:
+  checked: '2027-01-01'
+  apply_via:
+    value: 在线系统：点击页面“Apply”按钮，以 PDF 提交
+    quote: The application is made by clicking the “Apply” button; The candidate must submit the mandatory documents mentioned above in pdf format.
+  supervisor:
+    value: Jana Nieder
+    quote: 'Supervisor: Jana Nieder'
+  degree:
+    value: 化学、化学工程、物理工程、光子学或相关专业博士
+    quote: PhD degree in Chemistry, Chemical Engineering, Physics Engineering, Photonics or related
+  start:
+    value: 2027 年 3 月
+    quote: 'Expected Starting Date: March 2027'
+  duration:
+    value: 合同 24 个月
+    quote: 'Contract Duration: 24 months'
+  documents:
+    value: 求职信、附推荐人联系方式的简历（英文）；进入面试阶段需学位证书及论文提交证明
+    quote: 'The application must be in English and include the following mandatory documents : Cover letter Curriculum Vitae with References’ contacts The documents below are not mandatory at the moment
+      of application, but will be mandatory to move forward to the interview stage : Academic and/or Professional diplomas (Proof of thesis submission [2] )'
+  llm: '2027-01-01'
 inria:2025-08759:
   checked: '2026-10-19'
   degree:
@@ -66560,6 +66663,32 @@ inspire:3248581:
     value: Andrei Parnachev 教授
     quote: under the supervision of Prof. Andrei Parnachev
   llm: '2026-12-30'
+inspire:3249265:
+  checked: '2027-01-01'
+  degree:
+    value: 物理或相关专业背景，并满足 Technion 博士录取要求
+    quote: Applicants should have a background in physics or a related field and meet the Technion's doctoral admission requirements.
+  start:
+    value: 时间灵活，最晚 2027 年 10 月
+    quote: The start date is flexible, but no later than October 2027.
+  duration:
+    value: 博士学制通常 48 个月
+    quote: The normal period of the PhD degree will be 48 months.
+  documents:
+    value: 求职信、简历（含论文列表，如有）、成绩单、研究兴趣与动机简述、三位推荐人联系方式（推荐信由推荐人上传）
+    quote: Applicants should submit a cover letter, curriculum vitae including a publication list (if available), academic transcripts, a brief statement of research interests and motivation, and the contact
+      information of three referees to the online application link below. In your cover letter, please explicitly state the areas that you are applying. Candidates should contact their referees and ask
+      them to upload their letters of recommendation to the same link below.
+  apply_via:
+    value: 在线系统：上传至联合博士项目申请链接
+    quote: 'Link to upload Application materials: Joint Technion-GTIIT PhD Program Application'
+  llm: '2027-01-01'
+inspire:3249633:
+  checked: '2027-01-01'
+  apply_via:
+    value: 在线系统：仅接受经 pica.cineca.it/unipi 提交，编号 CDR_fis2026_4
+    quote: Applications are valid only if submitted through https://pica.cineca.it/unipi/ , the reference (“codice”) to this call is CDR_fis2026_4.
+  llm: '2027-01-01'
 jobbnorge:286892:
   checked: '2026-10-22'
   start:
@@ -73294,10 +73423,10 @@ jobbnorge:313389:
     quote: led by Prof. David F. Mota and Dr. Farbod Hassani
   llm: '2026-12-16'
 jobbnorge:313393:
-  checked: '2026-12-25'
+  checked: '2027-01-01'
   error: 读取失败 HTTPError
 jobbnorge:313404:
-  checked: '2026-12-25'
+  checked: '2027-01-01'
   error: 读取失败 HTTPError
 jobbnorge:313451:
   checked: '2026-12-18'
@@ -99397,8 +99526,33 @@ kuleuven:60804775:
     quote: Lab ("IDEAL") of Prof. Maarten Blommaert.
   llm: '2026-12-24'
 kuleuven:60808532:
-  checked: '2026-12-31'
-  error: 读取失败 ConnectionError
+  checked: '2027-01-01'
+  degree:
+    value: 生态学、环境科学、林学或相关专业博士（或入职前获得）
+    quote: You hold a PhD degree in ecology, environmental sciences, forest sciences or a related discipline, or will have obtained it by the starting date.
+  language:
+    value: 英语口语与写作流利
+    quote: You are fluent in English, both written and spoken.
+  start:
+    value: 2027 年 5 月
+    quote: 'Starting date: May 2027.'
+  duration:
+    value: 全职博后约 18 个月（视资历而定）
+    quote: A full-time postdoctoral position for approximately 18 months (depending on the seniority level)
+  documents:
+    value: 英文简历（含完整论文列表）、说明研究思路的申请信，合并为单个 PDF
+    quote: 'Applications must be submitted in English and should include the following two documents: - Curriculum vitae (CV), including your academic background, relevant research experience, technical
+      and modelling skills, and a full list of publications. - Application letter, outlining your motivation for applying, your suitability for the position and, importantly, your proposed approach to addressing
+      the central research question. We are particularly interested in how you would approach the project conceptually and methodologically, which modelling techniques and data you would consider using,
+      and how your expertise would contribute to the project. We do not expect a fully developed research proposal, but rather a concise outline of your research ideas. Both documents must be combined into
+      a single PDF file , named lastname_firstname.pdf .'
+  apply_via:
+    value: 在线系统：通过 KU Leuven 在线申请工具
+    quote: You can apply for this job no later than February 14, 2027 via the online application tool
+  supervisor:
+    value: Koenraad Van Meerbeek 教授
+    quote: the project PI, Prof. Koenraad Van Meerbeek
+  llm: '2027-01-01'
 lboro:adaptive-ai-local-flood-resilience:
   checked: '2026-11-19'
   degree:
@@ -137436,6 +137590,30 @@ successfactors:univie-1468984133:
     value: Nadia Steiber 教授（研究团队负责人）
     quote: (geleitet von Prof. Nadia Steiber)
   llm: '2026-12-24'
+successfactors:univie-1468984233:
+  checked: '2027-01-01'
+  degree:
+    value: 社会学、人口学、经济学或相关专业博士，侧重定量社会研究
+    quote: Completed doctoral/PhD studies in Sociology, Demography, Economics, or a related discipline, with a strong focus on quantitative social research.
+  language:
+    value: 英语口语与写作优秀
+    quote: Excellent command of written and spoken English.
+  start:
+    value: 2027 年 3 月 8 日
+    quote: starting on 8 March 2027
+  duration:
+    value: 合同 4 年，经双方同意可延长至共 6 年
+    quote: The term of the employment contract is 4 years. This contract may be extended by mutual agreement for a total of 6 years.
+  documents:
+    value: 单个英文 PDF：封面目录、申请信、学术简历、论文清单、学术报告清单等
+    quote: 'Please submit a single PDF document labeled " Surname_ First name.pdf" with the following contents in English: Cover sheet and table of contents Application letter, including a brief description
+      of your motivation for applying, your current research interests and your future research plans. Academic curriculum vitae, including education, academic degrees, relevant professional experience,
+      academic distinctions and activities Full list of publications, with up to five key publications listed separately. List of scientific presentations, including invited talks and presentations at international
+      conferences.'
+  supervisor:
+    value: Nadia Steiber 教授
+    quote: (led by Prof. Nadia Steiber)
+  llm: '2027-01-01'
 successfactors:utoronto-606235617:
   checked: '2026-10-22'
   degree:
@@ -155130,6 +155308,69 @@ university:ncoreplat-820792:
     value: 在线系统：通过在线表格提交
     quote: Please submit your application using the online form
   llm: '2026-12-16'
+university:ncoreplat-822275:
+  checked: '2027-01-01'
+  degree:
+    value: 化学、物理、材料科学或相关专业博士
+    quote: A PhD in Chemistry, Physics, Materials Science or a related subject.
+  language:
+    value: 英语口语与写作良好
+    quote: Good command of spoken and written English
+  duration:
+    value: 合作合同，最长 20 个月
+    quote: collaboration contract, up to 20-month contract
+  supervisor:
+    value: Liberato Manna
+    quote: coordinated by Liberato Manna
+  documents:
+    value: 详细简历、求职信、两封推荐信
+    quote: Please submit your application using the online form and include a detailed CV, cover letter, and 2 reference letters
+  apply_via:
+    value: 在线系统：填写页面下方申请表提交
+    quote: Please submit your application using the online form and include a detailed CV, cover letter, and 2 reference letters
+  llm: '2027-01-01'
+university:ncoreplat-822935:
+  checked: '2027-01-01'
+  degree:
+    value: 数据科学、计算生物学、生物信息学、计算科学等相关专业博士
+    quote: A PhD in Data Science, Computational Biology, Bioinformatics, Computational Science and similar disciplines
+  language:
+    value: 英语口语与写作良好
+    quote: Good command of written and spoken English
+  duration:
+    value: 合同 24 个月
+    quote: 'Commitment & contract: 24 months'
+  supervisor:
+    value: Andrea Cavalli 教授
+    quote: The Computational Genomics research unit coordinated by Prof. Andrea Cavalli
+  documents:
+    value: 详细简历、求职信、两封推荐信
+    quote: Please submit your application using the online form and including a detailed CV, cover letter, and 2 reference letters
+  apply_via:
+    value: 在线系统：填写页面下方申请表提交
+    quote: Please submit your application using the online form and including a detailed CV, cover letter, and 2 reference letters
+  llm: '2027-01-01'
+university:ncoreplat-823264:
+  checked: '2027-01-01'
+  degree:
+    value: 物理、工程或相关领域博士
+    quote: PhD in Physics, Engineering and/or related fields
+  language:
+    value: 英语口语与写作良好
+    quote: Good command of spoken and written English
+  duration:
+    value: 博后合作合同 12 个月
+    quote: Post-doc, collaboration contract, 12 months
+  supervisor:
+    value: Fabrizio Pirri 教授
+    quote: coordinated by Prof. Fabrizio Pirri
+  documents:
+    value: 详细简历、求职信、两封推荐信
+    quote: Please submit your application using the online form and including a detailed CV, cover letter, and 2 reference letters
+  apply_via:
+    value: 在线系统：填写页面下方申请表提交
+    quote: Please submit your application using the online form and including a detailed CV, cover letter, and 2 reference letters
+  llm: '2027-01-01'
 university:pasteur-phd-position-to-resolve-structural-ribosome-heterogeneity-in-the-human-malaria-parasite:
   checked: '2026-10-22'
   degree:
@@ -161371,6 +161612,34 @@ varbi:1002401:
     value: 在线系统：通过大学招聘系统 Varbi 提交
     quote: Submit the application via the University’s web-based recruitment tool, Varbi.
   llm: '2026-12-22'
+varbi:1002407:
+  checked: '2027-01-01'
+  degree:
+    value: 化学或相关专业硕士层次学位，或修满 240 学分（含硕士层次 60 学分及至少 15 学分独立项目）
+    quote: you must have been awarded a second-cycle degree in chemistry (or a related subject) and possess a good understanding of physical chemistry, or have completed at least 240 credits in higher education,
+      with at least 60 credits at Master’s level including an independent project worth at least 15 credits
+  language:
+    value: 英语口语与写作很好（至少 B2）
+    quote: very good oral and written proficiency in English (minimum B2).
+  start:
+    value: 2027 年 4 月 1 日或协商
+    quote: Starting date 2027-04-01 or as agreed.
+  duration:
+    value: MSCA 资助期 36 个月，之后转为常规博士生合同
+    quote: during the MSCA funding period (36 months). At the end of the project, an additional salary payment may be made if the average exchange rate over the whole project period is higher than the estimated
+      exchange rate. For the remainder of the doctoral studies, you will be employed on a regular doctoral student contract
+  documents:
+    value: 背景与匹配说明短信、简历（最多 2 页）、本科与硕士学位证书及成绩单、论文清单（含硕士论文）、至少两位推荐人联系方式
+    quote: 'The application must contain: A short letter describing your background as well as why you are good match to this position. CV (max. 2 pages) Copy of bachelor exam and transcript of study records
+      Copy of master exam and transcript of study records List of publications including master’s thesis Contact information to at least two references'
+  apply_via:
+    value: 在线系统：通过乌普萨拉大学招聘系统提交
+    quote: Submit your application through Uppsala University's recruitment system.
+  nationality:
+    value: 录用前三年内在瑞典居住或工作学习超过 12 个月者不可申（MSCA 流动规则）
+    quote: The MSCA mobility rule means that applicants must not have resided or carried out their main activity (work, studies, etc.) in the country of the host organisation (Sweden) for more than 12 months
+      in the three years immediately before the date of recruitment.
+  llm: '2027-01-01'
 varbi:1002420:
   checked: '2026-12-22'
   degree:
@@ -173032,6 +173301,28 @@ workday:embl-JR5031:
     value: Wolfgang Huber
     quote: The research group of Wolfgang Huber at EMBL
   llm: '2026-12-23'
+workday:embl-JR5067:
+  checked: '2027-01-01'
+  degree:
+    value: 计算机、统计、数学、物理或工程博士（或同等）；生物类学位需有计算与统计研发经验
+    quote: A PhD or equivalent qualification in computer science, statistics, mathematics, physics, and/or engineering, or a degree in biological science with demonstrated experience in computational and
+      statistical development.
+  duration:
+    value: 合同 2 年
+    quote: 'Contract length: 2 years'
+  documents:
+    value: 求职信、简历
+    quote: please submit a cover letter and a CV through our online system.
+  apply_via:
+    value: 在线系统：通过在线招聘系统提交
+    quote: To apply please submit a cover letter and a CV through our online system.
+  supervisor:
+    value: Oliver Stegle
+    quote: The research group of Oliver Stegle looks for a postdoctoral researcher
+  nationality:
+    value: 面向国际招聘
+    quote: We recruit internationally and successful candidates are offered visa exemptions.
+  llm: '2027-01-01'
 workday:mcgill-JR0000079870:
   checked: '2026-10-25'
   degree:

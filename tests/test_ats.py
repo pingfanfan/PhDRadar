@@ -425,3 +425,26 @@ def test_crg_list_and_detail():
     assert row["quote"] == "Deadline : Please submit your application by 15/01/2027"
     assert row["org"] == "Centre for Genomic Regulation (CRG)" and row["country"] == "ES"
     assert ats.ls_detail(out[0][0], out[0][1], page.replace("15/01/2027", "15/12/2026"), "2026-12-30")[1] == "已截止"
+
+
+def test_cnic_list_and_spanish_contract():
+    entry = next(e for e in ats.LISTS if e[0].startswith("Centro Nacional de Investigaciones Cardiovasculares"))
+    listing = ('<table><tr><td><a href="/es/convocatoria/investigadora-predoctoral-para-programa-nuevos-mecanismos-aterosclerosis">'
+               "Investigador/a Predoctoral para el Programa de Nuevos mecanismos de aterosclerosis</a></td></tr>"
+               '<tr><td><a href="/es/convocatoria/tecnicoa-contabilidad-junior">Técnico/a de Contabilidad junior</a></td></tr></table>')
+    saved = ats.LISTS[:]
+    ats.LISTS[:] = [entry]
+    try:
+        out = ats.ls_urls(_Fetch(listing), 1)
+    finally:
+        ats.LISTS[:] = saved
+    assert out == [("cnic-investigadora-predoctoral-para-programa-nuevos-mecanismos-aterosclerosis",
+                    "https://www.cnic.es/es/convocatoria/investigadora-predoctoral-para-programa-nuevos-mecanismos-aterosclerosis")]
+    page = ("<h1>Investigador/a Predoctoral para el Programa de Nuevos mecanismos de aterosclerosis</h1>"
+            "<p>Fin del plazo de presentación de solicitudes: Miércoles, 30 Diciembre, 2026</p><p>FUNCIONES : Realización de "
+            "tesis doctoral.</p><p>SE OFRECE: Contrato de Investigador/a Predoctoral en formación de duración determinada, de 1 año "
+            "de duración, prorrogable hasta el límite máximo de 4 años.</p>")
+    row, why = ats.ls_detail(out[0][0], out[0][1], page, "2026-12-20")
+    assert why == "收录" and row["level"] == "phd" and row["deadline"] == "2026-12-30" and row["country"] == "ES"
+    assert ats.ls_detail(out[0][0], out[0][1], page, "2027-01-01")[1] == "已截止"
+    assert ats.ls_detail(out[0][0], out[0][1], page.replace("de duración determinada", ""), "2026-12-20")[1] == "未写资助"
