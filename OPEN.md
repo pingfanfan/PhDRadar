@@ -1,10 +1,10 @@
 # 现在可以申请的带奖博士 / 博后
 
-> 生成日期：2026-12-31。共 **81** 条，每一条都由核实员打开官网正文、确认“今天仍可申请”（或即将开放），并摘录了官网原句作证据。截止日已过的会自动移出；滚动招生条目每 14 天复核一次。
+> 生成日期：2027-01-01。共 **77** 条，每一条都由核实员打开官网正文、确认“今天仍可申请”（或即将开放），并摘录了官网原句作证据。截止日已过的会自动移出；滚动招生条目每 14 天复核一次。
 > 截止时间以官网为准（注意时区），投递前请再打开官网确认。“中国学生”一列只反映官网是否写明国际生可申请。
 
-- [30 天内截止](#30-天内截止)（56）
-- [之后截止](#之后截止)（25）
+- [30 天内截止](#30-天内截止)（59）
+- [之后截止](#之后截止)（18）
 - [滚动招生 / 招满为止](#滚动招生--招满为止)（0）
 - [即将开放](#即将开放)（0）
 
@@ -12,10 +12,6 @@
 
 | 截止 | 机会 | 地区 | 层次 | 资助 | 中国学生 | 说明 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-31 | [中央研究院资讯科学研究所 Research Fellow 招聘](https://web.iis.sinica.edu.tw/en/page/Recruitment/ResearchFellows.html) | 中国台湾 | 博后 | 带薪岗位 | ❔ 官网未写明 | 页面写明招聘窗口 2026-01-01 至 2026-12-31；国籍与陆生资格未确认，需向所里询问。<br>官网原句：“2026-01-01 ~ 2026-12-31” |
-| 2026-12-31 | [NTU 总统博士后研究员（PPF）](https://www.ntu.edu.sg/research/research-careers/presidential-postdoctoral-fellowship-(ppf)) | 新加坡 | 博后 | 带薪岗位 | ✅ 可申 | Wallenberg-NTU 总统博士后 2027 轮申请截止 2026-12-31 23:59（新加坡时间）；推荐人报告 2027-01-07 前提交。<br>官网原句：“(Application closes on 31 December 2026, Singapore Time UTC/GMT+8.” |
-| 2026-12-31 | [南安普顿大学 CSC 合作博士奖学金](https://www.southampton.ac.uk/study/fees-funding/scholarships/partnerships-china-scholarship-council) | 英国 | 博士 | 全奖（学费＋生活费） | ✅ 可申 | CSC 合作奖学金，学校承担学费、CSC 承担生活费；需获 Southampton 博士录取并经学院推荐，截止英国时间 2026-12-31 16:00。<br>官网原句：“31 December 2026, 4pm UK time” |
-| 2026-12-31 | [Unoesc 2026 年外国学生硕博连续流征集（巴西私立大学）](https://www.unoesc.edu.br/wp-content/uploads/2026/03/1.-EDITAL-N.-15-Stricto-Estrangeiros-Fluxo-Continuo-para-2026.pdf) | 巴西 | 博士 | 仅免学费 | 🟡 部分可申 | edital 称名额满即止，最晚 2026-12-31；面向外国学生的硕博连续流，每个项目 1 个博士奖学金名额，目标为 2026 年内入学。<br>官网原句：“disponíveis até o preenchimento das vagas, conforme item 2.1” |
 | 2027-01-01 | [耶鲁大学东亚研究理事会（CEAS）博士后 Associates 项目](https://macmillan.yale.edu/eastasia/postdoctoral-program) | 美国 | 博后 | 官网未写明 | ❔ 官网未写明 | 页面写明在线申请截止为 2027 年 1 月 1 日 11:59 PM EST，并称申请于 2026 年 10 月开放。<br>官网原句：“11:59 PM EST, Friday, January 1st, 2027” |
 | 2027-01-04 | [拉夫堡大学–CSC 全额学费博士奖学金](https://lboro.ac.uk/study/postgraduate/fees-funding/research-degree-funding/china-scholarship-council/) | 英国 | 博士 | 全奖（学费＋生活费） | ✅ 可申 | 2027 年 10 月入学；大学 PhD 申请截止 2027 年 1 月 4 日；需同时在 CSC 网申，CSC 截止以其公告为准。<br>官网原句：“4 January 2027” |
 | 2027-01-06 | [CENTA（中英格兰 NERC 培训联盟）博士奖学金](https://centa.ac.uk/apply/) | 英国 | 博士 | 半奖 / 部分资助 | 🟡 部分可申 | 2027 年秋季入学；国际生可申但至多占 30% 名额，CENTA 只付本土学费，学费差额需自行解决。课题多于名额，择优录取。<br>官网原句：“The deadline for submission of applications for our project-based studentships is 23:59 GMT on Wednesday 6th January 2027.” |
@@ -68,11 +64,6 @@
 | 2027-01-27 | [伦敦玛丽女王大学（QMUL）CSC 联合奖学金 2027/28](https://www.qmul.ac.uk/scholarships/items/china-scholarship-council-scholarships-1.html) | 英国 | 博士 | 全奖（学费＋生活费） | ✅ 可申 | 2027/28 学年入学；校内截止 2027-01-27 16:00 GMT，CSC 申请截止 2027-03-31；需为中国籍。<br>官网原句：“The deadline for applications to Queen Mary is 27th January 2027 16:00 GMT.” |
 | 2027-01-27 | [伦敦玛丽女王大学 CSC 奖学金](https://www.qmul.ac.uk/scholarships/items/china-scholarship-council-scholarships.html) | 英国 | 博士 | 全奖（学费＋生活费） | ✅ 可申 | QMUL 校内申请截止 2027 年 1 月 27 日 16:00（GMT），CSC 申请截止 2027 年 3 月 31 日；须先获 QMUL 录取再申请 CSC。<br>官网原句：“27 January 2027, 16:00 GMT: Queen Mary deadline for CSC applications” |
 | 2027-01-29 | [诺和诺德基金会博后奖学金（ETH Zurich / MIT / Oxford / Uppsala）](https://novonordiskfonden.dk/grant/postdoctoral-fellowships-at-eth-zurich-2026/) | 瑞士、美国、英国、瑞典 | 博后 | 官网未写明 | ❔ 官网未写明 | 本页为 ETH Zurich 2027 轮：2026-09-30 开放，2027-01-29 截止；需丹麦宿主机构并满足丹麦关联条件。页面未涵盖 MIT、Oxford、Uppsala。<br>官网原句：“29 January 2027 2:00pm (Copenhagen time)” |
-
-## 之后截止
-
-| 截止 | 机会 | 地区 | 层次 | 资助 | 中国学生 | 说明 |
-| --- | --- | --- | --- | --- | --- | --- |
 | 2027-01-31 | [格拉斯哥大学计算科学学院 PhD 奖学金信息](https://www.gla.ac.uk/schools/computing/postgraduateresearch/prospectivestudents/scholarshipsandfundingopportunities/studentshipinformation) | 英国 | 博士 | 半奖 / 部分资助 | 🟡 部分可申 | 2027 年 10 月入学的 studentship 申请截止 2027-01-31；国际生学费减免为每年 £10,000（3 年）。<br>官网原句：“31 January 2027” |
 | 2027-01-31 | [格拉斯哥大学计算机学院博士奖学金](https://www.gla.ac.uk/schools/computing/postgraduateresearch/prospectivestudents/scholarshipsandfundingopportunities/) | 英国 | 博士 | 视项目而定 | ✅ 可申 | 页面：2027 年 10 月入学的博士 studentship 申请截止 2027 年 1 月 31 日；奖学金金额页面未给出。<br>官网原句：“Apply by 31 January 2027.” |
 | 2027-01-31 | [海牙国际法学院课程与博士奖学金](https://www.hagueacademy.nl/doctoral-scholarships/) | 荷兰 | 博士 | 半奖 / 部分资助 | 🟡 部分可申 | 2027 年夏季课程（7 月 1 日至 9 月 1 日）博士奖学金申请截止 2027-01-31（海牙时间 23:59），限非 OECD 国家居住本国的在读博士生。<br>官网原句：“All doctoral scholarship applications for summer 2027 must be submitted before January 31st 2027, 23:59 hrs.” |
@@ -80,6 +71,11 @@
 | 2027-01-31 | [IBSA 基金会研究奖学金（医学与生物，2026 征集）](https://www.ibsafoundation.org/en/fellowship/call-2026) | 瑞士 | 博士、博后 | 仅生活费 | ✅ 可申 | 页面称 2027 年 1 月 31 日前在线提交；申请人截止时需 40 岁以下，需医学、生物、药学、生物技术或生物工程学位，永久教职不可申请。<br>官网原句：“Applicants are invited to submit their proposals no later than the 31st of January 2027” |
 | 2027-01-31 | [香港理工大学管理及市场学系 · 研究型博士（2027 入学）](https://www.polyu.edu.hk/study/pg/rpg/2027/mm) | 中国香港 | 博士 | 视项目而定 | ❔ 官网未写明 | 香港理工大学管理及市场学系 2027 年 9 月入学研究型博士，正式截止 2027-01-31；页面建议 2026-12-01 前申请，名额有限。<br>官网原句：“Application Deadline PhD 31-Jan-2027” |
 | 2027-01-31 | [Scripps 海洋研究所博士后奖（Scripps Postdoctoral Scholar Award）](https://apol-recruit.ucsd.edu/JPF04644) | 美国 | 博后 | 带薪岗位 | ✅ 可申 | 2027 轮职位，最终截止 2027 年 1 月 31 日（太平洋时间）；10 月 16 日的优先评审日已过，之后仅在职位未招满时考虑；须先联系 SIO 导师。<br>官网原句：“Applications will continue to be accepted until this date” |
+
+## 之后截止
+
+| 截止 | 机会 | 地区 | 层次 | 资助 | 中国学生 | 说明 |
+| --- | --- | --- | --- | --- | --- | --- |
 | 2027-02-01 | [南昆士兰大学 CSC 联合博士奖学金](https://www.unisq.edu.au/scholarships/csc-unisq-joint-prog) | 澳大利亚 | 博士 | 全奖（学费＋生活费） | ✅ 可申 | 页面写明截止 2027 年 2 月 1 日；须先获 UniSQ 录取并申请 CSC 资助，需持中国国籍。<br>官网原句：“1 February 2027” |
 | 2027-02-01 | [HBKU 人文与社会科学学院博士录取与资助要求](https://www.hbku.edu.qa/en/chss/admission-requirements) | 卡塔尔 | 博士 | 官网未写明 | ❔ 官网未写明 | 博士国际生申请截止 2027 年 2 月 1 日；卡塔尔籍及居民资助申请截止 2027 年 3 月 15 日；网上申请 2026 年 10 月起开放。<br>官网原句：“Admission application deadline for international graduate applicants” |
 | 2027-02-01 | [慕尼黑大学医学院（LMU Medicine）CSC 博士岗位列表](https://www.med.lmu.de/en/faculty/lmu-medicine-international/international-studierende-und-promovierende/lmu-csc-program-open-positions.html) | 德国 | 博士 | 官网未写明 | ✅ 可申 | 医学院 2027 轮 LMU-CSC 博士课题；预申请材料须于 12 月 7 日前寄至 LMU-CSC Office，正式申请 2 月 1 日前在线提交；仅在符合研究兴趣与资格时申请。<br>官网原句：“Completed applications must be submitted by 1st February:” |
