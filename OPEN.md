@@ -1,10 +1,10 @@
 # 现在可以申请的带奖博士 / 博后
 
-> 生成日期：2027-01-01。共 **77** 条，每一条都由核实员打开官网正文、确认“今天仍可申请”（或即将开放），并摘录了官网原句作证据。截止日已过的会自动移出；滚动招生条目每 14 天复核一次。
+> 生成日期：2027-01-02。共 **76** 条，每一条都由核实员打开官网正文、确认“今天仍可申请”（或即将开放），并摘录了官网原句作证据。截止日已过的会自动移出；滚动招生条目每 14 天复核一次。
 > 截止时间以官网为准（注意时区），投递前请再打开官网确认。“中国学生”一列只反映官网是否写明国际生可申请。
 
-- [30 天内截止](#30-天内截止)（59）
-- [之后截止](#之后截止)（18）
+- [30 天内截止](#30-天内截止)（63）
+- [之后截止](#之后截止)（13）
 - [滚动招生 / 招满为止](#滚动招生--招满为止)（0）
 - [即将开放](#即将开放)（0）
 
@@ -12,7 +12,6 @@
 
 | 截止 | 机会 | 地区 | 层次 | 资助 | 中国学生 | 说明 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2027-01-01 | [耶鲁大学东亚研究理事会（CEAS）博士后 Associates 项目](https://macmillan.yale.edu/eastasia/postdoctoral-program) | 美国 | 博后 | 官网未写明 | ❔ 官网未写明 | 页面写明在线申请截止为 2027 年 1 月 1 日 11:59 PM EST，并称申请于 2026 年 10 月开放。<br>官网原句：“11:59 PM EST, Friday, January 1st, 2027” |
 | 2027-01-04 | [拉夫堡大学–CSC 全额学费博士奖学金](https://lboro.ac.uk/study/postgraduate/fees-funding/research-degree-funding/china-scholarship-council/) | 英国 | 博士 | 全奖（学费＋生活费） | ✅ 可申 | 2027 年 10 月入学；大学 PhD 申请截止 2027 年 1 月 4 日；需同时在 CSC 网申，CSC 截止以其公告为准。<br>官网原句：“4 January 2027” |
 | 2027-01-06 | [CENTA（中英格兰 NERC 培训联盟）博士奖学金](https://centa.ac.uk/apply/) | 英国 | 博士 | 半奖 / 部分资助 | 🟡 部分可申 | 2027 年秋季入学；国际生可申但至多占 30% 名额，CENTA 只付本土学费，学费差额需自行解决。课题多于名额，择优录取。<br>官网原句：“The deadline for submission of applications for our project-based studentships is 23:59 GMT on Wednesday 6th January 2027.” |
 | 2027-01-06 | [伯明翰大学 CENTA 环境科学博士项目](https://www.birmingham.ac.uk/postgraduate/pgr/funding/centa-phds) | 英国 | 博士 | 全奖（学费＋生活费） | 🟡 部分可申 | 伯明翰大学的 CENTA 课题，统一通过 CENTA 申请；国际生规则同 CENTA（至多 30%，学费差额自付）。<br>官网原句：“Applications for entry in Autumn 2027 are now open with a deadline of 6 th January 2027.” |
@@ -71,16 +70,16 @@
 | 2027-01-31 | [IBSA 基金会研究奖学金（医学与生物，2026 征集）](https://www.ibsafoundation.org/en/fellowship/call-2026) | 瑞士 | 博士、博后 | 仅生活费 | ✅ 可申 | 页面称 2027 年 1 月 31 日前在线提交；申请人截止时需 40 岁以下，需医学、生物、药学、生物技术或生物工程学位，永久教职不可申请。<br>官网原句：“Applicants are invited to submit their proposals no later than the 31st of January 2027” |
 | 2027-01-31 | [香港理工大学管理及市场学系 · 研究型博士（2027 入学）](https://www.polyu.edu.hk/study/pg/rpg/2027/mm) | 中国香港 | 博士 | 视项目而定 | ❔ 官网未写明 | 香港理工大学管理及市场学系 2027 年 9 月入学研究型博士，正式截止 2027-01-31；页面建议 2026-12-01 前申请，名额有限。<br>官网原句：“Application Deadline PhD 31-Jan-2027” |
 | 2027-01-31 | [Scripps 海洋研究所博士后奖（Scripps Postdoctoral Scholar Award）](https://apol-recruit.ucsd.edu/JPF04644) | 美国 | 博后 | 带薪岗位 | ✅ 可申 | 2027 轮职位，最终截止 2027 年 1 月 31 日（太平洋时间）；10 月 16 日的优先评审日已过，之后仅在职位未招满时考虑；须先联系 SIO 导师。<br>官网原句：“Applications will continue to be accepted until this date” |
-
-## 之后截止
-
-| 截止 | 机会 | 地区 | 层次 | 资助 | 中国学生 | 说明 |
-| --- | --- | --- | --- | --- | --- | --- |
 | 2027-02-01 | [南昆士兰大学 CSC 联合博士奖学金](https://www.unisq.edu.au/scholarships/csc-unisq-joint-prog) | 澳大利亚 | 博士 | 全奖（学费＋生活费） | ✅ 可申 | 页面写明截止 2027 年 2 月 1 日；须先获 UniSQ 录取并申请 CSC 资助，需持中国国籍。<br>官网原句：“1 February 2027” |
 | 2027-02-01 | [HBKU 人文与社会科学学院博士录取与资助要求](https://www.hbku.edu.qa/en/chss/admission-requirements) | 卡塔尔 | 博士 | 官网未写明 | ❔ 官网未写明 | 博士国际生申请截止 2027 年 2 月 1 日；卡塔尔籍及居民资助申请截止 2027 年 3 月 15 日；网上申请 2026 年 10 月起开放。<br>官网原句：“Admission application deadline for international graduate applicants” |
 | 2027-02-01 | [慕尼黑大学医学院（LMU Medicine）CSC 博士岗位列表](https://www.med.lmu.de/en/faculty/lmu-medicine-international/international-studierende-und-promovierende/lmu-csc-program-open-positions.html) | 德国 | 博士 | 官网未写明 | ✅ 可申 | 医学院 2027 轮 LMU-CSC 博士课题；预申请材料须于 12 月 7 日前寄至 LMU-CSC Office，正式申请 2 月 1 日前在线提交；仅在符合研究兴趣与资格时申请。<br>官网原句：“Completed applications must be submitted by 1st February:” |
 | 2027-02-01 | [德州大学埃尔帕索分校（UTEP）EEB 博士项目（带薪 RA 与学费减免）](https://www.utep.edu/science/eeb/Academic%20Programs/phd.html) | 美国 | 博士 | 半奖 / 部分资助 | ❔ 官网未写明 | 页面称 Fall 2027 入学申请截止 2027-02-01，并提供多个带 RA 岗位与学费减免；页面日期 2023 为图片说明；需先邮件联系导师<br>官网原句：“Applications for Fall 2027 admittance are due February 1, 2027.” |
 | 2027-02-01 | [滑铁卢大学国际博士生资助页面（IDSA 等）](https://uwaterloo.ca/environment/funding-international-doctoral-students) | 加拿大 | 博士 | 官网未写明 | ✅ 可申 | 页面称 2027 年秋季入学：需在 2027 年 2 月 1 日前完成申请才有国际生资助资格，逾期由学院酌情；仅适用于环境学院 4 个项目，且限在加拿大持学习许可的国际生。<br>官网原句：“who have a completed application by February 1, 2027.” |
+
+## 之后截止
+
+| 截止 | 机会 | 地区 | 层次 | 资助 | 中国学生 | 说明 |
+| --- | --- | --- | --- | --- | --- | --- |
 | 2027-02-02 | [爱丁堡大学经济学院博士学费与奖学金](https://economics.ed.ac.uk/study-with-us/phd/fees-funding) | 英国 | 博士 | 视项目而定 | ✅ 可申 | EDCS 第一轮截止 2027-02-02（面向全球申请者）；若第一轮未录取，第二轮截止 2027-06-23。SGSSS 资助另需先联系 Dr Diego Battiston，截止 2026-11-24。<br>官网原句：“The first round has a deadline of 2nd February 2027.” |
 | 2027-02-02 | [爱丁堡博士学院奖学金（健康与医学院页）](https://health.ed.ac.uk/study/scholarships-and-funding-opportunities/edinburgh-doctoral-college-scholarships) | 英国 | 博士 | 全奖（学费＋生活费） | ✅ 可申 | 页面称须先于 2026 年 11 月 9 日 23:59（GMT）提交博士录取申请，奖学金申请截止 2027 年 2 月 2 日；覆盖学费及 UKRI 标准生活津贴。<br>官网原句：“Scholarship applications must be submitted online by 23:59 CMT, Tuesday 2nd February 2027.” |
 | 2027-02-02 | [爱丁堡大学社会与政治科学院博士学院奖学金](https://www.sps.ed.ac.uk/students/postgraduate/prospective/scholarships/sps-awards/edinburgh-doctoral-college-scholarships) | 英国 | 博士 | 全奖（学费＋生活费） | ✅ 可申 | 2027/28 入学，奖学金截止 2027 年 2 月 2 日 23:59 GMT；博士入学申请须不迟于 2027 年 1 月 25 日提交；面向所有国籍。<br>官网原句：“The scholarship application system for academic year 2027/28 is now open and will close at 23:59 GMT on Tuesday 2nd February 2027.” |
